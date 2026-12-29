@@ -1,0 +1,76 @@
+# HUMANOID COMIC
+
+> Humanoid robot research and development taught through comics: locomotion, actuators, dexterous tendon hands, tactile sensing, foundation models and whole-body control. Three 12-panel issues, each a lesson in advanced humanoid design and development, with engineering notes, full transcripts and cited sources.
+
+## Issues
+
+- [Issue #1: First Steps — Humanoid Locomotion, Actuators and Sim-to-Real](https://humanoidcomic.com/issue-1/): Getting ORI out of the gantry and onto wet gravel without melting a hip.
+- [Issue #2: Hands Down — Dexterous Humanoid Hands and Tendon Actuation](https://humanoidcomic.com/issue-2/): Twenty-two joints, tendon drives, tactile fingertips and the grip force that lifts one egg without cracking it.
+- [Issue #3: Two Speeds — Humanoid Foundation Models and Whole-Body Control](https://humanoidcomic.com/issue-3/): Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab.
+
+## Topics
+
+- [All topics](https://humanoidcomic.com/learn/)
+- [Humanoid Locomotion and Balance](https://humanoidcomic.com/learn/humanoid-locomotion-and-balance/)
+- [Humanoid Actuators, Power and Safety](https://humanoidcomic.com/learn/humanoid-actuators-power-and-safety/)
+- [Dexterous Hands and Tendon Actuation](https://humanoidcomic.com/learn/dexterous-hands-and-tendon-actuation/)
+- [Tactile Sensing and Grip Force](https://humanoidcomic.com/learn/tactile-sensing-and-grip-force/)
+- [Humanoid Foundation Models and VLAs](https://humanoidcomic.com/learn/humanoid-foundation-models/)
+- [Whole-Body Control and Sim-to-Real](https://humanoidcomic.com/learn/whole-body-control-and-sim-to-real/)
+- [Human Motion Imitation and Retargeting](https://humanoidcomic.com/learn/motion-retargeting/)
+
+## Reference
+
+- [Glossary of humanoid R&D terms](https://humanoidcomic.com/glossary/)
+- [References cited in every issue](https://humanoidcomic.com/references/)
+- [RSS feed](https://humanoidcomic.com/feed.xml)
+- [Atom feed](https://humanoidcomic.com/atom.xml)
+- [JSON feed](https://humanoidcomic.com/feed.json)
+
+## Lessons by panel
+
+### Issue #1: First Steps
+
+- [Panel 1: Quasi-Direct-Drive (QDD) Hip Actuators](https://humanoidcomic.com/issue-1/panel-01-gantry-wake/)
+- [Panel 2: Domain Randomization vs. Unmodeled Dynamics](https://humanoidcomic.com/issue-1/panel-02-sim-confidence/)
+- [Panel 3: Serviceable Soft-Shell Industrial Design](https://humanoidcomic.com/issue-1/panel-03-design-studio/)
+- [Panel 4: Ankle Stiffness & Contact Impedance](https://humanoidcomic.com/issue-1/panel-04-first-stand/)
+- [Panel 5: Actuator Thermal Envelopes (Continuous vs. Peak)](https://humanoidcomic.com/issue-1/panel-05-failure-thermal/)
+- [Panel 6: Hardware Safety Interlocks & Tether Hazards](https://humanoidcomic.com/issue-1/panel-06-cable-snag/)
+- [Panel 7: Knee Singularity vs. Energy Efficiency](https://humanoidcomic.com/issue-1/panel-07-postmortem/)
+- [Panel 8: Swappable Torso Battery & Thermal Path](https://humanoidcomic.com/issue-1/panel-08-battery-swap/)
+- [Panel 9: Closing the Sim-to-Real Friction Gap](https://humanoidcomic.com/issue-1/panel-09-sim2real-split/)
+- [Panel 10: Multi-Camera Perception & Elevation Mapping](https://humanoidcomic.com/issue-1/panel-10-doorway-threshold/)
+- [Panel 11: Compliant Foot-Strike on Granular Terrain](https://humanoidcomic.com/issue-1/panel-11-walking-breakthrough/)
+- [Panel 12: Teaser: Dexterous Hands & Tactile Skin (Concept)](https://humanoidcomic.com/issue-1/panel-12-hand-closeup/)
+
+### Issue #2: Hands Down
+
+- [Panel 1: Counting Degrees of Freedom: Why 22](https://humanoidcomic.com/issue-2/panel-01-morning-brief/)
+- [Panel 2: Tendon Drive vs. Direct Drive in the Joints](https://humanoidcomic.com/issue-2/panel-02-tendon-vs-direct/)
+- [Panel 3: Tendon Routing and the Capstan Equation](https://humanoidcomic.com/issue-2/panel-03-tendon-routing/)
+- [Panel 4: Pretension, Slack and Tendon Stretch](https://humanoidcomic.com/issue-2/panel-04-slack-pretension/)
+- [Panel 5: Antagonistic Tendons: 2n or n+1](https://humanoidcomic.com/issue-2/panel-05-antagonistic-pair/)
+- [Panel 6: Underactuation and Postural Synergies](https://humanoidcomic.com/issue-2/panel-06-underactuation-synergy/)
+- [Panel 7: Joint Encoders and Tendon Tension Sensing](https://humanoidcomic.com/issue-2/panel-07-joint-encoders/)
+- [Panel 8: Fingertip Tactile Arrays](https://humanoidcomic.com/issue-2/panel-08-tactile-fingertips/)
+- [Panel 9: Slip Detection and Grip-Force Reflexes](https://humanoidcomic.com/issue-2/panel-09-slip-detected/)
+- [Panel 10: Friction Cone and Minimum Grip Force](https://humanoidcomic.com/issue-2/panel-10-friction-cone/)
+- [Panel 11: Sim-to-Real and Domain Randomization for Grasping](https://humanoidcomic.com/issue-2/panel-11-sim-to-real/)
+- [Panel 12: Putting It Together: A Gentle, Stable Grasp](https://humanoidcomic.com/issue-2/panel-12-egg-lifted/)
+
+### Issue #3: Two Speeds
+
+- [Panel 1: From Hand-Written Pipelines to End-to-End Policies](https://humanoidcomic.com/issue-3/panel-01-new-brief/)
+- [Panel 2: Vision-Language-Action (VLA) Models](https://humanoidcomic.com/issue-3/panel-02-vla-model/)
+- [Panel 3: Dual-System VLAs: Slow System 2, Fast System 1](https://humanoidcomic.com/issue-3/panel-03-dual-system/)
+- [Panel 4: Action Chunking (ACT)](https://humanoidcomic.com/issue-3/panel-04-action-chunking/)
+- [Panel 5: Diffusion and Flow-Matching Action Heads](https://humanoidcomic.com/issue-3/panel-05-flow-matching/)
+- [Panel 6: Action Tokenization and FAST](https://humanoidcomic.com/issue-3/panel-06-fast-tokens/)
+- [Panel 7: The Data Pyramid and Cross-Embodiment Training](https://humanoidcomic.com/issue-3/panel-07-data-pyramid/)
+- [Panel 8: Whole-Body Control with RL in Massively Parallel Simulation](https://humanoidcomic.com/issue-3/panel-08-parallel-sim/)
+- [Panel 9: Human Motion Imitation and Retargeting](https://humanoidcomic.com/issue-3/panel-09-mocap-retarget/)
+- [Panel 10: Latency Budgets and On-Board Compute](https://humanoidcomic.com/issue-3/panel-10-latency-compute/)
+- [Panel 11: Safety, Failure Modes and Evaluation](https://humanoidcomic.com/issue-3/panel-11-safety-eval/)
+- [Panel 12: Putting It Together: A Foundation Model on a Whole Body](https://humanoidcomic.com/issue-3/panel-12-bowl-delivered/)
+

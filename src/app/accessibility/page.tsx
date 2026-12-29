@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Accessibility Statement",
   description: "WCAG 2.2 AA accessibility features built into HUMANOID COMIC.",
-  alternates: { canonical: "https://humanoidcomic.com/accessibility/" },
-};
+  path: "/accessibility/",
+});
 
 export default function AccessibilityPage() {
   return (

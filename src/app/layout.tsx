@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bangers, Patrick_Hand, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -31,24 +31,33 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://humanoidcomic.com"),
   title: {
-    default: "HUMANOID COMIC — Build the future. Panel by panel.",
+    default: "HUMANOID COMIC — Humanoid Robot Research & Development, Panel by Panel",
     template: "%s | HUMANOID COMIC",
   },
   description:
-    "The world's first comic made for the people who design and build humanoid robots. Read Issue #1: First Steps free with interactive Dev Mode engineering notes.",
+    "HUMANOID COMIC teaches humanoid robot research and development through comics: locomotion, actuators, dexterous tendon hands, tactile grip, foundation models, VLAs and whole-body control, with engineering notes and sources.",
   alternates: {
     canonical: "https://humanoidcomic.com/",
+    languages: { en: "https://humanoidcomic.com/", "x-default": "https://humanoidcomic.com/" },
     types: {
       "application/rss+xml": "https://humanoidcomic.com/feed.xml",
+      "application/atom+xml": "https://humanoidcomic.com/atom.xml",
+      "application/feed+json": "https://humanoidcomic.com/feed.json",
     },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
   openGraph: {
     type: "website",
     url: "https://humanoidcomic.com/",
     siteName: "HUMANOID COMIC",
-    title: "HUMANOID COMIC — Build the future. Panel by panel.",
+    locale: "en_GB",
+    title: "HUMANOID COMIC — Humanoid Robot Research & Development, Panel by Panel",
     description:
-      "The world's first comic for the people who build humanoids. Read Issue #1: First Steps free with Dev Mode engineering annotations.",
+      "Humanoid robot research and development taught through comics: locomotion, dexterous hands, foundation models and whole-body control.",
     images: [
       {
         url: "https://humanoidcomic.com/og-cover.jpg",
@@ -60,7 +69,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HUMANOID COMIC — Build the future. Panel by panel.",
+    title: "HUMANOID COMIC — Humanoid Robot Research & Development, Panel by Panel",
     description:
       "Torque, tears, and tolerances. Read Issue #1: First Steps free with interactive Dev Mode engineering notes.",
     images: ["https://humanoidcomic.com/og-cover.jpg"],
@@ -74,6 +83,12 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/manifest.webmanifest",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0B0E14",
+  width: "device-width",
+  initialScale: 1,
 };
 
 const jsonLd = {
@@ -92,6 +107,10 @@ const jsonLd = {
       "@id": "https://humanoidcomic.com/#website",
       url: "https://humanoidcomic.com/",
       name: "HUMANOID COMIC",
+      alternateName: "HumanoidComic.com",
+      description:
+        "Humanoid robot research and development taught through serialized comics, topic guides, a glossary and references.",
+      inLanguage: "en",
       publisher: { "@id": "https://humanoidcomic.com/#organization" },
     },
     {
@@ -108,7 +127,7 @@ const jsonLd = {
           "@type": "ComicIssue",
           issueNumber: "1",
           name: "First Steps",
-          url: "https://humanoidcomic.com/#reader",
+          url: "https://humanoidcomic.com/issue-1/",
           datePublished: "2026-12-29",
           image: "https://humanoidcomic.com/art/p01-cover-issue1.jpg",
         },

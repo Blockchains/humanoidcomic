@@ -1,39 +1,624 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://humanoidcomic.com/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og-cover.jpg</image:loc>
+      <image:title>HUMANOID COMIC cover: the engineering team around humanoid prototype ORI on a gantry</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-01-gantry-wake.jpg</image:loc>
+      <image:title>Dawn in the robotics garage as humanoid ORI hangs on a steel gantry and its cyan visor flickers awake while Ada tightens a hip bolt.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-01-morning-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI presents its two open tendon-driven hands on the workbench while Ada holds up an egg beside one hand and the crew gathers around.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-01-new-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI holds the intact egg beside a cluttered test counter while Ada gives it a spoken instruction and Kenji studies a tangled flowchart of hand-written task modules on the wall monitor.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/issue-1.jpg</image:loc>
+      <image:title>HUMANOID COMIC Issue #1: First Steps</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-01-gantry-wake.jpg</image:loc>
+      <image:title>Dawn in the robotics garage as humanoid ORI hangs on a steel gantry and its cyan visor flickers awake while Ada tightens a hip bolt.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-02-sim-confidence.jpg</image:loc>
+      <image:title>Kenji Mori leaning back with coffee cups while pointing at a monitor showing a digital-twin humanoid effortlessly clearing obstacles in simulation.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p08-design-studio.jpg</image:loc>
+      <image:title>Industrial designer Leo Vargas sketching soft-shell humanoid concepts beside sculpted clay models and sticky notes comparing friendly and uncanny silhouettes.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-04-first-stand.jpg</image:loc>
+      <image:title>ORI lowered onto the concrete lab floor on a slack safety tether with wobbling knees while Priya monitors live lidar depth overlays on her tablet.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p07-failure-thermal.jpg</image:loc>
+      <image:title>Comic-relief thermal-overload failure panel showing glowing magenta heat and smoke rising from an overheated hip actuator while a mortified Sam holds a fire extinguisher.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-06-cable-snag.jpg</image:loc>
+      <image:title>Low-angle action panel of ORI pitching forward after a loose power cable snags its ankle while Ada lunges for the gantry safety winch amid sparks.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-07-postmortem.jpg</image:loc>
+      <image:title>Late-night engineering postmortem huddle with all five team members gathered around a disassembled titanium hip actuator, calipers, and copper stator coils.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-08-battery-swap.jpg</image:loc>
+      <image:title>Close-up of Sam Fuse Delacroix locking a glowing cyan-trimmed swappable battery cartridge into ORI's dorsal torso bay.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p05-sim2real-split.jpg</image:loc>
+      <image:title>Vertical split-panel illustration: on the left, a glowing cyan digital twin sprints across a perfect simulation grid; on the right, the real humanoid ORI slips on a spilled coffee puddle.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-10-doorway-threshold.jpg</image:loc>
+      <image:title>Silhouette of untethered humanoid ORI standing at the open roll-up garage door facing sunlit wet gravel as the five engineers watch from inside.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p02-walking-breakthrough.jpg</image:loc>
+      <image:title>Bipedal humanoid robot ORI taking its first outdoor steps on wet gravel outside a glass-walled lab while the engineering team cheers behind the glass.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p03-hand-closeup.jpg</image:loc>
+      <image:title>Macro close-up of a 22-DoF tendon-driven humanoid hand delicately holding a raw egg with glowing cyan and orange tactile pressure heat-map overlays on the fingertips.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-01-gantry-wake/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-01-gantry-wake.jpg</image:loc>
+      <image:title>Dawn in the robotics garage as humanoid ORI hangs on a steel gantry and its cyan visor flickers awake while Ada tightens a hip bolt.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-02-sim-confidence/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-02-sim-confidence.jpg</image:loc>
+      <image:title>Kenji Mori leaning back with coffee cups while pointing at a monitor showing a digital-twin humanoid effortlessly clearing obstacles in simulation.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-03-design-studio/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p08-design-studio.jpg</image:loc>
+      <image:title>Industrial designer Leo Vargas sketching soft-shell humanoid concepts beside sculpted clay models and sticky notes comparing friendly and uncanny silhouettes.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-04-first-stand/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-04-first-stand.jpg</image:loc>
+      <image:title>ORI lowered onto the concrete lab floor on a slack safety tether with wobbling knees while Priya monitors live lidar depth overlays on her tablet.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-05-failure-thermal/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p07-failure-thermal.jpg</image:loc>
+      <image:title>Comic-relief thermal-overload failure panel showing glowing magenta heat and smoke rising from an overheated hip actuator while a mortified Sam holds a fire extinguisher.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-06-cable-snag/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-06-cable-snag.jpg</image:loc>
+      <image:title>Low-angle action panel of ORI pitching forward after a loose power cable snags its ankle while Ada lunges for the gantry safety winch amid sparks.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-07-postmortem/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-07-postmortem.jpg</image:loc>
+      <image:title>Late-night engineering postmortem huddle with all five team members gathered around a disassembled titanium hip actuator, calipers, and copper stator coils.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-08-battery-swap/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-08-battery-swap.jpg</image:loc>
+      <image:title>Close-up of Sam Fuse Delacroix locking a glowing cyan-trimmed swappable battery cartridge into ORI's dorsal torso bay.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-09-sim2real-split/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p05-sim2real-split.jpg</image:loc>
+      <image:title>Vertical split-panel illustration: on the left, a glowing cyan digital twin sprints across a perfect simulation grid; on the right, the real humanoid ORI slips on a spilled coffee puddle.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-10-doorway-threshold/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i1-panel-10-doorway-threshold.jpg</image:loc>
+      <image:title>Silhouette of untethered humanoid ORI standing at the open roll-up garage door facing sunlit wet gravel as the five engineers watch from inside.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-11-walking-breakthrough/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p02-walking-breakthrough.jpg</image:loc>
+      <image:title>Bipedal humanoid robot ORI taking its first outdoor steps on wet gravel outside a glass-walled lab while the engineering team cheers behind the glass.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-1/panel-12-hand-closeup/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/p03-hand-closeup.jpg</image:loc>
+      <image:title>Macro close-up of a 22-DoF tendon-driven humanoid hand delicately holding a raw egg with glowing cyan and orange tactile pressure heat-map overlays on the fingertips.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://humanoidcomic.com/issue-2/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/issue-2.jpg</image:loc>
+      <image:title>HUMANOID COMIC Issue #2: Hands Down</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-01-morning-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI presents its two open tendon-driven hands on the workbench while Ada holds up an egg beside one hand and the crew gathers around.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-02-tendon-vs-direct.jpg</image:loc>
+      <image:title>Workshop bench comparing a slim tendon-driven robot forearm with a bulkier robot hand, while Ada points with her torque wrench and Leo inspects the joint motors.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-03-tendon-routing.jpg</image:loc>
+      <image:title>Close-up of Sam threading a glowing tendon through the pulleys of a cutaway robotic finger and forearm with tweezers and a magnifier.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-04-slack-pretension.jpg</image:loc>
+      <image:title>A robot hand on the bench with one finger drooping from a slack, wavy tendon while Ada adjusts a tensioning screw on the forearm spool and Priya watches a tension trace.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-05-antagonistic-pair.jpg</image:loc>
+      <image:title>Cutaway side view of a robotic finger with an orange flexor tendon on the palm side and a cyan extensor tendon on the back, while Kenji points at the opposing pair.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-06-underactuation-synergy.jpg</image:loc>
+      <image:title>ORI's tendon-driven hand cradling an egg, its fingers conforming around the shell, while Kenji watches with delight and Priya studies the finger postures.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-07-joint-encoders.jpg</image:loc>
+      <image:title>Priya calibrates a white robotic hand on a test stand, with glowing encoder rings at the finger joints and tension sensors where tendons enter the forearm, while Sam solders a sensor wire.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-08-tactile-fingertips.jpg</image:loc>
+      <image:title>Macro view of white robotic fingertips touching an egg, the fingertip pads lit by a grid of glowing cyan and orange tactile sensor dots where they press the shell.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-09-slip-detected.jpg</image:loc>
+      <image:title>Tense moment as an egg starts to slip between ORI's robotic fingertips with magenta vibration ripples, while Sam lunges to catch it and Kenji spills his coffee.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-10-friction-cone.jpg</image:loc>
+      <image:title>Ada explains force arrows and a friction cone sketched on a glass whiteboard while ORI's robotic hand holds an egg in a careful pinch and Leo listens.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-11-sim-to-real.jpg</image:loc>
+      <image:title>Split panel: above, a glowing cyan wireframe digital-twin hand grasps a simulated egg among ghost copies of eggs of different sizes; below, ORI's real hand grasps a real egg while Kenji compares them.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-12-egg-lifted.jpg</image:loc>
+      <image:title>Finale: ORI gently lifts a brown egg from the bench between its tendon-driven fingers, fingertips glowing cyan, while Ada, Kenji, Priya, Leo and Sam cheer.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-01-morning-brief/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-01-morning-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI presents its two open tendon-driven hands on the workbench while Ada holds up an egg beside one hand and the crew gathers around.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-02-tendon-vs-direct/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-02-tendon-vs-direct.jpg</image:loc>
+      <image:title>Workshop bench comparing a slim tendon-driven robot forearm with a bulkier robot hand, while Ada points with her torque wrench and Leo inspects the joint motors.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-03-tendon-routing/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-03-tendon-routing.jpg</image:loc>
+      <image:title>Close-up of Sam threading a glowing tendon through the pulleys of a cutaway robotic finger and forearm with tweezers and a magnifier.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-04-slack-pretension/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-04-slack-pretension.jpg</image:loc>
+      <image:title>A robot hand on the bench with one finger drooping from a slack, wavy tendon while Ada adjusts a tensioning screw on the forearm spool and Priya watches a tension trace.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-05-antagonistic-pair/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-05-antagonistic-pair.jpg</image:loc>
+      <image:title>Cutaway side view of a robotic finger with an orange flexor tendon on the palm side and a cyan extensor tendon on the back, while Kenji points at the opposing pair.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-06-underactuation-synergy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-06-underactuation-synergy.jpg</image:loc>
+      <image:title>ORI's tendon-driven hand cradling an egg, its fingers conforming around the shell, while Kenji watches with delight and Priya studies the finger postures.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-07-joint-encoders/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-07-joint-encoders.jpg</image:loc>
+      <image:title>Priya calibrates a white robotic hand on a test stand, with glowing encoder rings at the finger joints and tension sensors where tendons enter the forearm, while Sam solders a sensor wire.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-08-tactile-fingertips/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-08-tactile-fingertips.jpg</image:loc>
+      <image:title>Macro view of white robotic fingertips touching an egg, the fingertip pads lit by a grid of glowing cyan and orange tactile sensor dots where they press the shell.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-09-slip-detected/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-09-slip-detected.jpg</image:loc>
+      <image:title>Tense moment as an egg starts to slip between ORI's robotic fingertips with magenta vibration ripples, while Sam lunges to catch it and Kenji spills his coffee.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-10-friction-cone/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-10-friction-cone.jpg</image:loc>
+      <image:title>Ada explains force arrows and a friction cone sketched on a glass whiteboard while ORI's robotic hand holds an egg in a careful pinch and Leo listens.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-11-sim-to-real/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-11-sim-to-real.jpg</image:loc>
+      <image:title>Split panel: above, a glowing cyan wireframe digital-twin hand grasps a simulated egg among ghost copies of eggs of different sizes; below, ORI's real hand grasps a real egg while Kenji compares them.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-2/panel-12-egg-lifted/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i2-panel-12-egg-lifted.jpg</image:loc>
+      <image:title>Finale: ORI gently lifts a brown egg from the bench between its tendon-driven fingers, fingertips glowing cyan, while Ada, Kenji, Priya, Leo and Sam cheer.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://humanoidcomic.com/issue-3/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/issue-3.jpg</image:loc>
+      <image:title>HUMANOID COMIC Issue #3: Two Speeds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-01-new-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI holds the intact egg beside a cluttered test counter while Ada gives it a spoken instruction and Kenji studies a tangled flowchart of hand-written task modules on the wall monitor.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-02-vla-model.jpg</image:loc>
+      <image:title>A glowing neural network hologram above ORI takes in camera images and a speech ribbon on the left and sends streams of orange motion arrows out to ORI's arms, hands and legs, while Priya and Leo watch.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-03-dual-system.jpg</image:loc>
+      <image:title>Dual-system robot brain: a calm glowing cyan brain hologram above ORI's head takes in the scene and a speech ribbon, and a single beam of light streams down into a fast orange control module in ORI's chest that pulses out to the limbs, while Kenji and Priya point.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-04-action-chunking.jpg</image:loc>
+      <image:title>ORI reaches toward a bowl on the counter, with a fan of translucent ghost copies of its arm and hand in successive future positions along one smooth arc, while Leo traces the arc and Sam watches.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-05-flow-matching.jpg</image:loc>
+      <image:title>Flow matching: a swirling cloud of scattered noise particles and chaotic arrows on the left straightens into smooth parallel orange streamlines that converge on ORI's hand placing the egg into a bowl, while Priya and Kenji watch.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-06-fast-tokens.jpg</image:loc>
+      <image:title>A holographic screen shows a dense jagged high-frequency joint signal on the left and the same motion as a few smooth waves on the right with a short row of glowing orange token blocks beneath, while Leo points at the tokens and Priya compares the waveforms; ORI stands beside the screen.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-07-data-pyramid.jpg</image:loc>
+      <image:title>A glowing holographic data pyramid in the lab: the wide base shows many first-person scenes of humans doing everyday tasks, the middle tier shows simulated robots in grid worlds, and the narrow top shows operators in VR headsets teleoperating a robot, while Ada points at the tiers and Kenji and ORI look on.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-08-parallel-sim.jpg</image:loc>
+      <image:title>A vast glowing cyan simulation grid filled with hundreds of identical copies of the white humanoid robot ORI practising walking and balancing on different terrain tiles, with the real ORI in the foreground and Kenji and Priya watching.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-09-mocap-retarget.jpg</image:loc>
+      <image:title>Sam in a black motion-capture suit with reflective markers holds a dynamic pose with one leg lifted, while ORI mirrors the same pose beside Sam, with glowing cyan skeleton lines mapping Sam's joints onto ORI's joints; Leo watches with a tablet.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-10-latency-compute.jpg</image:loc>
+      <image:title>ORI's torso panel is open, revealing a glowing on-board computer module, surrounded by a holographic timing ring with arrows looping from ORI's camera eyes to the computer and out to the joints, while Priya holds a stopwatch and Ada inspects the computer.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-11-safety-eval.jpg</image:loc>
+      <image:title>ORI walks across the lab carrying a bowl with the egg inside a glowing cyan safety circle projected on the floor, while Sam holds a red emergency-stop button, a padded mat lies nearby, a holographic checklist of test scenarios floats beside them, and Ada and Leo watch from behind a safety line.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-12-bowl-delivered.jpg</image:loc>
+      <image:title>Finale: ORI walks confidently across the robotics lab carrying a bowl with the brown egg safely inside, while Ada, Kenji, Priya, Leo and Sam cheer, and a large screen behind shows a glowing two-level robot brain connected to a walking body.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-01-new-brief/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-01-new-brief.jpg</image:loc>
+      <image:title>Morning in the robotics lab: ORI holds the intact egg beside a cluttered test counter while Ada gives it a spoken instruction and Kenji studies a tangled flowchart of hand-written task modules on the wall monitor.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-02-vla-model/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-02-vla-model.jpg</image:loc>
+      <image:title>A glowing neural network hologram above ORI takes in camera images and a speech ribbon on the left and sends streams of orange motion arrows out to ORI's arms, hands and legs, while Priya and Leo watch.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-03-dual-system/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-03-dual-system.jpg</image:loc>
+      <image:title>Dual-system robot brain: a calm glowing cyan brain hologram above ORI's head takes in the scene and a speech ribbon, and a single beam of light streams down into a fast orange control module in ORI's chest that pulses out to the limbs, while Kenji and Priya point.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-04-action-chunking/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-04-action-chunking.jpg</image:loc>
+      <image:title>ORI reaches toward a bowl on the counter, with a fan of translucent ghost copies of its arm and hand in successive future positions along one smooth arc, while Leo traces the arc and Sam watches.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-05-flow-matching/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-05-flow-matching.jpg</image:loc>
+      <image:title>Flow matching: a swirling cloud of scattered noise particles and chaotic arrows on the left straightens into smooth parallel orange streamlines that converge on ORI's hand placing the egg into a bowl, while Priya and Kenji watch.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-06-fast-tokens/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-06-fast-tokens.jpg</image:loc>
+      <image:title>A holographic screen shows a dense jagged high-frequency joint signal on the left and the same motion as a few smooth waves on the right with a short row of glowing orange token blocks beneath, while Leo points at the tokens and Priya compares the waveforms; ORI stands beside the screen.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-07-data-pyramid/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-07-data-pyramid.jpg</image:loc>
+      <image:title>A glowing holographic data pyramid in the lab: the wide base shows many first-person scenes of humans doing everyday tasks, the middle tier shows simulated robots in grid worlds, and the narrow top shows operators in VR headsets teleoperating a robot, while Ada points at the tiers and Kenji and ORI look on.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-08-parallel-sim/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-08-parallel-sim.jpg</image:loc>
+      <image:title>A vast glowing cyan simulation grid filled with hundreds of identical copies of the white humanoid robot ORI practising walking and balancing on different terrain tiles, with the real ORI in the foreground and Kenji and Priya watching.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-09-mocap-retarget/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-09-mocap-retarget.jpg</image:loc>
+      <image:title>Sam in a black motion-capture suit with reflective markers holds a dynamic pose with one leg lifted, while ORI mirrors the same pose beside Sam, with glowing cyan skeleton lines mapping Sam's joints onto ORI's joints; Leo watches with a tablet.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-10-latency-compute/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-10-latency-compute.jpg</image:loc>
+      <image:title>ORI's torso panel is open, revealing a glowing on-board computer module, surrounded by a holographic timing ring with arrows looping from ORI's camera eyes to the computer and out to the joints, while Priya holds a stopwatch and Ada inspects the computer.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-11-safety-eval/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-11-safety-eval.jpg</image:loc>
+      <image:title>ORI walks across the lab carrying a bowl with the egg inside a glowing cyan safety circle projected on the floor, while Sam holds a red emergency-stop button, a padded mat lies nearby, a holographic checklist of test scenarios floats beside them, and Ada and Leo watch from behind a safety line.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/issue-3/panel-12-bowl-delivered/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/art/i3-panel-12-bowl-delivered.jpg</image:loc>
+      <image:title>Finale: ORI walks confidently across the robotics lab carrying a bowl with the brown egg safely inside, while Ada, Kenji, Priya, Leo and Sam cheer, and a large screen behind shows a glowing two-level robot brain connected to a walking body.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/learn.jpg</image:loc>
+      <image:title>HUMANOID COMIC learning hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/humanoid-locomotion-and-balance/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-humanoid-locomotion-and-balance.jpg</image:loc>
+      <image:title>Humanoid Locomotion and Balance</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/humanoid-actuators-power-and-safety/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-humanoid-actuators-power-and-safety.jpg</image:loc>
+      <image:title>Humanoid Actuators, Power and Safety</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/dexterous-hands-and-tendon-actuation/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-dexterous-hands-and-tendon-actuation.jpg</image:loc>
+      <image:title>Dexterous Hands and Tendon Actuation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/tactile-sensing-and-grip-force/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-tactile-sensing-and-grip-force.jpg</image:loc>
+      <image:title>Tactile Sensing and Grip Force</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/humanoid-foundation-models/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-humanoid-foundation-models.jpg</image:loc>
+      <image:title>Humanoid Foundation Models and VLAs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/whole-body-control-and-sim-to-real/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-whole-body-control-and-sim-to-real.jpg</image:loc>
+      <image:title>Whole-Body Control and Sim-to-Real</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/learn/motion-retargeting/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/topic-motion-retargeting.jpg</image:loc>
+      <image:title>Human Motion Imitation and Retargeting</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/glossary/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/glossary.jpg</image:loc>
+      <image:title>Humanoid robotics glossary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/references/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/references.jpg</image:loc>
+      <image:title>HUMANOID COMIC references</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://humanoidcomic.com/press/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://humanoidcomic.com/license/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://humanoidcomic.com/accessibility/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/license/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>

@@ -1,0 +1,37 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "HUMANOID COMIC — Humanoid Robot Research & Development, Panel by Panel",
+  "home_page_url": "https://humanoidcomic.com/",
+  "feed_url": "https://humanoidcomic.com/feed.json",
+  "description": "Humanoid robot research and development taught through comics: locomotion, actuators, dexterous tendon hands, tactile sensing, foundation models and whole-body control.",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://humanoidcomic.com/issue-3/",
+      "url": "https://humanoidcomic.com/issue-3/",
+      "title": "Issue #3: Two Speeds — Humanoid Foundation Models and Whole-Body Control",
+      "summary": "Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab. The egg is safe. Now ORI must understand \"put it in the bowl and bring it to Sam\" and keep its balance doing it.",
+      "content_html": "<p>Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab.</p><ol><li><a href=\"https://humanoidcomic.com/issue-3/panel-01-new-brief/\">From Hand-Written Pipelines to End-to-End Policies</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-02-vla-model/\">Vision-Language-Action (VLA) Models</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-03-dual-system/\">Dual-System VLAs: Slow System 2, Fast System 1</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-04-action-chunking/\">Action Chunking (ACT)</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-05-flow-matching/\">Diffusion and Flow-Matching Action Heads</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-06-fast-tokens/\">Action Tokenization and FAST</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-07-data-pyramid/\">The Data Pyramid and Cross-Embodiment Training</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-08-parallel-sim/\">Whole-Body Control with RL in Massively Parallel Simulation</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-09-mocap-retarget/\">Human Motion Imitation and Retargeting</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-10-latency-compute/\">Latency Budgets and On-Board Compute</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-11-safety-eval/\">Safety, Failure Modes and Evaluation</a></li><li><a href=\"https://humanoidcomic.com/issue-3/panel-12-bowl-delivered/\">Putting It Together: A Foundation Model on a Whole Body</a></li></ol>",
+      "image": "https://humanoidcomic.com/og/issue-3.jpg",
+      "date_published": "2026-12-29T11:30:00Z"
+    },
+    {
+      "id": "https://humanoidcomic.com/issue-2/",
+      "url": "https://humanoidcomic.com/issue-2/",
+      "title": "Issue #2: Hands Down — Dexterous Humanoid Hands and Tendon Actuation",
+      "summary": "Twenty-two joints, tendon drives, tactile fingertips and the grip force that lifts one egg without cracking it. Walking was the warm-up. Now ORI's 22-DoF tendon hands have to pick up one egg without cracking it.",
+      "content_html": "<p>Twenty-two joints, tendon drives, tactile fingertips and the grip force that lifts one egg without cracking it.</p><ol><li><a href=\"https://humanoidcomic.com/issue-2/panel-01-morning-brief/\">Counting Degrees of Freedom: Why 22</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-02-tendon-vs-direct/\">Tendon Drive vs. Direct Drive in the Joints</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-03-tendon-routing/\">Tendon Routing and the Capstan Equation</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-04-slack-pretension/\">Pretension, Slack and Tendon Stretch</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-05-antagonistic-pair/\">Antagonistic Tendons: 2n or n+1</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-06-underactuation-synergy/\">Underactuation and Postural Synergies</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-07-joint-encoders/\">Joint Encoders and Tendon Tension Sensing</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-08-tactile-fingertips/\">Fingertip Tactile Arrays</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-09-slip-detected/\">Slip Detection and Grip-Force Reflexes</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-10-friction-cone/\">Friction Cone and Minimum Grip Force</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-11-sim-to-real/\">Sim-to-Real and Domain Randomization for Grasping</a></li><li><a href=\"https://humanoidcomic.com/issue-2/panel-12-egg-lifted/\">Putting It Together: A Gentle, Stable Grasp</a></li></ol>",
+      "image": "https://humanoidcomic.com/og/issue-2.jpg",
+      "date_published": "2026-12-29T10:30:00Z"
+    },
+    {
+      "id": "https://humanoidcomic.com/issue-1/",
+      "url": "https://humanoidcomic.com/issue-1/",
+      "title": "Issue #1: First Steps — Humanoid Locomotion, Actuators and Sim-to-Real",
+      "summary": "Getting ORI out of the gantry and onto wet gravel without melting a hip. Six engineers, one untested bipedal prototype, and a puddle of rain waiting outside the bay door.",
+      "content_html": "<p>Getting ORI out of the gantry and onto wet gravel without melting a hip.</p><ol><li><a href=\"https://humanoidcomic.com/issue-1/panel-01-gantry-wake/\">Quasi-Direct-Drive (QDD) Hip Actuators</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-02-sim-confidence/\">Domain Randomization vs. Unmodeled Dynamics</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-03-design-studio/\">Serviceable Soft-Shell Industrial Design</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-04-first-stand/\">Ankle Stiffness &amp; Contact Impedance</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-05-failure-thermal/\">Actuator Thermal Envelopes (Continuous vs. Peak)</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-06-cable-snag/\">Hardware Safety Interlocks &amp; Tether Hazards</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-07-postmortem/\">Knee Singularity vs. Energy Efficiency</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-08-battery-swap/\">Swappable Torso Battery &amp; Thermal Path</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-09-sim2real-split/\">Closing the Sim-to-Real Friction Gap</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-10-doorway-threshold/\">Multi-Camera Perception &amp; Elevation Mapping</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-11-walking-breakthrough/\">Compliant Foot-Strike on Granular Terrain</a></li><li><a href=\"https://humanoidcomic.com/issue-1/panel-12-hand-closeup/\">Teaser: Dexterous Hands &amp; Tactile Skin (Concept)</a></li></ol>",
+      "image": "https://humanoidcomic.com/og/issue-1.jpg",
+      "date_published": "2026-12-29T09:30:00Z"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Press Kit",
+export const metadata: Metadata = pageMetadata({
+  title: "Press Kit: Logos, Cover Art and Boilerplate",
   description: "Logos, palette tokens, cover art, and boilerplate for HUMANOID COMIC.",
-  alternates: { canonical: "https://humanoidcomic.com/press/" },
-};
+  path: "/press/",
+});
 
 const SWATCHES = [
   { name: "Deep Graphite", hex: "#0B0E14" },

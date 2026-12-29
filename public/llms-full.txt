@@ -1,0 +1,798 @@
+# HUMANOID COMIC
+
+> Humanoid robot research and development taught through comics: locomotion, actuators, dexterous tendon hands, tactile sensing, foundation models and whole-body control. Three 12-panel issues, each a lesson in advanced humanoid design and development, with engineering notes, full transcripts and cited sources.
+
+## Issues
+
+- [Issue #1: First Steps — Humanoid Locomotion, Actuators and Sim-to-Real](https://humanoidcomic.com/issue-1/): Getting ORI out of the gantry and onto wet gravel without melting a hip.
+- [Issue #2: Hands Down — Dexterous Humanoid Hands and Tendon Actuation](https://humanoidcomic.com/issue-2/): Twenty-two joints, tendon drives, tactile fingertips and the grip force that lifts one egg without cracking it.
+- [Issue #3: Two Speeds — Humanoid Foundation Models and Whole-Body Control](https://humanoidcomic.com/issue-3/): Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab.
+
+## Topics
+
+- [All topics](https://humanoidcomic.com/learn/)
+- [Humanoid Locomotion and Balance](https://humanoidcomic.com/learn/humanoid-locomotion-and-balance/)
+- [Humanoid Actuators, Power and Safety](https://humanoidcomic.com/learn/humanoid-actuators-power-and-safety/)
+- [Dexterous Hands and Tendon Actuation](https://humanoidcomic.com/learn/dexterous-hands-and-tendon-actuation/)
+- [Tactile Sensing and Grip Force](https://humanoidcomic.com/learn/tactile-sensing-and-grip-force/)
+- [Humanoid Foundation Models and VLAs](https://humanoidcomic.com/learn/humanoid-foundation-models/)
+- [Whole-Body Control and Sim-to-Real](https://humanoidcomic.com/learn/whole-body-control-and-sim-to-real/)
+- [Human Motion Imitation and Retargeting](https://humanoidcomic.com/learn/motion-retargeting/)
+
+## Reference
+
+- [Glossary of humanoid R&D terms](https://humanoidcomic.com/glossary/)
+- [References cited in every issue](https://humanoidcomic.com/references/)
+- [RSS feed](https://humanoidcomic.com/feed.xml)
+- [Atom feed](https://humanoidcomic.com/atom.xml)
+- [JSON feed](https://humanoidcomic.com/feed.json)
+
+## Lessons by panel
+
+### Issue #1: First Steps
+
+- [Panel 1: Quasi-Direct-Drive (QDD) Hip Actuators](https://humanoidcomic.com/issue-1/panel-01-gantry-wake/)
+- [Panel 2: Domain Randomization vs. Unmodeled Dynamics](https://humanoidcomic.com/issue-1/panel-02-sim-confidence/)
+- [Panel 3: Serviceable Soft-Shell Industrial Design](https://humanoidcomic.com/issue-1/panel-03-design-studio/)
+- [Panel 4: Ankle Stiffness & Contact Impedance](https://humanoidcomic.com/issue-1/panel-04-first-stand/)
+- [Panel 5: Actuator Thermal Envelopes (Continuous vs. Peak)](https://humanoidcomic.com/issue-1/panel-05-failure-thermal/)
+- [Panel 6: Hardware Safety Interlocks & Tether Hazards](https://humanoidcomic.com/issue-1/panel-06-cable-snag/)
+- [Panel 7: Knee Singularity vs. Energy Efficiency](https://humanoidcomic.com/issue-1/panel-07-postmortem/)
+- [Panel 8: Swappable Torso Battery & Thermal Path](https://humanoidcomic.com/issue-1/panel-08-battery-swap/)
+- [Panel 9: Closing the Sim-to-Real Friction Gap](https://humanoidcomic.com/issue-1/panel-09-sim2real-split/)
+- [Panel 10: Multi-Camera Perception & Elevation Mapping](https://humanoidcomic.com/issue-1/panel-10-doorway-threshold/)
+- [Panel 11: Compliant Foot-Strike on Granular Terrain](https://humanoidcomic.com/issue-1/panel-11-walking-breakthrough/)
+- [Panel 12: Teaser: Dexterous Hands & Tactile Skin (Concept)](https://humanoidcomic.com/issue-1/panel-12-hand-closeup/)
+
+### Issue #2: Hands Down
+
+- [Panel 1: Counting Degrees of Freedom: Why 22](https://humanoidcomic.com/issue-2/panel-01-morning-brief/)
+- [Panel 2: Tendon Drive vs. Direct Drive in the Joints](https://humanoidcomic.com/issue-2/panel-02-tendon-vs-direct/)
+- [Panel 3: Tendon Routing and the Capstan Equation](https://humanoidcomic.com/issue-2/panel-03-tendon-routing/)
+- [Panel 4: Pretension, Slack and Tendon Stretch](https://humanoidcomic.com/issue-2/panel-04-slack-pretension/)
+- [Panel 5: Antagonistic Tendons: 2n or n+1](https://humanoidcomic.com/issue-2/panel-05-antagonistic-pair/)
+- [Panel 6: Underactuation and Postural Synergies](https://humanoidcomic.com/issue-2/panel-06-underactuation-synergy/)
+- [Panel 7: Joint Encoders and Tendon Tension Sensing](https://humanoidcomic.com/issue-2/panel-07-joint-encoders/)
+- [Panel 8: Fingertip Tactile Arrays](https://humanoidcomic.com/issue-2/panel-08-tactile-fingertips/)
+- [Panel 9: Slip Detection and Grip-Force Reflexes](https://humanoidcomic.com/issue-2/panel-09-slip-detected/)
+- [Panel 10: Friction Cone and Minimum Grip Force](https://humanoidcomic.com/issue-2/panel-10-friction-cone/)
+- [Panel 11: Sim-to-Real and Domain Randomization for Grasping](https://humanoidcomic.com/issue-2/panel-11-sim-to-real/)
+- [Panel 12: Putting It Together: A Gentle, Stable Grasp](https://humanoidcomic.com/issue-2/panel-12-egg-lifted/)
+
+### Issue #3: Two Speeds
+
+- [Panel 1: From Hand-Written Pipelines to End-to-End Policies](https://humanoidcomic.com/issue-3/panel-01-new-brief/)
+- [Panel 2: Vision-Language-Action (VLA) Models](https://humanoidcomic.com/issue-3/panel-02-vla-model/)
+- [Panel 3: Dual-System VLAs: Slow System 2, Fast System 1](https://humanoidcomic.com/issue-3/panel-03-dual-system/)
+- [Panel 4: Action Chunking (ACT)](https://humanoidcomic.com/issue-3/panel-04-action-chunking/)
+- [Panel 5: Diffusion and Flow-Matching Action Heads](https://humanoidcomic.com/issue-3/panel-05-flow-matching/)
+- [Panel 6: Action Tokenization and FAST](https://humanoidcomic.com/issue-3/panel-06-fast-tokens/)
+- [Panel 7: The Data Pyramid and Cross-Embodiment Training](https://humanoidcomic.com/issue-3/panel-07-data-pyramid/)
+- [Panel 8: Whole-Body Control with RL in Massively Parallel Simulation](https://humanoidcomic.com/issue-3/panel-08-parallel-sim/)
+- [Panel 9: Human Motion Imitation and Retargeting](https://humanoidcomic.com/issue-3/panel-09-mocap-retarget/)
+- [Panel 10: Latency Budgets and On-Board Compute](https://humanoidcomic.com/issue-3/panel-10-latency-compute/)
+- [Panel 11: Safety, Failure Modes and Evaluation](https://humanoidcomic.com/issue-3/panel-11-safety-eval/)
+- [Panel 12: Putting It Together: A Foundation Model on a Whole Body](https://humanoidcomic.com/issue-3/panel-12-bowl-delivered/)
+
+
+---
+
+# Full curriculum
+
+## Issue #1: First Steps — Humanoid Locomotion, Actuators and Sim-to-Real
+
+Getting ORI out of the gantry and onto wet gravel without melting a hip.
+
+### Panel 1: Quasi-Direct-Drive (QDD) Hip Actuators
+
+URL: https://humanoidcomic.com/issue-1/panel-01-gantry-wake/
+
+Dialogue:
+- Ada Okafor: Hip yaw bolts torqued to 18 N·m. If this gearbox shears on step one, Kenji is buying dinner for a month.
+- ORI: IMU calibrated. Joint encoders nominal. Morning, crew.
+
+Transcript: Panel 1 (Dawn in the robotics garage): ORI hangs from the overhead steel gantry as its cyan visor boots up. Ada Okafor tightens a titanium hip bolt with her torque wrench and warns Kenji about gearbox shear. ORI reports nominal IMU and encoder calibration.
+
+Lesson: Low gear ratios (6:1 to 10:1) keep reflected inertia low so ORI can absorb foot-strike impacts without shredding teeth, trading peak static holding torque for backdrivability.
+
+Trade-off: High transparency & impact resilience vs. higher copper I²R heating when holding bent-knee poses.
+
+Source: [MIT Cheetah QDD Actuator Design (Wensing et al.)](https://ieeexplore.ieee.org/document/7989376)
+
+### Panel 2: Domain Randomization vs. Unmodeled Dynamics
+
+URL: https://humanoidcomic.com/issue-1/panel-02-sim-confidence/
+
+Dialogue:
+- Kenji Mori: Four million episodes in parallel sim! Zero falls across random friction, slopes, and push disturbances. We are basically done.
+- Priya Raman: Your simulator still assumes zero cable drag and infinitely stiff floor bolts, Kenji.
+
+Transcript: Panel 2 (Control bay): Kenji Mori holds two coffee cups and points proudly at a digital-twin humanoid clearing obstacles in simulation. Priya calmly reminds him the sim ignores cable drag and real structural compliance.
+
+Lesson: Massively parallel GPU RL policies learn robust locomotion in minutes, but unmodeled latency, actuator backlash, and tethered umbilical torque can still break policies on hardware.
+
+Trade-off: Wider randomization improves transfer safety vs. overly conservative, stiff walking gaits.
+
+Source: [Sim-to-Real Transfer in Deep RL for Robotics](https://arxiv.org/abs/2009.13303)
+
+### Panel 3: Serviceable Soft-Shell Industrial Design
+
+URL: https://humanoidcomic.com/issue-1/panel-03-design-studio/
+
+Dialogue:
+- Leo Vargas: Before you bolt bare aluminum everywhere: people trust a machine whose posture they can read in half a second. Rounded shoulders, clear gaze bar, zero uncanny eyes.
+- Ada Okafor: Make the chest shell pop off with two quarter-turn latches and you have a deal.
+
+Transcript: Panel 3 (Design studio): Leo Vargas sketches soft-shell curves next to clay models and sticky notes comparing friendly vs. uncanny forms. Ada insists any outer shell must open with two quick-release latches.
+
+Lesson: Compliant outer panels reduce pinch hazards and human anxiety, but they must never trap heat or require 24 fasteners to reach a blown fuse.
+
+Trade-off: Friendly sculpted exterior vs. rapid field maintainability and airflow.
+
+Source: [ISO 10218 & Human-Robot Safety Principles](https://www.iso.org/standard/73933.html)
+
+### Panel 4: Ankle Stiffness & Contact Impedance
+
+URL: https://humanoidcomic.com/issue-1/panel-04-first-stand/
+
+Dialogue:
+- Priya Raman: Gantry slack. Full 58 kg on its own feet. Ankle pitch oscillating at 14 Hz — dialing damping up now.
+- ORI: Gravity confirmed. Concrete is less forgiving than MuJoCo.
+
+Transcript: Panel 4 (Lab floor): ORI stands under its own weight on concrete with a slack safety tether, knees wobbling slightly as Priya tunes damping from her live lidar tablet.
+
+Lesson: Standing quietly is surprisingly hard for low-gearing humanoids: small encoder quantization and control loop delay can excite ankle limit cycles on stiff concrete.
+
+Trade-off: High PD gains for crisp posture vs. low impedance to avoid high-frequency chatter.
+
+Source: [Whole-Body Control for Humanoid Robots](https://arxiv.org/abs/2306.03810)
+
+### Panel 5: Actuator Thermal Envelopes (Continuous vs. Peak)
+
+URL: https://humanoidcomic.com/issue-1/panel-05-failure-thermal/
+
+Dialogue:
+- Sam "Fuse" Delacroix: HIP STATOR AT 118°C! WHO LEFT THE CURRENT LIMIT AT 45 AMPS?!
+- Kenji Mori: In my defense, the simulator does not model smell!
+
+Transcript: Panel 5 (Thermal failure): Magenta heat and smoke wisps curl off an overheated hip actuator as a mortified Sam grabs a fire extinguisher and yells about the 45-amp current limit.
+
+Lesson: Peak torque ratings only last a few seconds before stator windings overheat. Continuous torque is dictated by heat rejection through the housing and airflow path.
+
+Trade-off: Aggressive peak current for recovery steps vs. thermal derating and coil longevity.
+
+Source: [Thermal Modeling of Electric Motor Actuators](https://ieeexplore.ieee.org/document/8794132)
+
+### Panel 6: Hardware Safety Interlocks & Tether Hazards
+
+URL: https://humanoidcomic.com/issue-1/panel-06-cable-snag/
+
+Dialogue:
+- Ada Okafor: CABLE SNAG ON LEFT ANKLE! CATCH THE WINCH!
+- Sam "Fuse" Delacroix: E-stop triggered! Zero broken castings — just my pride and one bruised shin guard.
+
+Transcript: Panel 6 (Action panel): A thick power cable snags ORI's left ankle mid-stride, pitching the robot forward in a shower of sparks as Ada dives for the gantry winch and Sam hits the E-stop.
+
+Lesson: An independent hardware safety MCU must cut gate-drive power in under 5 ms regardless of what the main AI compute module is doing. Ironically, lab power tethers cause a huge fraction of early falls.
+
+Trade-off: Unlimited bench power via tether vs. snag risk and unrealistic torso mass distribution.
+
+Source: [Functional Safety IEC 61508 Overview](https://www.iec.ch/functional-safety)
+
+### Panel 7: Knee Singularity vs. Energy Efficiency
+
+URL: https://humanoidcomic.com/issue-1/panel-07-postmortem/
+
+Dialogue:
+- Ada Okafor: Good news: the planetary carrier survived. Bad news: we need straighter knee posture in stance so the hips stop cooking at 200 watts.
+- Priya Raman: And we ditch the tether. Put Sam's quick-swap pack in the torso and let my depth head map the doorway.
+
+Transcript: Panel 7 (Late-night postmortem): Under warm desk lamps, all five engineers inspect the disassembled hip actuator. Ada prescribes a straighter stance posture while Priya proposes going untethered.
+
+Lesson: Humans walk with nearly straight knees to let bone carry vertical load instead of muscle. Early RL policies love deep-crouch gaits because they are easy to stabilize—until battery life drops in half.
+
+Trade-off: Bent-knee stability margin vs. straight-knee metabolic efficiency and thermal headroom.
+
+Source: [Energy-Efficient Bipedal Locomotion Survey](https://arxiv.org/abs/2204.02311)
+
+### Panel 8: Swappable Torso Battery & Thermal Path
+
+URL: https://humanoidcomic.com/issue-1/panel-08-battery-swap/
+
+Dialogue:
+- Sam "Fuse" Delacroix: 48V swappable pack locked. Hot-swap capacitor bridge keeps the compute board alive during a 15-second battery change.
+- Leo Vargas: And the dorsal shell still closes flush. Look at that seam line.
+
+Transcript: Panel 8 (Battery swap): Close-up of Sam locking a glowing cyan 48V swappable battery cartridge into ORI's back torso bay with a crisp mechanical latch.
+
+Lesson: Placing the battery near the torso center of mass minimizes limb inertia. A small onboard buffer rail prevents full Linux/AI reboots during pack swaps.
+
+Trade-off: Fast uptime via swappable packs vs. connector weight, latching complexity, and cell balancing.
+
+Source: [High-Discharge Battery Pack Design for Mobile Robotics](https://batteryuniversity.com/articles)
+
+### Panel 9: Closing the Sim-to-Real Friction Gap
+
+URL: https://humanoidcomic.com/issue-1/panel-09-sim2real-split/
+
+Dialogue:
+- Kenji Mori: Okay, I added wet-surface friction randomization AND latency jitter. Look how clean the digital twin is—
+- Ada Okafor: Kenji, someone spilled espresso by bay two. And ORI actually caught itself on the second step!
+
+Transcript: Panel 9 (Sim2Real split): On the left, ORI's digital twin glides across a pristine neon grid. On the right, real ORI slips on a coffee puddle in the lab—yet recovers balance.
+
+Lesson: Adding 15–25 ms randomized action latency and low-friction patch impulses in training teaches reactive ankle-roll and hip-abduction recovery reflexes.
+
+Trade-off: Training for extreme slip recovery vs. smooth nominal foot placement.
+
+Source: [Learning Agile and Dynamic Motor Skills for Legged Robots](https://arxiv.org/abs/1901.08652)
+
+### Panel 10: Multi-Camera Perception & Elevation Mapping
+
+URL: https://humanoidcomic.com/issue-1/panel-10-doorway-threshold/
+
+Dialogue:
+- Priya Raman: Tether unclipped. Multi-camera depth maps wet gravel at 60 Hz. Safety MCU armed.
+- Ada Okafor: No gantry. No excuses. Walk it out, ORI.
+
+Transcript: Panel 10 (Doorway threshold): Untethered ORI stands silhouetted at the open roll-up garage door facing sunlit wet gravel as the five engineers watch intently from inside.
+
+Lesson: Stereo RGB-D plus IMU fusion builds a local 2.5D height map around the feet so the policy anticipates gravel shifts and curb drops before contact.
+
+Trade-off: Rich onboard visual perception vs. compute power draw and motion blur outdoors.
+
+Source: [Perceptive Locomotion in Rough Terrain](https://www.science.org/doi/10.1126/scirobotics.abk2822)
+
+### Panel 11: Compliant Foot-Strike on Granular Terrain
+
+URL: https://humanoidcomic.com/issue-1/panel-11-walking-breakthrough/
+
+Dialogue:
+- Kenji Mori: TWELVE STEPS ON WET GRAVEL! ZERO THERMAL ALERTS! WE DID IT!
+- ORI: Outdoor traction nominal. Gravel sounds satisfying.
+
+Transcript: Panel 11 (Breakthrough): ORI strides confidently across rain-wet gravel outside the glass lab wall while the entire five-person team cheers behind the window.
+
+Lesson: Wet gravel shifts unpredictably under heel strike. Combining compliant rubber soles with proprioceptive torque estimation lets the controller adapt within a single 2 ms control tick.
+
+Trade-off: Soft compliant sole pads for grip vs. wear rate and sole thickness error.
+
+Source: [Proprioceptive State Estimation for Bipeds](https://arxiv.org/abs/2304.06044)
+
+### Panel 12: Teaser: Dexterous Hands & Tactile Skin (Concept)
+
+URL: https://humanoidcomic.com/issue-1/panel-12-hand-closeup/
+
+Dialogue:
+- Ada Okafor: Walking was the warm-up. Tomorrow we wire the 22-DoF tendon hands.
+- Leo Vargas: Twenty-two joints. One egg. Zero margin for error.
+
+Transcript: Panel 12 (Epilogue teaser): Macro close-up of a 22-DoF tendon-driven hand delicately cradling a raw egg with glowing fingertip pressure heat maps, teasing Issue #2: Hands Down.
+
+Lesson: Moving from locomotion to dexterous manipulation multiplies packaging constraints: fitting actuators, tendons, and fingertip force sensors into human-hand volume is the next frontier.
+
+Trade-off: Forearm-mounted tendon drive for slim fingers vs. friction, stretch, and calibration drift.
+
+Source: [Dexterous Robotic Hands Review](https://arxiv.org/abs/2303.00547)
+
+## Issue #2: Hands Down — Dexterous Humanoid Hands and Tendon Actuation
+
+Twenty-two joints, tendon drives, tactile fingertips and the grip force that lifts one egg without cracking it.
+
+### Panel 1: Counting Degrees of Freedom: Why 22
+
+URL: https://humanoidcomic.com/issue-2/panel-01-morning-brief/
+
+Dialogue:
+- Ada Okafor: Yesterday: twelve steps. Today: one egg, held by a 22-DoF tendon hand.
+- Leo Vargas: Twenty-two joints in a palm-sized package. Where do they all go?
+
+Transcript: Panel 1 (Morning bench): ORI lays both open tendon-driven hands on the workbench. Ada Okafor holds up an egg beside one hand and sets the day's goal: pick up the egg with the 22-DoF tendon hands. Leo Vargas asks where twenty-two joints fit in a palm-sized package.
+
+Lesson: Degrees of freedom (DoF) are the independent motions a mechanism allows. Modelled like a human hand, each of the four fingers has 4 DoF: flexion/extension and abduction/adduction at the knuckle (MCP), plus flexion at the PIP and DIP joints. The thumb has about 5 DoF, including its saddle-shaped carpometacarpal joint that makes opposition possible. That gives 4 × 4 + 5 = 21. The 22nd DoF is in the palm: the carpometacarpal joints of the ring and little fingers let the palm cup around an object and turn the little finger toward the thumb. Joints and DoF are not the same as actuators. The Shadow Dexterous Hand, for example, has 24 movements but 20 motor units, because each finger's distal joint is coupled to its middle joint, much like a human finger.
+
+Engineering note: A common robotics model gives each finger 4 DoF (MCP flexion and abduction, PIP, DIP) and the thumb 5, so 4×4 + 5 = 21 for the digits. ORI's 22nd DoF is the palm: the ring and little fingers' carpometacarpal joints let the palm cup and oppose the thumb. DoF count joints, not actuators; coupled joints share one.
+
+Trade-off: More DoF means more grasp types and in-hand adjustment vs. more tendons, sensors and calibration.
+
+Source: [Shadow Dexterous Hand Technical Specification](https://www.shadowrobot.com/wp-content/uploads/2024/06/20240610-UPDATED-shadow_dexterous_hand_e_technical_specification.pdf)
+
+### Panel 2: Tendon Drive vs. Direct Drive in the Joints
+
+URL: https://humanoidcomic.com/issue-2/panel-02-tendon-vs-direct/
+
+Dialogue:
+- Leo Vargas: Motors inside the knuckles? Then every finger is a fat sausage.
+- Ada Okafor: So the motors live in the forearm, and tendons pull the fingers.
+
+Transcript: Panel 2 (Actuation debate): Leo Vargas objects to motors inside the knuckles because they make the fingers bulky. Ada Okafor decides the motors will sit in the forearm and pull the fingers through tendons.
+
+Lesson: Where the motors go decides the hand's shape. Direct drive, or a motor with a gearbox inside each joint, gives a stiff transmission with little friction and no stretch, and joint torque is easy to know from motor current. The price is bulk and mass at the end of the arm: every gram in a finger adds inertia the wrist and arm must accelerate. Tendon drive puts the motors in the forearm and pulls each joint through cables, so the fingers can be slim and human-sized. The DLR Hand II integrated brushless DC motors with 100:1 harmonic-drive gears into the hand and has 13 DoF. The Utah/MIT Dextrous Hand and the Shadow Dexterous Hand are tendon-driven from remote actuator packs. Tendons bring their own problems: friction, stretch, slack and routing, which the next panels deal with.
+
+Engineering note: Remote tendon drive moves motors into the forearm, so fingers stay slim and light and the arm's inertia stays low. Direct or geared drive inside each joint gives stiff, precise, low-friction transmission but adds bulk and distal mass. The DLR Hand II put brushless motors and 100:1 harmonic drives inside the hand; the Utah/MIT and Shadow hands pull tendons from remote actuators.
+
+Trade-off: Slim, light, backdrivable fingers vs. tendon friction, stretch and routing complexity.
+
+Source: [DLR Hand II datasheet](https://www.dlr.de/de/rm/forschung/robotersysteme/hande/hand-ii/data-sheet-of-dlr-hand-ii)
+
+### Panel 3: Tendon Routing and the Capstan Equation
+
+URL: https://humanoidcomic.com/issue-2/panel-03-tendon-routing/
+
+Dialogue:
+- Sam "Fuse" Delacroix: Every pulley bend steals force. Capstan: T_load = T_hold · e^(μθ).
+- Priya Raman: Quarter turn, μ = 0.15: e^0.236 ≈ 1.27. About a fifth of the pull, gone.
+
+Transcript: Panel 3 (Tendon routing): Sam Fuse Delacroix threads a tendon through the pulleys of a cutaway finger. Sam notes that every bend costs force, following the capstan equation, and Priya Raman works out that a quarter-turn wrap with μ = 0.15 loses about a fifth of the pull.
+
+Lesson: Tendons have to change direction to follow a finger, and each bend wraps the tendon around a pulley or guide surface. Friction on that surface is described by the capstan (belt friction) equation: T_load = T_hold · e^(μθ), where μ is the friction coefficient and θ is the total wrap angle in radians. With μ = 0.15 and a quarter turn, θ = π/2 ≈ 1.571, so μθ ≈ 0.236 and e^0.236 ≈ 1.27: the motor must pull about 27% harder than the force delivered at the joint, a loss of about 21%. For a half turn, e^0.471 ≈ 1.60. Because friction always opposes motion, the joint sees less force when closing than the motor applies, and more when opening, which creates hysteresis. Good routing uses large pulley radii, few bends, low-friction sheaths or pulleys on bearings, and measures tension close to the joint.
+
+Engineering note: A tendon sliding around a fixed guide loses tension to friction: the ratio of the two tensions is e^(μθ), with θ the wrap angle in radians. At μ = 0.15 a 90° wrap (θ = π/2) gives e^0.236 ≈ 1.27, so roughly 21% of the pull is lost; a 180° wrap gives e^0.47 ≈ 1.60. Friction also differs between pulling and releasing, which shows up as hysteresis.
+
+Trade-off: More pulleys let tendons follow slim fingers vs. more friction, hysteresis and wear.
+
+Source: [Jacobsen et al., Design of the Utah/MIT Dextrous Hand](https://people.csail.mit.edu/edsinger/raw/jacobsen_design_utah_hand.pdf)
+
+### Panel 4: Pretension, Slack and Tendon Stretch
+
+URL: https://humanoidcomic.com/issue-2/panel-04-slack-pretension/
+
+Dialogue:
+- Ada Okafor: Slack tendon: the motor turns and the joint just sits there.
+- Sam "Fuse" Delacroix: Pretension it. Just enough to kill the slack, not enough to cook the bearings.
+
+Transcript: Panel 4 (Slack tendon): One finger of the robot hand droops because its tendon hangs slack. Ada Okafor points out that with slack the motor turns without moving the joint, and Sam Fuse Delacroix adjusts the pretension just enough to remove the slack.
+
+Lesson: A tendon transmits force only in tension. If it goes slack, the motor can rotate while the joint does not move, a dead zone that acts like backlash and ruins position control. Pretension, a small tension held in every tendon even when the hand is relaxed, keeps the tendons seated on their pulleys and removes that dead zone. Too much pretension is also bad: it raises friction at every guide, loads the bearings and joints, and makes antagonistic motors fight each other. Tendons are also elastic. Stretch is ΔL = F·L/(A·E), growing with tendon length L and force F and shrinking with cross-section A and modulus E. A stretched tendon means the motor angle no longer tells you the joint angle, which is why joint-side encoders matter (Panel 7). Steel cables creep little; polymer tendons such as Dyneema are light and flexible but creep over time and need re-tensioning.
+
+Engineering note: A tendon can only pull, so a slack tendon transmits nothing: motor motion turns into lost travel (backlash-like dead zone) until the tendon goes taut. Pretension keeps every tendon taut through the range of motion. Tendons also stretch under load, ΔL = F·L/(A·E), so motor angle and joint angle drift apart unless the joint is sensed directly.
+
+Trade-off: Enough pretension to remove slack vs. extra friction, bearing load and constant motor effort.
+
+Source: [Jacobsen et al., Design of the Utah/MIT Dextrous Hand](https://people.csail.mit.edu/edsinger/raw/jacobsen_design_utah_hand.pdf)
+
+### Panel 5: Antagonistic Tendons: 2n or n+1
+
+URL: https://humanoidcomic.com/issue-2/panel-05-antagonistic-pair/
+
+Dialogue:
+- Kenji Mori: A tendon only pulls. It never pushes.
+- Ada Okafor: So every joint needs an antagonist: 2n tendons, or n+1 with one shared return.
+
+Transcript: Panel 5 (Antagonistic pair): A cutaway finger shows a flexor tendon on the palm side and an extensor tendon on the back. Kenji Mori notes a tendon can only pull, and Ada Okafor explains that each joint needs an opposing tendon: 2n tendons, or n+1 with a shared return.
+
+Lesson: A tendon can pull but cannot push, so a joint driven one way by a tendon needs another tendon, or a spring, to drive it back. In an antagonistic pair, the flexor closes the joint and the extensor opens it. With one motor per tendon, n joints need 2n tendons and 2n motors. Pulling both tendons of a joint at once (co-contraction) raises joint stiffness without moving it, which is useful for a firm but gentle grip. The theoretical minimum is n+1 tendons for n joints: each joint gets its own tendon and one extra tendon acts as a common return, provided all tendon tensions stay positive. Springs can replace the return tendons, as in many underactuated hands, but then the return force is fixed by the spring. The Utah/MIT Dextrous Hand used 2n-style antagonistic tendon actuation with 32 tendons for its 16 joint freedoms.
+
+Engineering note: Because a tendon cannot push, each direction of a joint needs a pulling tendon. Fully antagonistic routing uses 2 tendons per joint, 2n for n joints, and lets the controller set joint stiffness by co-contracting both. The minimum is n+1 tendons for n joints: n tendons plus one common return tendon that keeps all of them in tension.
+
+Trade-off: 2n tendons give stiffness control and redundancy vs. twice the motors, or n+1 saves motors vs. coupled, limited stiffness control.
+
+Source: [Salisbury & Roth, Kinematic and Force Analysis of Articulated Mechanical Hands (1983)](https://asmedigitalcollection.asme.org/mechanicaldesign/article/105/1/35/433931/Kinematic-and-Force-Analysis-of-Articulated)
+
+### Panel 6: Underactuation and Postural Synergies
+
+URL: https://humanoidcomic.com/issue-2/panel-06-underactuation-synergy/
+
+Dialogue:
+- Kenji Mori: Fewer motors than joints: the fingers share one pull and wrap the egg.
+- Priya Raman: Human grasps work that way too. Two synergies explain most of the posture.
+
+Transcript: Panel 6 (Adaptive grasp): ORI's hand cradles the egg, its fingers conforming to the shell from a shared tendon pull. Kenji Mori explains underactuation, and Priya Raman notes that human grasps rely on a few postural synergies.
+
+Lesson: Underactuation means fewer actuators than degrees of freedom. A single tendon can run through several joints, and a differential, such as a floating pulley or a whiffletree bar, splits its pull between fingers. Each finger keeps closing until it touches the object, then the others continue, so the hand adapts to the shape without planning every joint. The cost is that individual joint torques cannot be set independently. Human hands show a related idea: postural synergies. Santello, Flanders and Soechting (1998) recorded people shaping their hands as if to grasp and use a large number of familiar objects and found that the first two principal components accounted for over 80% of the variance in grasp postures. Robot hands can use the same low-dimensional basis to plan grasps with fewer control variables.
+
+Engineering note: An underactuated hand has fewer actuators than joints; differentials or floating pulleys share one tendon's pull among several joints, so fingers adapt to the object's shape. In humans, Santello et al. (1998) found the first two principal components accounted for about 80% of the variance in hand postures used to grasp everyday objects.
+
+Trade-off: Adaptive, robust grasps with few motors vs. less control over individual joints and contact forces.
+
+Source: [Santello, Flanders & Soechting, Postural Hand Synergies for Tool Use (1998)](https://pubmed.ncbi.nlm.nih.gov/9822764/)
+
+### Panel 7: Joint Encoders and Tendon Tension Sensing
+
+URL: https://humanoidcomic.com/issue-2/panel-07-joint-encoders/
+
+Dialogue:
+- Priya Raman: Motor angle isn't joint angle. The tendon stretches on the way.
+- Sam "Fuse" Delacroix: So read the joint encoders and the tendon tension. The gap is the stretch.
+
+Transcript: Panel 7 (Calibration): Priya Raman calibrates the robot hand on a test stand, checking the joint encoders and tendon tension sensors. She explains that motor angle is not joint angle because the tendon stretches, and Sam Fuse Delacroix suggests reading both and using the difference.
+
+Lesson: Proprioception tells the hand where it is and how hard it is pulling. A motor encoder measures how far the spool has turned, but tendon stretch, slack and friction mean that does not equal joint angle. A joint encoder, typically a small magnetic Hall-effect sensor or an optical encoder at the joint, measures the joint directly. The difference between the angle predicted from the motor and the measured joint angle is a useful estimate of stretch and slack. Tendon tension sensors, such as strain gauges on a flexure or small load cells in series with the tendon, measure how hard each tendon pulls, which lets the controller regulate force and detect contact. The Shadow Dexterous Hand measures the load in each of its tendon pairs with a resolution of about 30 mN. The DLR Hand II puts joint position, joint torque and fingertip force-torque sensors in each finger.
+
+Engineering note: Magnetic or optical encoders at each joint measure the true joint angle, while motor encoders only measure spool rotation. Comparing the two reveals tendon stretch and slack. Tension sensors, such as strain gauges or load cells in series with the tendon, measure tendon force; the Shadow Hand senses the load in each tendon pair to about 30 mN resolution.
+
+Trade-off: Joint-side sensing is accurate vs. more wiring and sensors packed into slim fingers.
+
+Source: [Shadow Dexterous Hand Technical Specification](https://www.shadowrobot.com/wp-content/uploads/2024/06/20240610-UPDATED-shadow_dexterous_hand_e_technical_specification.pdf)
+
+### Panel 8: Fingertip Tactile Arrays
+
+URL: https://humanoidcomic.com/issue-2/panel-08-tactile-fingertips/
+
+Dialogue:
+- Leo Vargas: Feeling where the shell is matters as much as how hard we pull.
+- Priya Raman: Tactile taxels on each pad: contact patch, pressure, and where the load sits.
+
+Transcript: Panel 8 (Tactile fingertips): Close-up of the robotic fingertips touching the egg, the tactile sensor grids glowing where they press the shell. Leo Vargas says sensing where the shell is matters as much as how hard the hand pulls, and Priya Raman lists what the taxels reveal.
+
+Lesson: Tendon tension tells you the total pull, but not where or how the fingertip touches. A tactile array covers the fingertip with many small sensing elements called taxels, each measuring local pressure or deformation. From the pattern across the array, the controller can estimate the contact location, the size and shape of the contact patch, the normal force, the tangential (shear) force and the centre of pressure. Changes in the centre of pressure and in shear are early signs that the object is starting to slip. Tactile sensors use capacitive, resistive, piezoresistive, magnetic or camera-based principles. The Shadow Dexterous Hand offers fingertips with 3-axis magnetic taxels. The skin over the array also matters: a compliant, slightly rubbery pad increases contact area and friction, which helps hold fragile objects.
+
+Engineering note: A tactile array is a grid of sensing elements (taxels) on the fingertip that measures pressure across the contact patch. From it the controller estimates contact location, normal force, tangential force and the centre of pressure. Taxels can be capacitive, resistive, piezoresistive, magnetic or optical; the Shadow Hand's fingertips use magnetic taxels with 3-axis Hall sensors.
+
+Trade-off: Rich contact information vs. durable, compliant skin that survives thousands of grasps.
+
+Source: [Shadow Dexterous Hand Technical Specification](https://www.shadowrobot.com/wp-content/uploads/2024/06/20240610-UPDATED-shadow_dexterous_hand_e_technical_specification.pdf)
+
+### Panel 9: Slip Detection and Grip-Force Reflexes
+
+URL: https://humanoidcomic.com/issue-2/panel-09-slip-detected/
+
+Dialogue:
+- Sam "Fuse" Delacroix: IT'S SLIDING! Catch it before it drops!
+- ORI: Incipient slip detected. Grip force up 0.5 N.
+
+Transcript: Panel 9 (Slip): The egg begins to slide between ORI's fingertips. Sam Fuse Delacroix lunges to catch it and Kenji Mori spills his coffee, but ORI reports incipient slip and raises its grip force by 0.5 N.
+
+Lesson: Slip usually starts locally. As tangential load grows, the edges of the contact patch begin to slide while the centre still sticks; this is incipient slip. It produces tiny vibrations, often with energy at tens to hundreds of hertz, and shifts in the shear force and centre of pressure measured by the tactile array. A controller that watches for these signals can increase grip force before the whole object slides, which is called a slip reflex. That allows the hand to hold with a low grip force and only squeeze harder when needed, which is exactly what an egg needs. Sampling matters: detecting vibrations needs tactile data at hundreds of hertz or more, and the grip adjustment must arrive within tens of milliseconds.
+
+Engineering note: Before an object slips as a whole, parts of the contact patch start to slide (incipient slip), producing small high-frequency vibrations and shifts in shear force and centre of pressure. Detecting those lets the hand raise grip force within tens of milliseconds, before gross slip. Humans do the same: grip force tracks load force with a small safety margin.
+
+Trade-off: Reacting to slip keeps grip force low vs. needing fast tactile sampling and low-latency control.
+
+Source: [Shadow Dexterous Hand Technical Specification](https://www.shadowrobot.com/wp-content/uploads/2024/06/20240610-UPDATED-shadow_dexterous_hand_e_technical_specification.pdf)
+
+### Panel 10: Friction Cone and Minimum Grip Force
+
+URL: https://humanoidcomic.com/issue-2/panel-10-friction-cone/
+
+Dialogue:
+- Ada Okafor: Egg ≈ 57 g ≈ 0.56 N. Pinch grip: F ≥ mg / (2μ).
+- Leo Vargas: At μ = 0.4 that's 0.7 N per finger. The shell breaks near 49 N.
+
+Transcript: Panel 10 (Grip force): Ada Okafor explains the friction cone and grip-force equation at a glass whiteboard while ORI holds the egg in a two-finger pinch. Leo Vargas calculates that each finger needs about 0.7 N at μ = 0.4, far below the roughly 49 N that breaks the shell.
+
+Lesson: Coulomb friction: a contact can resist a tangential force only up to μ times the normal force, F_t ≤ μ·F_n. All forces that satisfy this lie inside a friction cone whose half-angle is arctan μ. In a two-finger pinch, both fingertips press with normal force F, and together their friction must carry the weight: 2·μ·F ≥ mg, so F ≥ mg/(2μ). A 57 g egg has mg ≈ 0.057 × 9.81 ≈ 0.56 N. With μ = 0.4, F ≥ 0.56 / 0.8 ≈ 0.7 N per fingertip. With μ = 0.3, it is about 0.93 N. Applying a safety factor of 2 gives roughly 1.4–1.9 N. Liu et al., Acta Biomaterialia 178 (2024), measured an average breaking load of 49.0 N for eggshells under quasi-static external point loading, and weaker shells or defects break sooner, so the safe window is a few newtons: well above the slip limit and far below the crack limit. Because μ is uncertain, slip detection (Panel 9) lets the hand start gentle and tighten only if needed. Impedance control then makes the fingers behave like springs and dampers, so a small position error produces only a small extra force.
+
+Engineering note: Coulomb friction holds only while the tangential force stays within μ times the normal force, a cone of angle arctan μ around the contact normal. For a two-finger pinch lifting a weight mg, each finger needs F ≥ mg/(2μ). A 57 g egg weighs about 0.56 N, so at μ = 0.4 each fingertip needs at least 0.7 N; with a safety factor of 2, about 1.4 N. Liu et al. (2024) measured an average external breaking load of 49.0 N for eggshells.
+
+Trade-off: More grip force prevents slip vs. crushing a fragile object; friction and safety margin set the window.
+
+Source: [Liu et al., Mechanical design principles of avian eggshells, Acta Biomaterialia 178 (2024)](https://www.stonybrook.edu/commcms/wanglf/_pdf/072-ActaBio-2024.pdf)
+
+### Panel 11: Sim-to-Real and Domain Randomization for Grasping
+
+URL: https://humanoidcomic.com/issue-2/panel-11-sim-to-real/
+
+Dialogue:
+- Kenji Mori: Randomized friction, tendon stiffness, latency, egg size and mass.
+- Priya Raman: Good. One perfect sim egg is how you crush the real one.
+
+Transcript: Panel 11 (Sim-to-real): The top half shows a digital-twin hand grasping a simulated egg among ghost copies of varied eggs; the bottom half shows ORI's real hand grasping a real egg. Kenji Mori lists the randomized parameters, and Priya Raman warns that a single perfect simulated egg leads to crushing the real one.
+
+Lesson: Simulation is never exact: friction coefficients, tendon stiffness and damping, motor strength, sensor noise, control latency and object size and mass all differ from the model. A controller tuned to one perfect simulation can grip too hard or too late on the real hand. Domain randomization trains or tests the controller across many randomized versions of the environment so that the real world falls inside the range it has seen. For the egg grasp, useful ranges include fingertip friction μ from about 0.2 to 0.8, egg mass from 45 to 70 g, tendon stiffness and pretension, observation noise on tactile and joint readings, and action delays of a few control steps. OpenAI et al., Learning Dexterous In-Hand Manipulation (2018), trained a control policy for a Shadow Dexterous Hand entirely in simulation with extensive domain randomization and ran it on the physical hand.
+
+Engineering note: A policy trained in one perfect simulation learns that simulation's exact friction, mass and delays. Domain randomization varies those parameters across training runs, including sensor noise and control latency, so the real hand looks like just another variation. OpenAI's dexterous in-hand manipulation (2018) trained on a Shadow Dexterous Hand in simulation with extensive randomization and transferred to the real hand.
+
+Trade-off: Wider randomization transfers better vs. slower, more conservative behaviour.
+
+Source: [OpenAI et al., Learning Dexterous In-Hand Manipulation (2018)](https://arxiv.org/abs/1808.00177)
+
+### Panel 12: Putting It Together: A Gentle, Stable Grasp
+
+URL: https://humanoidcomic.com/issue-2/panel-12-egg-lifted/
+
+Dialogue:
+- ORI: Egg lifted. Peak fingertip force 1.6 N. Shell intact.
+- Ada Okafor: Twenty-two joints. One egg. Margin for error: earned.
+
+Transcript: Panel 12 (Finale): ORI lifts the egg cleanly off the bench, held between its tendon-driven fingers with glowing fingertips, as the crew cheers. ORI reports a peak fingertip force of 1.6 N with the shell intact, and Ada Okafor declares the margin for error earned.
+
+Lesson: The lift succeeds because each earlier lesson holds. The 22 DoF let the fingers wrap the egg instead of pinching at one point. Forearm motors keep the fingers slim, and careful routing keeps capstan losses small. Pretension removes slack, and antagonistic tendons control both closing and opening. Joint encoders and tension sensors report the true state, and the tactile arrays catch incipient slip so grip force can stay low. The force target comes from F ≥ mg/(2μ): about 0.7 N per fingertip at minimum, about 1.4 N with a safety factor of 2, and the logged peak of 1.6 N is far below the roughly 49 N average breaking load of an eggshell. Domain randomization made the controller tolerant of friction, mass and latency it had not seen exactly.
+
+Engineering note: The successful lift combines every lesson: 22 DoF for a wrapping grasp, forearm tendon drive for slim fingers, routed and pretensioned antagonistic tendons, joint and tension sensing, tactile slip detection, and a grip force of a few newtons set by F ≥ mg/(2μ) with a safety margin, far below the shell's breaking load.
+
+Trade-off: Gentle force for fragile objects vs. enough margin for uncertain friction and sudden motion.
+
+Source: [Liu et al., Mechanical design principles of avian eggshells, Acta Biomaterialia 178 (2024)](https://www.stonybrook.edu/commcms/wanglf/_pdf/072-ActaBio-2024.pdf)
+
+### What you learned
+
+- DoF: four fingers × 4 + thumb × 5 = 21, plus 1 palm DoF = 22. Joints and DoF are not the same as actuators.
+- Actuation: forearm tendon drive keeps fingers slim and light; motors in the joints are stiffer and simpler but bulkier.
+- Routing: the capstan equation T_load = T_hold · e^(μθ) gives the friction lost at every bend; a 90° wrap at μ = 0.15 loses about 21%.
+- Pretension: tendons only pull, so slack creates a dead zone; too much pretension adds friction and load.
+- Antagonism: each joint needs an opposing tendon, 2n tendons for full stiffness control or at least n+1.
+- Underactuation and synergies: fewer actuators than joints let fingers adapt to shape; two synergies explain most human grasp postures.
+- Sensing: joint encoders, tendon tension sensors and fingertip tactile arrays together reveal angle, force, contact and slip.
+- Grip force: F ≥ mg/(2μ) for a two-finger pinch; a 57 g egg needs about 0.7 N per finger at μ = 0.4, a few newtons with margin, far below the ~49 N breaking load.
+- Sim-to-real: randomize friction, mass, tendon stiffness, noise and latency so the real egg is just another variation.
+
+## Issue #3: Two Speeds — Humanoid Foundation Models and Whole-Body Control
+
+Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab.
+
+### Panel 1: From Hand-Written Pipelines to End-to-End Policies
+
+URL: https://humanoidcomic.com/issue-3/panel-01-new-brief/
+
+Dialogue:
+- Ada Okafor: Egg intact. New brief: "Put the egg in the bowl and bring it to Sam."
+- Kenji Mori: Our hand-written pipeline needs a new branch for every sentence.
+
+Transcript: Panel 1 (New brief): The morning after the egg lift, ORI holds the intact egg next to a test counter with a bowl, cup and tray. Ada Okafor gives ORI a spoken instruction: put the egg in the bowl and bring it to Sam. Kenji Mori points out that the hand-written task pipeline on the wall monitor needs a new branch for every sentence.
+
+Lesson: A classical robot stack is a pipeline of hand-written modules: perception finds and labels objects, state estimation tracks them, a task planner turns the goal into steps, a motion planner finds collision-free paths, and low-level controllers track them. Each interface passes a hand-designed representation, so a new instruction such as "bring it to Sam" or a new object often means new code, new thresholds and new edge cases. End-to-end learned policies instead map raw observations (camera images, joint state) and a language instruction directly to actions, and they improve by adding demonstrations. The cost is interpretability: there is no explicit plan to inspect, so behaviour must be checked by testing.
+
+Engineering note: A classical stack splits a task into modules: perception detects objects, a planner sequences steps, and controllers execute them. Each module is testable, but every new instruction, object or layout needs new code and hand-tuned interfaces between modules. An end-to-end policy learns the mapping from observations and instructions straight to actions from data, so new behaviours come from demonstrations rather than new branches.
+
+Trade-off: Modular pipelines are easier to inspect and debug vs. end-to-end policies that generalise across instructions but are harder to verify.
+
+Source: [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (arXiv:2307.15818)](https://arxiv.org/abs/2307.15818)
+
+### Panel 2: Vision-Language-Action (VLA) Models
+
+URL: https://humanoidcomic.com/issue-3/panel-02-vla-model/
+
+Dialogue:
+- Priya Raman: One model: camera frames and words in, robot actions out.
+- Leo Vargas: A vision-language-action model. It borrows what the web taught it.
+
+Transcript: Panel 2 (VLA): A glowing neural network hologram floats above ORI. Camera images and a speech ribbon flow into it, and orange motion arrows flow out into ORI's arms, hands and legs. Priya Raman explains that one model takes camera frames and words in and outputs robot actions; Leo Vargas names it a vision-language-action model that borrows what the web taught it.
+
+Lesson: A vision-language-action (VLA) model is a vision-language model (VLM) adapted to output robot actions. RT-2 co-fine-tuned large VLMs on robot trajectory data together with internet vision-language tasks such as visual question answering. To put actions in the same format as text, it expressed each action dimension as a text token: continuous values were discretised into 256 bins per dimension, and the resulting tokens were added to the model's vocabulary. Because the backbone keeps its internet pre-training, RT-2 generalised to novel objects, followed instructions absent from the robot data, and did simple reasoning, such as picking a rock to use as an improvised hammer. The same idea now drives humanoid foundation models, but a large VLM is slow, which leads to the next panel.
+
+Engineering note: A VLA starts from a vision-language model pre-trained on internet-scale image and text data, then co-fine-tunes it on robot trajectories with actions written as tokens, so the same network that answers questions about an image can output motor commands. RT-2 showed this transfers web knowledge: better generalisation to novel objects and instructions never seen in robot data, and simple semantic reasoning.
+
+Trade-off: Internet-scale semantic knowledge and broad generalisation vs. large models that are slow to run and hard to verify.
+
+Source: [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (arXiv:2307.15818)](https://arxiv.org/abs/2307.15818)
+
+### Panel 3: Dual-System VLAs: Slow System 2, Fast System 1
+
+URL: https://humanoidcomic.com/issue-3/panel-03-dual-system/
+
+Dialogue:
+- Kenji Mori: System 2: a slow vision-language model, 7–9 Hz in Helix, 10 Hz in GR00T N1.
+- Priya Raman: It passes a latent to System 1, which drives the body at 200 Hz or 120 Hz.
+
+Transcript: Panel 3 (Two speeds): A calm cyan brain hologram above ORI's head reads the scene and the instruction, and a single beam of light carries its latent down to a fast orange control module in ORI's chest, which pulses out to the limbs. Kenji Mori gives the System 2 rates, and Priya Raman explains that System 1 drives the body at 200 Hz or 120 Hz.
+
+Lesson: Large VLMs are general but slow; visuomotor policies are fast but narrow. Dual-system VLAs combine them. In Figure's Helix, System 2 is an onboard 7B-parameter open-weight VLM running at 7–9 Hz that processes monocular images, wrist pose, finger positions and the language command, and distils the task into a single continuous latent vector. System 1 is an 80M-parameter cross-attention transformer that turns that latent into continuous actions at 200 Hz, controlling a 35-DoF upper-body action space. NVIDIA's GR00T N1 uses a pre-trained VLM (System 2) at 10 Hz on an NVIDIA L40 GPU, and a diffusion transformer trained with action flow matching (System 1) that cross-attends to the VLM tokens and generates closed-loop motor actions at 120 Hz; the released GR00T-N1-2B has 2.2B parameters, 1.34B of them in the VLM. Decoupling lets each system run at its own rate, and the fast loop keeps acting on the latest latent while the slow loop thinks.
+
+Engineering note: Figure's Helix and NVIDIA's GR00T N1 split the policy in two. System 2, an internet-pretrained VLM, interprets images and the instruction and runs slowly (Helix: 7–9 Hz; GR00T N1: 10 Hz on an L40 GPU). It passes a latent representation to System 1, a visuomotor policy that outputs continuous actions at high rate (Helix: 200 Hz over a 35-DoF upper-body action space; GR00T N1: a flow-matching diffusion transformer at 120 Hz). Both systems are trained together.
+
+Trade-off: Slow semantic reasoning plus fast reactive control vs. a latent interface between the two systems that must be trained jointly.
+
+Source: [Figure, Helix: A Vision-Language-Action Model for Generalist Humanoid Control](https://www.figure.ai/news/helix)
+
+### Panel 4: Action Chunking (ACT)
+
+URL: https://humanoidcomic.com/issue-3/panel-04-action-chunking/
+
+Dialogue:
+- Leo Vargas: Don't predict one step. Predict the next k actions as one chunk.
+- Sam "Fuse" Delacroix: Fewer decisions per episode, so small errors compound less.
+
+Transcript: Panel 4 (Action chunking): ORI reaches toward a bowl, trailing a fan of translucent ghost copies of its arm in successive future positions along one smooth arc. Leo Vargas says to predict the next k actions as one chunk, and Sam "Fuse" Delacroix explains that fewer decisions per episode means small errors compound less.
+
+Lesson: In imitation learning, a policy trained to copy demonstrations is only accurate on states the demonstrations visited. A small prediction error leads to a slightly different state, where the policy is less accurate, and errors compound over the episode. ACT (Action Chunking with Transformers) makes the policy output the next k actions at once and executes them together, so an episode of T steps needs only about T/k policy decisions and the effective horizon shrinks by a factor of k. ACT models the chunk with a conditional variational autoencoder built on a transformer, and can blend overlapping predictions with a temporal ensemble. With 50 Hz recording and control, its ablation found success rising from 1% at k = 1 to 44% at k = 100, then tapering for larger k as control becomes nearly open-loop. Chunking is now standard in VLA action heads: π0 uses a horizon of H = 50, and GR00T N1 samples chunks of 16 actions.
+
+Engineering note: Behaviour cloning predicts one action at a time, so a small error moves the robot to a state unlike the demonstrations, causing the next error: compounding error. Action Chunking with Transformers (ACT) predicts k future actions at once and executes them as a unit, cutting the effective horizon by k. In the ACT ablation, success rose from 1% at k = 1 (no chunking) to 44% at k = 100; very large k approaches open-loop control and can hurt.
+
+Trade-off: Fewer compounding errors and smoother motion vs. slower reactions to changes while a chunk plays out.
+
+Source: [Zhao et al., Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ACT), arXiv:2304.13705](https://arxiv.org/abs/2304.13705)
+
+### Panel 5: Diffusion and Flow-Matching Action Heads
+
+URL: https://humanoidcomic.com/issue-3/panel-05-flow-matching/
+
+Dialogue:
+- Priya Raman: Start from noise. Follow the learned velocity field to a real action chunk.
+- Kenji Mori: Ten Euler steps, and the chunk can bend around several good solutions.
+
+Transcript: Panel 5 (Flow matching): A cloud of scattered noise particles and chaotic arrows on the left straightens into smooth orange streamlines that converge on ORI's hand placing the egg in the bowl. Priya Raman describes starting from noise and following the learned velocity field, and Kenji Mori notes ten Euler steps and that the chunk can bend around several good solutions.
+
+Lesson: If a task can be solved by going left or right around an obstacle, a policy trained with mean squared error may output the average, straight into the obstacle. Diffusion Policy instead represents the visuomotor policy as a conditional denoising diffusion process over action sequences, which handles multimodal action distributions and high-dimensional action spaces. Flow matching learns a time-dependent velocity field that transports noise to data. π0 trains its action expert with the conditional flow matching loss L^τ(θ) = E ‖vθ(A^τ_t, o_t) − u(A^τ_t | A_t)‖², using the linear path A^τ_t = τA_t + (1 − τ)ε with ε ~ N(0, I), so the target velocity is u = A_t − ε. At inference it starts from noise A⁰_t ~ N(0, I) and integrates A^(τ+δ)_t = A^τ_t + δ·vθ(A^τ_t, o_t) with 10 steps (δ = 0.1), producing a chunk of H = 50 actions at up to 50 Hz. GR00T N1's System 1 is also a flow-matching diffusion transformer.
+
+Engineering note: Regression to the mean of several valid actions can produce an invalid average. Diffusion Policy models the action distribution with a conditional denoising diffusion process, which handles multimodal actions. π0 adds a flow-matching action expert to a pre-trained VLM: noisy actions A^τ = τA + (1−τ)ε are trained so the network's velocity vθ matches A − ε, and inference integrates from noise with 10 Euler steps.
+
+Trade-off: Multimodal, high-dimensional continuous actions vs. several network passes per chunk at inference.
+
+Source: [Black et al., π0: A Vision-Language-Action Flow Model for General Robot Control, arXiv:2410.24164](https://arxiv.org/abs/2410.24164)
+
+### Panel 6: Action Tokenization and FAST
+
+URL: https://humanoidcomic.com/issue-3/panel-06-fast-tokens/
+
+Dialogue:
+- Leo Vargas: Binning each joint at each timestep floods the model with near-copies.
+- Priya Raman: FAST turns the chunk into frequencies, then into a few tokens.
+
+Transcript: Panel 6 (FAST tokens): A holographic screen shows a dense jagged high-frequency joint signal and, beside it, the same motion as a few smooth waves with a short row of glowing token blocks. Leo Vargas says binning each joint at each timestep floods the model with near-copies, and Priya Raman explains that FAST turns the chunk into frequencies and then into a few tokens.
+
+Lesson: Autoregressive VLAs such as RT-2 predict actions as tokens, so continuous actions must be discretised. The standard approach bins each action dimension at each timestep, typically into 256 bins. At high control rates consecutive actions differ very little, so a chunk becomes a long string of near-identical tokens, and the FAST authors found binning performs poorly on dexterous high-frequency skills; a model can even get away with copying the previous action. FAST treats an action chunk as a time series: it normalises and applies the discrete cosine transform (DCT) per action dimension, quantises the coefficients, and compresses them with byte-pair encoding into a short token sequence, which is decoded back to actions at run time. FAST+ is a universal action tokenizer trained on 1M real robot action trajectories. Combined with π0, FAST matched the performance of diffusion VLAs while reducing training time by up to 5x. Helix instead outputs continuous actions directly, avoiding action tokenization.
+
+Engineering note: Autoregressive VLAs must turn continuous actions into discrete tokens. The common scheme bins each action dimension at each timestep into 256 bins, which works for slow, coarse control but performs poorly on dexterous, high-frequency data, where consecutive actions are nearly identical. FAST (Frequency-space Action Sequence Tokenization) applies the discrete cosine transform to action chunks and compresses the coefficients into tokens. FAST+ is a universal tokenizer trained on 1M real robot action trajectories.
+
+Trade-off: Autoregressive token models reuse language-model training vs. tokenization that must preserve fast, precise motion.
+
+Source: [Pertsch et al., FAST: Efficient Action Tokenization for Vision-Language-Action Models, arXiv:2501.09747](https://arxiv.org/abs/2501.09747)
+
+### Panel 7: The Data Pyramid and Cross-Embodiment Training
+
+URL: https://humanoidcomic.com/issue-3/panel-07-data-pyramid/
+
+Dialogue:
+- Ada Okafor: Top: real teleoperation. Middle: simulation. Base: web data and human video.
+- Kenji Mori: Cross-embodiment: Open X-Embodiment pooled 22 robots from 21 institutions.
+
+Transcript: Panel 7 (Data pyramid): A glowing holographic pyramid floats in the lab. Its wide base shows first-person scenes of humans doing everyday tasks, its middle tier shows simulated robots, and its narrow top shows operators in VR headsets teleoperating a robot. Ada Okafor names the tiers, and Kenji Mori notes that Open X-Embodiment pooled 22 robots from 21 institutions.
+
+Lesson: Language and vision models learn from internet-scale data, but robot action data must be collected on real hardware. GR00T N1 describes its training corpus as a data pyramid: moving from the bottom to the top, data quantity decreases and embodiment-specificity increases. The base is web data and human video, which has no explicit action labels; the middle is synthetic data, including simulation trajectories multiplied from a few human demonstrations and neural trajectories from fine-tuned video generation models; the top is real-robot data, such as teleoperation, which GR00T collected at 20 Hz. Helix trained on about 500 hours of multi-robot, multi-operator teleoperation, with instructions auto-labelled afterwards by a VLM. Cross-embodiment training shares experience across robot bodies: Open X-Embodiment assembled data from 22 robots and 21 institutions covering 527 skills, and its RT-X models improved the capabilities of multiple robots by leveraging experience from other platforms. GR00T N1 handles differing state and action dimensions with embodiment-specific encoders and decoders.
+
+Engineering note: Robot data is scarce, so GR00T N1 organises training data as a pyramid: web data and human videos form the large base, synthetic data (simulation trajectories and video-model "neural trajectories") the middle, and real-robot teleoperation the small, embodiment-specific top. Open X-Embodiment pooled data from 22 robots collected by 21 institutions, and its RT-X models showed positive transfer between platforms.
+
+Trade-off: Abundant, cheap and diverse data vs. missing action labels in human video and embodiment gaps between robots.
+
+Source: [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, arXiv:2503.14734](https://arxiv.org/abs/2503.14734)
+
+### Panel 8: Whole-Body Control with RL in Massively Parallel Simulation
+
+URL: https://humanoidcomic.com/issue-3/panel-08-parallel-sim/
+
+Dialogue:
+- Kenji Mori: Thousands of simulated ORIs learn to balance with reinforcement learning.
+- Priya Raman: A teacher sees hidden physics. The student learns from onboard senses only.
+
+Transcript: Panel 8 (Parallel simulation): A vast cyan simulation grid is filled with hundreds of copies of ORI practising walking and balancing on different terrain tiles. The real ORI stands in the foreground while Kenji Mori and Priya Raman watch. Kenji describes thousands of simulated ORIs learning to balance with reinforcement learning, and Priya explains the privileged teacher and the onboard-only student.
+
+Lesson: The high-level policy decides what the body should do; a low-level whole-body controller turns those targets into joint commands while keeping balance. Modern controllers are trained with reinforcement learning in massively parallel GPU simulation such as Isaac Gym, Isaac Lab or MuJoCo-based simulators. Rudin et al. simulated thousands of robots in parallel on a single workstation GPU and trained a quadruped to walk on flat terrain in under four minutes and on uneven terrain in twenty minutes. Domain randomization varies physical parameters and adds sensor noise and delays so the real robot looks like one more variation. Because simulation knows everything, a teacher policy can be trained with privileged information such as terrain properties, contact states or exact velocities; Learning by Cheating introduced this two-stage idea. The teacher is then distilled into a student that sees only deployable observations, often a history of proprioception from which it infers the hidden dynamics, as in RMA and in OmniH2O, which learns a deployable humanoid policy with sparse sensor input by imitating a privileged teacher. ASAP tackles the remaining dynamics mismatch by learning a residual action model from real-world data.
+
+Engineering note: The low-level whole-body controller is usually trained with reinforcement learning across thousands of simulated robots on one GPU; Rudin et al. trained a quadruped to walk on flat terrain in under four minutes. Domain randomization varies masses, friction, motor strength, noise and delays. Teacher-student training first trains a teacher with privileged information unavailable on the real robot, then distils it into a student that uses only onboard sensors.
+
+Trade-off: Cheap, safe, massively parallel experience vs. the simulation-to-reality dynamics gap.
+
+Source: [OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning, arXiv:2406.08858](https://arxiv.org/abs/2406.08858)
+
+### Panel 9: Human Motion Imitation and Retargeting
+
+URL: https://humanoidcomic.com/issue-3/panel-09-mocap-retarget/
+
+Dialogue:
+- Sam "Fuse" Delacroix: My mocap suit is the reference. Retargeting maps my joints onto ORI's.
+- Leo Vargas: Different limbs and limits: some human poses get filtered as infeasible.
+
+Transcript: Panel 9 (Retargeting): Sam, in a motion-capture suit with reflective markers, holds a dynamic pose with one leg lifted, and ORI mirrors the pose beside Sam, with glowing skeleton lines mapping Sam's joints onto ORI's joints. Sam "Fuse" Delacroix says the mocap suit is the reference, and Leo Vargas notes that some human poses are filtered as infeasible.
+
+Lesson: Human motion capture records natural walking, crouching, reaching and dancing, which makes it a scalable source of whole-body references. A humanoid, however, has different segment lengths, joint layouts, degrees of freedom, mass distribution and actuator limits, so a human pose cannot simply be copied joint by joint. Retargeting solves for robot joint angles and root motion that match the human motion, for example by fitting corresponding keypoints while respecting joint limits. Even then some motions are dynamically infeasible for the robot. ExBody2 trains whole-body tracking controllers on human motion capture and simulated data, and uses a teacher policy to produce intermediate data that better conforms to the robot's kinematics and to filter away infeasible motions, before training a deployable student that can walk, crouch and dance. OmniH2O uses kinematic pose as a universal control interface and retargets and augments human motion datasets at large scale. HOVER argues that full-body kinematic motion imitation can serve as a common abstraction for navigation, loco-manipulation and tabletop manipulation, and distils these modes into one policy. BeyondMimic tracks diverse agile motions such as cartwheels and spin-kicks with a single setup.
+
+Engineering note: Human motion capture gives rich, natural whole-body motion, but a human and a humanoid differ in limb lengths, joint axes, degrees of freedom and torque limits. Retargeting maps human keypoints or joint rotations onto the robot's morphology, and infeasible motions are filtered. The controller is then trained to track the retargeted references; ExBody2 uses a teacher to produce references that fit the robot and to filter infeasible motions, and HOVER uses full-body motion imitation as a common abstraction for many control modes.
+
+Trade-off: Natural, abundant human motion vs. the embodiment gap between human and robot bodies.
+
+Source: [ExBody2: Advanced Expressive Humanoid Whole-Body Control, arXiv:2412.13196](https://arxiv.org/abs/2412.13196)
+
+### Panel 10: Latency Budgets and On-Board Compute
+
+URL: https://humanoidcomic.com/issue-3/panel-10-latency-compute/
+
+Dialogue:
+- Priya Raman: At 50 Hz each control tick is 20 ms. π0 takes 73 ms on board.
+- Ada Okafor: So it predicts a chunk of 50 and runs inference every 25 actions.
+
+Transcript: Panel 10 (Latency): ORI's torso panel is open to show a glowing on-board computer, with a holographic timing ring looping from its camera eyes to the computer and out to the joints. Priya Raman holds a stopwatch and gives the timing numbers, and Ada Okafor explains chunked, asynchronous inference.
+
+Lesson: Every control loop has a time budget: at frequency f the period is 1/f, so 50 Hz allows 20 ms per tick and 200 Hz allows 5 ms. Foundation-model inference is slower than that. π0 measured on an NVIDIA GeForce RTX 4090: image encoders 14 ms, observation forward pass 32 ms, and ten flow-matching action passes 27 ms, for 73 ms total on-board inference; off-board inference over Wi-Fi added 13 ms of network latency, for 86 ms. Because the model outputs a whole chunk of H = 50 actions, the robot can keep executing while the next chunk is computed: on 50 Hz robots π0 runs inference every 0.5 seconds, after executing 25 actions. GR00T N1 reports 63.9 ms to sample a chunk of 16 actions on an L40 GPU in bf16, with System 2 at 10 Hz and System 1 at 120 Hz. Dual-system designs and asynchronous chunk execution keep the fast loop on schedule while the slow model thinks, but the longer the robot acts open-loop on an old chunk, the later it reacts to surprises.
+
+Engineering note: A control loop at frequency f has a period of 1/f: 20 ms at 50 Hz, 5 ms at 200 Hz. A large VLA takes longer than one tick, so it predicts a chunk and runs asynchronously while the robot executes earlier actions. π0 reports 73 ms total on-board inference on an RTX 4090 (86 ms off-board, including 13 ms of network latency) and runs inference every 0.5 s on 50 Hz robots, after executing 25 actions of its 50-action chunk.
+
+Trade-off: Large, capable models vs. latency, and open-loop chunk execution vs. reacting quickly to new observations.
+
+Source: [Black et al., π0: A Vision-Language-Action Flow Model for General Robot Control, arXiv:2410.24164 (Appendix D)](https://arxiv.org/abs/2410.24164)
+
+### Panel 11: Safety, Failure Modes and Evaluation
+
+URL: https://humanoidcomic.com/issue-3/panel-11-safety-eval/
+
+Dialogue:
+- Sam "Fuse" Delacroix: Chunks, stale latents and sim gaps: test falls, slips and odd instructions.
+- Ada Okafor: Score many trials per task, and count every human intervention.
+
+Transcript: Panel 11 (Safety and evaluation): ORI walks across the lab carrying the bowl with the egg inside a glowing safety circle on the floor. Sam "Fuse" Delacroix holds a red emergency-stop button, a padded mat lies nearby and a holographic checklist of test scenarios floats beside them, while Ada Okafor and Leo Vargas watch from behind a safety line. Sam lists failure sources, and Ada calls for many scored trials and counting interventions.
+
+Lesson: Each layer of the stack has characteristic failures. A chunk executed open-loop cannot react until the next inference, so a moved object or a person stepping in can be missed for a fraction of a second. A slow System 2 may hand System 1 a latent computed from an older view. Behaviour cloning errors compound when the robot drifts from demonstrated states. Objects, lighting or instructions outside the training distribution can cause confident but wrong actions. The whole-body controller faces the simulation-to-reality dynamics gap, which ASAP addresses with a residual action model learned from real-world data. Because learned policies are hard to verify formally, safety is layered outside the model: a hardware emergency stop, joint velocity and torque limits, fall detection and safe falling, and keeping people outside a working zone during tests. Evaluation should fix the task set, objects and starting conditions, run many trials, and report success rate or a progress score; π0, for example, scored tasks with a rubric that measures progress, and RT-2 reported 6,000 evaluation trials. Counting human interventions and recording failure types shows whether the robot is reliable, not just occasionally successful.
+
+Engineering note: Learned policies can fail from compounding errors, executing a chunk open-loop after the scene changes, acting on a stale System 2 latent, out-of-distribution objects or instructions, and the sim-to-real gap in the whole-body controller. Safety therefore relies on independent layers: hardware emergency stops, limits on joint speed and torque, fall handling and exclusion zones. Evaluation uses repeated trials with a fixed protocol and reports success rates or progress scores, plus interventions.
+
+Trade-off: Autonomy and speed vs. reaction time, predictability and the cost of thorough testing.
+
+Source: [ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills, arXiv:2502.01143](https://arxiv.org/abs/2502.01143)
+
+### Panel 12: Putting It Together: A Foundation Model on a Whole Body
+
+URL: https://humanoidcomic.com/issue-3/panel-12-bowl-delivered/
+
+Dialogue:
+- ORI: Bowl delivered to Sam. Egg intact. Slow plan, fast body.
+- Ada Okafor: The brain proposes. The whole body keeps the promise.
+
+Transcript: Panel 12 (Finale): ORI walks across the lab carrying the bowl with the egg safely inside as the crew cheers, with a glowing two-level robot brain on the screen behind. ORI reports the bowl delivered to Sam with the egg intact, and Ada Okafor says the brain proposes and the whole body keeps the promise.
+
+Lesson: The delivery works because the layers cooperate. The VLA reads the cameras and the sentence "put the egg in the bowl and bring it to Sam", using semantic knowledge inherited from vision-language pre-training. System 2 updates its latent a few times per second, and System 1 turns that latent into smooth action chunks at high rate, generated by a flow-matching or diffusion head or by compressed action tokens. Chunking reduces compounding error, and asynchronous inference keeps the loop within its latency budget. The policy's competence comes from the data pyramid and cross-embodiment data. Underneath, the whole-body controller, trained with RL across thousands of simulated robots, with domain randomization and teacher-student distillation, tracks the targets while balancing, drawing on retargeted human motion for natural movement. Independent safety layers and repeated, scored trials decide whether the system is ready for people nearby.
+
+Engineering note: The delivery combines every lesson: a VLA interprets the instruction and scene, a slow System 2 passes a latent to a fast System 1, action chunks from a flow-matching head reduce compounding error, training draws on the data pyramid, and an RL whole-body controller trained in parallel simulation and from retargeted human motion keeps ORI balanced while safety layers and repeated trials check the result.
+
+Trade-off: General instruction following vs. the latency, data and safety work needed to make it reliable.
+
+Source: [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, arXiv:2503.14734](https://arxiv.org/abs/2503.14734)
+
+### What you learned
+
+- End-to-end policies: learned policies map images and instructions directly to actions, replacing pipelines of hand-written perception, planning and control modules.
+- VLA models: a vision-language model co-fine-tuned on robot data, with actions expressed as tokens, transfers web knowledge to control (RT-2).
+- Dual systems: a slow VLM System 2 (Helix 7–9 Hz, GR00T N1 10 Hz) passes a latent to a fast System 1 (Helix 200 Hz, GR00T N1 120 Hz).
+- Action chunking: predicting k future actions cuts the effective horizon by k; ACT success rose from 1% at k = 1 to 44% at k = 100.
+- Flow matching: A^τ = τA + (1−τ)ε, the network learns velocity A − ε, and inference integrates from noise in 10 Euler steps (π0, H = 50).
+- Action tokens: per-dimension, per-timestep binning struggles at high frequency; FAST compresses chunks with the discrete cosine transform.
+- Data: the pyramid runs from web and human video at the base through synthetic data to real teleoperation at the top; Open X-Embodiment pooled 22 robots from 21 institutions.
+- Whole-body control: RL across thousands of parallel simulated robots, domain randomization, and distilling a privileged teacher into a student with onboard senses only.
+- Retargeting: human mocap is mapped onto the robot's morphology and infeasible motions are filtered before tracking.
+- Latency: a tick is 1/f (20 ms at 50 Hz); π0 takes 73 ms on board, so it predicts 50 actions and runs inference every 25 on 50 Hz robots.
+- Safety and evaluation: watch for open-loop chunks, stale latents and sim-to-real gaps, keep independent safety layers, and score many trials while counting interventions.
+
+## Glossary
+
+- **ACT (Action Chunking with Transformers)**: An imitation-learning method that models an action chunk with a conditional variational autoencoder built on a transformer, and can blend overlapping predictions with a temporal ensemble. (Taught in Issue #3 Panel 4)
+- **Action chunking**: Predicting the next k actions at once and executing them together, so an episode of T steps needs only about T/k policy decisions and the effective horizon shrinks by a factor of k. In the ACT ablation, success rose from 1% at k = 1 to 44% at k = 100; very large k approaches open-loop control. (Taught in Issue #3 Panel 4)
+- **Action tokenization**: Turning continuous robot actions into discrete tokens so an autoregressive model can predict them. The common scheme bins each action dimension at each timestep, typically into 256 bins, which performs poorly on dexterous, high-frequency data. (Taught in Issue #3 Panel 2, Issue #3 Panel 6)
+- **Antagonistic tendons**: A pair of tendons in which the flexor closes a joint and the extensor opens it, needed because a tendon can pull but cannot push. With one motor per tendon, n joints need 2n tendons and 2n motors. (Taught in Issue #2 Panel 5)
+- **Asynchronous inference**: Computing the next action chunk while the robot keeps executing the current one. π0 reports 73 ms on-board inference and runs inference every 0.5 s on 50 Hz robots, after executing 25 actions of its 50-action chunk. (Taught in Issue #3 Panel 10)
+- **Backdrivability**: How easily an actuator can be moved by forces applied at its output, which lets a leg absorb foot-strike impacts. Low gear ratios, as in quasi-direct-drive actuators, keep backdrivability high. (Taught in Issue #1 Panel 1)
+- **Capstan equation**: The belt-friction relation for a tendon sliding around a fixed guide: T_load = T_hold · e^(μθ), where μ is the friction coefficient and θ the total wrap angle in radians. At μ = 0.15 a 90° wrap gives e^0.236 ≈ 1.27, so about 21% of the pull is lost; a 180° wrap gives e^0.47 ≈ 1.60. (Taught in Issue #2 Panel 3)
+- **Co-contraction**: Pulling both tendons of an antagonistic pair at once, which raises joint stiffness without moving the joint. It is useful for a firm but gentle grip. (Taught in Issue #2 Panel 5)
+- **Compounding error**: In behaviour cloning, a small prediction error moves the robot to a state unlike the demonstrations, where the policy is less accurate, so errors grow over the episode. (Taught in Issue #3 Panel 4)
+- **Contact impedance**: The stiffness and damping a leg presents to the ground. Standing quietly is hard for low-gearing humanoids because small encoder quantization and control-loop delay can excite ankle limit cycles on stiff concrete. (Taught in Issue #1 Panel 4)
+- **Continuous vs. peak torque**: Peak torque ratings only last a few seconds before stator windings overheat. Continuous torque is dictated by how well heat is rejected through the housing and airflow path. (Taught in Issue #1 Panel 5)
+- **Cross-embodiment training**: Sharing experience across robot bodies. Open X-Embodiment pooled data from 22 robots collected by 21 institutions, covering 527 skills, and its RT-X models showed positive transfer between platforms; GR00T N1 uses embodiment-specific encoders and decoders for differing state and action dimensions. (Taught in Issue #3 Panel 7)
+- **Data pyramid**: GR00T N1's organisation of training data: web data and human video form the large base, synthetic data such as simulation trajectories and video-model neural trajectories the middle, and real-robot teleoperation the small, embodiment-specific top. (Taught in Issue #3 Panel 7)
+- **Degrees of freedom (DoF)**: The independent motions a mechanism allows. Modelled like a human hand, each of the four fingers has 4 DoF and the thumb about 5, giving 4 × 4 + 5 = 21; a 22nd DoF in the palm lets it cup around an object. Joints and DoF are not the same as actuators, because coupled joints share one. (Taught in Issue #2 Panel 1)
+- **Diffusion policy**: A visuomotor policy represented as a conditional denoising diffusion process over action sequences, which handles multimodal action distributions, where regression to the mean of several valid actions could produce an invalid average. (Taught in Issue #3 Panel 5)
+- **Direct drive**: A motor, or a motor with a gearbox, placed inside each joint. It gives a stiff transmission with little friction and no stretch, and joint torque is easy to know from motor current, but adds bulk and mass at the end of the arm. (Taught in Issue #2 Panel 2)
+- **Domain randomization**: Training or testing a controller across many randomized versions of the environment, varying parameters such as friction, mass, sensor noise and control latency, so the real world falls inside the range it has seen. Wider randomization improves transfer but can produce overly conservative, stiff gaits. (Taught in Issue #1 Panel 2, Issue #2 Panel 11, Issue #3 Panel 8)
+- **Dual-system VLA**: A policy split into a slow System 2, an internet-pretrained vision-language model that interprets images and the instruction, and a fast System 1 visuomotor policy that outputs continuous actions at high rate. System 2 passes a latent representation to System 1, and both are trained together. (Taught in Issue #3 Panel 3)
+- **Elevation mapping**: Building a local 2.5D height map of the ground around the feet, for example from stereo RGB-D cameras fused with an IMU, so a locomotion policy anticipates gravel shifts and curb drops before contact. (Taught in Issue #1 Panel 10)
+- **End-to-end policy**: A learned policy that maps raw observations, such as camera images and joint state, and a language instruction directly to actions, instead of passing hand-designed representations between perception, planning and control modules. The cost is interpretability. (Taught in Issue #3 Panel 1)
+- **FAST**: Frequency-space Action Sequence Tokenization: it normalises an action chunk, applies the discrete cosine transform per action dimension, quantises the coefficients and compresses them with byte-pair encoding into a short token sequence. FAST+ is a universal tokenizer trained on 1M real robot action trajectories. (Taught in Issue #3 Panel 6)
+- **Flow matching**: A generative method that learns a time-dependent velocity field transporting noise to data. π0 trains its action expert with noisy actions A^τ = τA + (1 − τ)ε so the network's velocity matches A − ε, and at inference integrates from noise with 10 Euler steps. (Taught in Issue #3 Panel 5)
+- **Friction cone**: The set of contact forces that do not slip. Coulomb friction holds only while the tangential force stays within μ times the normal force, F_t ≤ μ·F_n, a cone whose half-angle is arctan μ around the contact normal. (Taught in Issue #2 Panel 10)
+- **Hardware safety interlock**: An independent hardware safety controller that cuts motor power regardless of what the main AI compute module is doing; in Issue #1 the target is under 5 ms. Learned policies are protected by similar independent layers: emergency stops, joint speed and torque limits, fall handling and exclusion zones. (Taught in Issue #1 Panel 6, Issue #3 Panel 11)
+- **Hysteresis**: A difference in behaviour between loading and unloading. In tendon routing, friction always opposes motion, so the joint sees less force when closing than the motor applies and more when opening. (Taught in Issue #2 Panel 3)
+- **Impedance control**: Control that makes a joint or finger behave like a spring and damper, so a small position error produces only a small extra force. For standing humanoids, high PD gains give crisp posture while low impedance avoids high-frequency ankle chatter. (Taught in Issue #2 Panel 10, Issue #1 Panel 4)
+- **Incipient slip**: The early stage of slip, when the edges of the contact patch begin to slide while the centre still sticks. It produces tiny vibrations and shifts in shear force and centre of pressure. (Taught in Issue #2 Panel 9)
+- **Joint encoder**: A sensor, typically a small magnetic Hall-effect sensor or an optical encoder at the joint, that measures the true joint angle. Motor encoders only measure spool rotation, and the difference between the two estimates tendon stretch and slack. (Taught in Issue #2 Panel 7)
+- **Knee singularity and straight-knee gait**: Humans walk with nearly straight knees so bone carries vertical load instead of muscle. Early reinforcement-learning policies favour deep-crouch gaits because they are easy to stabilize, until battery life drops. (Taught in Issue #1 Panel 7)
+- **Latency budget**: The time available per control tick, 1/f: 20 ms at 50 Hz and 5 ms at 200 Hz. A large VLA takes longer than one tick, so it predicts a chunk and runs asynchronously while the robot executes earlier actions. (Taught in Issue #3 Panel 10)
+- **Massively parallel simulation**: Simulating thousands of robots at once on a GPU to train reinforcement-learning controllers quickly. Rudin et al. trained a quadruped to walk on flat terrain in under four minutes this way. (Taught in Issue #3 Panel 8, Issue #1 Panel 2)
+- **Minimum grip force**: In a two-finger pinch lifting a weight mg, each fingertip needs F ≥ mg/(2μ). A 57 g egg weighs about 0.56 N, so at μ = 0.4 each fingertip needs at least about 0.7 N, or roughly 1.4 N with a safety factor of 2, far below the 49.0 N average eggshell breaking load measured by Liu et al. (2024). (Taught in Issue #2 Panel 10)
+- **Motion retargeting**: Mapping human motion capture onto a humanoid's morphology, for example by fitting corresponding keypoints while respecting joint limits, because humans and humanoids differ in limb lengths, joint axes, degrees of freedom and torque limits. Infeasible motions are filtered before the controller learns to track the references. (Taught in Issue #3 Panel 9)
+- **n+1 tendon routing**: The theoretical minimum number of tendons for n joints: each joint gets its own tendon and one extra tendon acts as a common return, provided all tendon tensions stay positive. (Taught in Issue #2 Panel 5)
+- **Open-loop chunk execution**: Running a predicted action chunk without reacting until the next inference, so a moved object or a person stepping in can be missed for a fraction of a second. (Taught in Issue #3 Panel 11, Issue #3 Panel 4)
+- **Policy evaluation**: Testing a learned policy by fixing the task set, objects and starting conditions, running many trials, and reporting success rate or a progress score, while counting human interventions and recording failure types. (Taught in Issue #3 Panel 11)
+- **Postural synergies**: Low-dimensional patterns that describe most hand postures. Santello, Flanders and Soechting (1998) found that the first two principal components accounted for over 80% of the variance in the postures people used to grasp familiar objects; robot hands can use the same basis to plan grasps with fewer control variables. (Taught in Issue #2 Panel 6)
+- **Pretension**: A small tension held in every tendon even when the hand is relaxed. It keeps tendons seated on their pulleys and removes the dead zone caused by slack; too much pretension raises friction at every guide and makes antagonistic motors fight each other. (Taught in Issue #2 Panel 4)
+- **Privileged information**: Information available in simulation but not to the real robot, such as terrain properties, contact states or exact velocities, used to train a teacher policy. (Taught in Issue #3 Panel 8)
+- **Proprioception**: A robot's internal sense of its own state, such as joint angles and tendon forces. A student policy can infer hidden dynamics from a history of proprioception. (Taught in Issue #2 Panel 7, Issue #3 Panel 8)
+- **Quasi-direct drive (QDD)**: An actuator with a low gear ratio, about 6:1 to 10:1, which keeps reflected inertia low so the robot can absorb foot-strike impacts without shredding gear teeth. It trades peak static holding torque for backdrivability, and holding bent-knee poses costs more copper I²R heating. (Taught in Issue #1 Panel 1)
+- **Sim-to-real gap**: The difference between simulation and reality, such as unmodeled latency, actuator backlash, friction, tendon stiffness and cable drag, which can break a policy trained in simulation when it runs on hardware. (Taught in Issue #1 Panel 2, Issue #1 Panel 9, Issue #2 Panel 11)
+- **Slip reflex**: A grip-force reflex that detects incipient slip and increases grip force before the whole object slides, so the hand can hold with a low grip force and squeeze harder only when needed. (Taught in Issue #2 Panel 9)
+- **System 1**: The fast visuomotor part of a dual-system VLA. In Helix it is an 80M-parameter cross-attention transformer outputting actions at 200 Hz; in GR00T N1 it is a flow-matching diffusion transformer generating actions at 120 Hz. (Taught in Issue #3 Panel 3)
+- **System 2**: The slow, general part of a dual-system VLA. In Figure's Helix it is an onboard 7B-parameter vision-language model running at 7–9 Hz; in NVIDIA's GR00T N1 it runs at 10 Hz. (Taught in Issue #3 Panel 3)
+- **Tactile array**: A grid of sensing elements called taxels on a fingertip, each measuring local pressure or deformation. From the pattern the controller estimates contact location, the contact patch, normal and tangential force, and the centre of pressure. Taxels can be capacitive, resistive, piezoresistive, magnetic or optical. (Taught in Issue #2 Panel 8)
+- **Teacher-student distillation**: First training a teacher policy with privileged information unavailable on the real robot, such as terrain properties, contact states or exact velocities, then distilling it into a student that uses only deployable onboard observations. (Taught in Issue #3 Panel 8)
+- **Tendon drive**: Actuation that puts the motors in the forearm and pulls each joint through cables, so the fingers can be slim and human-sized. Tendons bring friction, stretch, slack and routing problems. (Taught in Issue #2 Panel 2, Issue #2 Panel 3)
+- **Tendon stretch**: The elastic lengthening of a tendon under load, ΔL = F·L/(A·E), which grows with force F and length L and shrinks with cross-section A and modulus E. A stretched tendon means motor angle no longer tells you joint angle, which is why joint-side encoders matter. (Taught in Issue #2 Panel 4, Issue #2 Panel 7)
+- **Tendon tension sensing**: Measuring how hard each tendon pulls, with strain gauges on a flexure or small load cells in series with the tendon, so the controller can regulate force and detect contact. (Taught in Issue #2 Panel 7)
+- **Underactuation**: Having fewer actuators than degrees of freedom. A single tendon can run through several joints, and a differential such as a floating pulley splits its pull between fingers, so the hand adapts to an object's shape; the cost is that individual joint torques cannot be set independently. (Taught in Issue #2 Panel 6)
+- **Vision-language-action model (VLA)**: A vision-language model adapted to output robot actions. RT-2 co-fine-tuned large vision-language models on robot trajectory data together with internet vision-language tasks, expressing each action dimension as a text token, and transferred web knowledge to novel objects and instructions. (Taught in Issue #3 Panel 2)
+- **Whole-body control**: The low-level controller that turns a high-level policy's targets into joint commands while keeping the robot balanced. Modern controllers are trained with reinforcement learning in massively parallel GPU simulation. (Taught in Issue #3 Panel 8, Issue #1 Panel 4)

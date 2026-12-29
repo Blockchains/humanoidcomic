@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "License & Content Usage",
   description: "Usage terms for HUMANOID COMIC artwork, stories, and engineering notes.",
-  alternates: { canonical: "https://humanoidcomic.com/license/" },
-};
+  path: "/license/",
+});
 
 export default function LicensePage() {
   return (

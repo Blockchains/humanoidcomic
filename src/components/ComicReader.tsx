@@ -319,6 +319,7 @@ export function ComicReader({
                 base={panel.image}
                 alt={panel.alt}
                 sizes="(max-width: 768px) 100vw, 1100px"
+                priority={activePanel === 0}
                 className="reader-image block max-h-[60vh] w-full object-cover"
               />
 

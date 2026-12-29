@@ -13,6 +13,7 @@ import { Timeline } from "./Timeline";
 import { BuildNotes } from "./BuildNotes";
 import { CommunityForm } from "./CommunityForm";
 import { Footer } from "./Footer";
+import { CurriculumSection } from "./CurriculumSection";
 
 export function HomeClient() {
   const [activePanel, setActivePanel] = useState(0);
@@ -74,7 +75,7 @@ export function HomeClient() {
         <CharacterCard />
         <BlueprintLab onJumpToPanel={(idx) => jumpToReader(idx, false)} />
         <ComicReader
-          issueLinks={[{ number: 1, href: "/#reader" }, { number: 2, href: "/issue-2/" }, { number: 3, href: "/issue-3/" }]}
+          issueLinks={[{ number: 1, href: "/issue-1/" }, { number: 2, href: "/issue-2/" }, { number: 3, href: "/issue-3/" }]}
           activePanel={activePanel}
           onPanelChange={setActivePanel}
           isFullscreen={isFullscreen}
@@ -83,6 +84,7 @@ export function HomeClient() {
         <Timeline />
         <BuildNotes />
         <CommunityForm />
+        <CurriculumSection />
       </main>
 
       <Footer />
