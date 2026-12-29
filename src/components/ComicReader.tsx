@@ -17,9 +17,17 @@ import {
   Columns,
 } from "lucide-react";
 import issue1Data from "../../content/issues/issue-1.json";
+import issue2Data from "../../content/issues/issue-2.json";
 import { Picture, imageDimensions } from "./Picture";
 
+export interface ReaderIssueLink {
+  number: number;
+  href: string;
+}
+
 interface ComicReaderProps {
+  issueNumber?: 1 | 2;
+  issueLinks?: ReaderIssueLink[];
   activePanel: number;
   onPanelChange: (index: number) => void;
   isFullscreen: boolean;
@@ -34,12 +42,18 @@ const SFX_COLORS: Record<string, string> = {
 };
 
 export function ComicReader({
+  issueNumber = 1,
+  issueLinks,
   activePanel,
   onPanelChange,
   isFullscreen,
   onToggleFullscreen,
 }: ComicReaderProps) {
-  const panels = issue1Data.panels;
+  const issueData = issueNumber === 2 ? issue2Data : issue1Data;
+  const panels = issueData.panels as (typeof issue1Data.panels[number] & {
+    lesson?: string;
+    nextIssue?: { label: string; href: string };
+  })[];
   const total = panels.length;
   const panel = panels[Math.max(0, Math.min(activePanel, total - 1))];
 
@@ -47,6 +61,7 @@ export function ComicReader({
   const [lightPage, setLightPage] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
   const [viewMode, setViewMode] = useState<"guided" | "grid">("guided");
+  const bookmarkKey = issueNumber === 2 ? "hc_bookmarks_issue2" : "hc_bookmarks";
   const [bookmarks, setBookmarks] = useState<number[]>([]);
   const touchStartX = useRef<number | null>(null);
   const readerRef = useRef<HTMLElement>(null);
@@ -72,7 +87,7 @@ export function ComicReader({
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem("hc_bookmarks");
+      const saved = localStorage.getItem(bookmarkKey);
       if (saved) setBookmarks(JSON.parse(saved));
     } catch {
       // ignore storage errors
@@ -85,7 +100,7 @@ export function ComicReader({
         ? prev.filter((i) => i !== idx)
         : [...prev, idx].sort((a, b) => a - b);
       try {
-        localStorage.setItem("hc_bookmarks", JSON.stringify(next));
+        localStorage.setItem(bookmarkKey, JSON.stringify(next));
       } catch {
         // ignore
       }
@@ -142,7 +157,7 @@ export function ComicReader({
       id="reader"
       data-view={viewMode}
       data-fullscreen={isFullscreen ? "true" : "false"}
-      aria-label="Issue 1 Comic Reader"
+      aria-label={`Issue ${issueNumber} Comic Reader`}
       className={wrapperClass}
     >
       <div className="reader-inner mx-auto max-w-6xl px-1 sm:px-6">
@@ -150,7 +165,7 @@ export function ComicReader({
         <div className="reader-toolbar flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div className="reader-heading">
             <span className="reader-kicker font-mono-spec text-xs font-bold uppercase tracking-widest text-[#C6FF3D]">
-              04 // COMIC READER — ISSUE #1: {issue1Data.title.toUpperCase()}
+              04 // COMIC READER — ISSUE #{issueNumber}: {issueData.title.toUpperCase()}
             </span>
             <h2 className="mt-1 font-display text-3xl tracking-wider text-[#F5F1E8] sm:text-5xl">
               <span className="reader-title-full">PANEL {panel.number} OF {total}</span>
@@ -262,6 +277,25 @@ export function ComicReader({
           </div>
         </div>
 
+        {issueLinks && issueLinks.length > 1 && (
+        <nav className="reader-issues" aria-label="Choose issue">
+          {issueLinks.map((l) => (
+            <a
+              key={l.number}
+              href={l.href}
+              aria-current={l.number === issueNumber ? "page" : undefined}
+              className={`reader-issue-link rounded-xs border px-2 py-0.5 font-mono-spec text-[11px] font-bold uppercase ${
+                l.number === issueNumber
+                  ? "border-[#07090E] bg-[#FF6B1A] text-[#07090E]"
+                  : "border-[#242D42] bg-[#171D2B] text-[#F5F1E8] hover:border-[#00E5FF]"
+              }`}
+            >
+              Issue #{l.number}
+            </a>
+          ))}
+        </nav>
+        )}
+
         {viewMode === "guided" ? (
           <div
             onTouchStart={handleTouchStart}
@@ -271,6 +305,7 @@ export function ComicReader({
             {/* Panel Canvas with Real HTML Speech Balloons & SFX */}
             <div
               className="reader-canvas relative overflow-hidden rounded-xs border-3 border-[#07090E] bg-[#07090E]"
+              data-portrait={(imageDimensions(panel.image)?.[1] ?? 0) > (imageDimensions(panel.image)?.[0] ?? 1) ? "true" : "false"}
               style={{ "--reader-ratio": imageDimensions(panel.image)?.join(" / ") ?? "16 / 9" } as React.CSSProperties}
               onLoadCapture={(e) => {
                 const img = e.target;
@@ -287,6 +322,16 @@ export function ComicReader({
               />
 
               {/* SFX Badge */}
+              {panel.nextIssue ? (
+                <a
+                  href={panel.nextIssue.href}
+                  className={`reader-sfx reader-sfx-link absolute top-3 right-3 rotate-2 rounded-xs border-2 border-[#07090E] px-2.5 py-0.5 font-display text-xl tracking-wider shadow-[3px_3px_0_#07090E] hover:brightness-110 sm:text-2xl ${
+                    SFX_COLORS[panel.sfxTone] ?? SFX_COLORS.cyan
+                  }`}
+                >
+                  {panel.nextIssue.label}
+                </a>
+              ) : (
               <div
                 className={`reader-sfx pointer-events-none absolute top-3 right-3 rotate-2 rounded-xs border-2 border-[#07090E] px-2.5 py-0.5 font-display text-xl tracking-wider shadow-[3px_3px_0_#07090E] sm:text-2xl ${
                   SFX_COLORS[panel.sfxTone] ?? SFX_COLORS.cyan
@@ -294,6 +339,7 @@ export function ComicReader({
               >
                 {panel.sfx}
               </div>
+              )}
 
               {/* Panel Number Stamp */}
               <div className="reader-stamp pointer-events-none absolute top-3 left-3 rounded-xs border-2 border-[#07090E] bg-[#F5F1E8] px-2 py-0.5 font-mono-spec text-xs font-bold text-[#07090E]">
@@ -409,6 +455,12 @@ export function ComicReader({
                   Accessible Transcript (Panel {panel.number}):{" "}
                 </strong>
                 {panel.transcript}
+                {panel.lesson && (
+                  <p className="mt-2">
+                    <strong className="font-mono-spec uppercase text-[#FF6B1A]">Lesson: </strong>
+                    {panel.lesson}
+                  </p>
+                )}
               </div>
             )}
 

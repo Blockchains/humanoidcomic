@@ -14,7 +14,7 @@ interface PictureProps {
 const PORTRAIT_ART = new Set<string>(["/art/p03-hand-closeup","/art/p04-exploded-view","/art/p05-sim2real-split","/art/p06-fleet-control","/art/p11-char-ada","/art/p11-char-kenji","/art/p11-char-leo","/art/p11-char-ori","/art/p11-char-priya","/art/p11-char-sam"]);
 
 export function imageDimensions(base: string): [number, number] | undefined {
-  if (PORTRAIT_ART.has(base)) return [864, 1152];
+  if (PORTRAIT_ART.has(base) || base.startsWith("/art/i2-panel-")) return [864, 1152];
   if (/^\/art\/(i1-panel-|p01-cover-issue1$|p02-walking-breakthrough$|p07-failure-thermal$|p08-design-studio$|p09-home-future$|p10-factory-future$|t-2031-autonomy$)/.test(base)) return [1280, 720];
   return undefined;
 }

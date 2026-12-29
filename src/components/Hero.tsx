@@ -102,13 +102,19 @@ export function Hero({ onReadIssue1 }: HeroProps) {
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <button
-                type="button"
-                onClick={onReadIssue1}
+              <a
+                href="/issue-2/"
                 className="inline-flex cursor-pointer items-center gap-2 rounded-sm border-3 border-[#07090E] bg-[#FF6B1A] px-6 py-3.5 font-display text-2xl tracking-wider text-[#07090E] shadow-[5px_5px_0_#00E5FF] transition-transform hover:-translate-y-0.5 active:translate-y-0"
               >
                 <BookOpen className="h-5 w-5" aria-hidden="true" />
-                Read Issue #1 Free
+                Read Issue #2 Free
+              </a>
+              <button
+                type="button"
+                onClick={onReadIssue1}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-sm border-3 border-[#00E5FF] bg-[#0B0E14]/90 px-5 py-3.5 font-display text-2xl tracking-wider text-[#F5F1E8] shadow-[5px_5px_0_#07090E] transition-colors hover:bg-[#00E5FF] hover:text-[#07090E]"
+              >
+                Issue #1: First Steps
               </button>
 
               <a

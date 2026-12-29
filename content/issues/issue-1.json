@@ -392,7 +392,11 @@
           "url": "https://arxiv.org/abs/2303.00547"
         }
       },
-      "transcript": "Panel 12 (Epilogue teaser): Macro close-up of a 22-DoF tendon-driven hand delicately cradling a raw egg with glowing fingertip pressure heat maps, teasing Issue #2: Hands Down."
+      "transcript": "Panel 12 (Epilogue teaser): Macro close-up of a 22-DoF tendon-driven hand delicately cradling a raw egg with glowing fingertip pressure heat maps, teasing Issue #2: Hands Down.",
+      "nextIssue": {
+        "label": "READ ISSUE #2 →",
+        "href": "/issue-2/"
+      }
     }
   ]
 }

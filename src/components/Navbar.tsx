@@ -5,6 +5,11 @@ import { Menu, X, BookOpen } from "lucide-react";
 
 interface NavbarProps {
   onOpenReader: (panelIndex?: number) => void;
+  /** Prefix for homepage section links when rendered on another route, e.g. "/" */
+  basePath?: string;
+  readHref?: string;
+  readLabel?: string;
+  issueLabel?: string;
 }
 
 const NAV_LINKS = [
@@ -17,14 +22,14 @@ const NAV_LINKS = [
   { href: "#community", label: "Community" },
 ];
 
-export function Navbar({ onOpenReader }: NavbarProps) {
+export function Navbar({ onOpenReader, basePath = "", readHref, readLabel = "READ #2", issueLabel = "ISSUE #02 // LIVE" }: NavbarProps) {
   const [open, setOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-40 border-b-2 border-[#00E5FF]/30 bg-[#0B0E14]/92 backdrop-blur-md">
       <div className="site-nav-row mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <a
-          href="#top"
+          href={basePath ? "/" : "#top"}
           className="group flex items-center gap-2.5 focus-visible:outline-[#00E5FF]"
           aria-label="HUMANOID COMIC Home"
         >
@@ -36,7 +41,7 @@ export function Navbar({ onOpenReader }: NavbarProps) {
               HUMANOID <span className="text-[#00E5FF]">COMIC</span>
             </span>
             <span className="site-nav-subtitle font-mono-spec text-[10px] uppercase tracking-widest text-[#94A3B8]">
-              ISSUE #01 // LIVE
+              {issueLabel}
             </span>
           </span>
         </a>
@@ -45,7 +50,7 @@ export function Navbar({ onOpenReader }: NavbarProps) {
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
-              href={link.href}
+              href={basePath + link.href}
               className="font-mono-spec text-xs font-medium uppercase tracking-wider text-[#F5F1E8]/80 transition-colors hover:text-[#00E5FF]"
             >
               {link.label}
@@ -54,14 +59,24 @@ export function Navbar({ onOpenReader }: NavbarProps) {
         </nav>
 
         <div className="flex items-center gap-2">
+          {readHref ? (
+            <a
+              href={readHref}
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1.5 font-display text-base tracking-wide text-[#07090E] shadow-[3px_3px_0_#00E5FF] transition-transform hover:-translate-y-0.5 active:translate-y-0 sm:px-4"
+            >
+              <BookOpen className="h-4 w-4" aria-hidden="true" />
+              <span className="site-nav-read-label">{readLabel}</span>
+            </a>
+          ) : (
           <button
             type="button"
             onClick={() => onOpenReader(0)}
             className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1.5 font-display text-base tracking-wide text-[#07090E] shadow-[3px_3px_0_#00E5FF] transition-transform hover:-translate-y-0.5 active:translate-y-0 sm:px-4"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
-            <span className="site-nav-read-label">READ #1</span>
+            <span className="site-nav-read-label">{readLabel}</span>
           </button>
+          )}
 
           <button
             type="button"
@@ -84,7 +99,7 @@ export function Navbar({ onOpenReader }: NavbarProps) {
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
-                href={link.href}
+                href={basePath + link.href}
                 onClick={() => setOpen(false)}
                 className="rounded-sm border border-[#242D42] bg-[#121722] px-3 py-2 font-mono-spec text-xs uppercase tracking-wider text-[#F5F1E8] hover:border-[#00E5FF] hover:text-[#00E5FF]"
               >

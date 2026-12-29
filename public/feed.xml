@@ -5,7 +5,7 @@
     <link>https://humanoidcomic.com/</link>
     <description>The world's first comic made for the people who design and build humanoid robots. Serialized graphic-novel stories teaching real robotics engineering trade-offs.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:30:00 GMT</lastBuildDate>
     <atom:link href="https://humanoidcomic.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Issue #1: First Steps — Full 12-Panel Release</title>
@@ -15,11 +15,11 @@
       <description>Ada, Kenji, Priya, Leo, and Sam take humanoid prototype ORI off the gantry and out onto wet gravel—surviving ankle chatter, a 118°C hip stator alert, and a cable snag along the way. Includes Dev Mode engineering annotations.</description>
     </item>
     <item>
-      <title>Coming Soon — Issue #2: Hands Down</title>
-      <link>https://humanoidcomic.com/#series</link>
-      <guid isPermaLink="false">humanoidcomic-issue-2-teaser</guid>
-      <pubDate>Tue, 29 Dec 2026 08:30:00 GMT</pubDate>
-      <description>Twenty-two joints. One egg. Zero margin for error. Dexterous hands, tactile skin, and the tendon vs. direct-drive debate.</description>
+      <title>Issue #2: Hands Down — Full 12-Panel Release</title>
+      <link>https://humanoidcomic.com/issue-2/</link>
+      <guid isPermaLink="false">humanoidcomic-issue-2</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:00 GMT</pubDate>
+      <description>Twenty-two joints. One egg. Zero margin for error. Ada, Kenji, Priya, Leo and Sam wire ORI's 22-DoF tendon hands and teach a full lesson in dexterous hand design: degrees of freedom, tendon routing and the capstan equation, pretension, antagonistic 2n and n+1 tendons, underactuation and synergies, joint, tension and tactile sensing, slip detection, grip force from the friction cone, and sim-to-real domain randomization.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { RotateCw, BookOpen, Clock } from "lucide-react";
 import { SERIES_ISSUES, type SeriesIssue } from "@/data/site";
 import { Picture } from "./Picture";
@@ -65,6 +66,7 @@ function IssueCard({
 
             <div className="mt-3 flex items-center justify-between gap-2">
               {issue.status === "live" ? (
+                issue.number === 1 ? (
                 <button
                   type="button"
                   onClick={onOpenIssue1}
@@ -73,6 +75,15 @@ function IssueCard({
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                   Open Reader
                 </button>
+                ) : (
+                <Link
+                  href="/issue-2/"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#00E5FF] px-3 py-1.5 font-mono-spec text-xs font-bold uppercase text-[#07090E] hover:bg-[#C6FF3D]"
+                >
+                  <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                  Open Reader
+                </Link>
+                )
               ) : (
                 <span className="inline-flex items-center gap-1 font-mono-spec text-xs text-[#94A3B8]">
                   <Clock className="h-3.5 w-3.5 text-[#FF6B1A]" aria-hidden="true" />
@@ -132,6 +143,7 @@ function IssueCard({
 
           <div className="flex items-center justify-between gap-2 border-t-2 border-[#07090E] pt-3">
             {issue.status === "live" ? (
+              issue.number === 1 ? (
               <button
                 type="button"
                 onClick={onOpenIssue1}
@@ -139,6 +151,14 @@ function IssueCard({
               >
                 Read Now →
               </button>
+              ) : (
+              <Link
+                href="/issue-2/"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1.5 font-display text-lg tracking-wide text-[#07090E]"
+              >
+                Read Now →
+              </Link>
+              )
             ) : (
               <a
                 href="#community"
@@ -183,7 +203,7 @@ export function SeriesShelf({ onOpenIssue1 }: SeriesShelfProps) {
             data-sfx="WHOOSH!"
             className="sfx-pop inline-block self-start rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1 font-display text-xl tracking-wider text-[#07090E] shadow-[4px_4px_0_#07090E] sm:self-auto"
           >
-            ISSUE #1 LIVE NOW!
+            ISSUE #2 LIVE NOW!
           </span>
         </div>
 
