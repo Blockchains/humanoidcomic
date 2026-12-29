@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HUMANOID COMIC — Build the future. Panel by panel.</title>
+    <link>https://humanoidcomic.com/</link>
+    <description>The world's first comic made for the people who design and build humanoid robots. Serialized graphic-novel stories teaching real robotics engineering trade-offs.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 08:30:00 GMT</lastBuildDate>
+    <atom:link href="https://humanoidcomic.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Issue #1: First Steps — Full 12-Panel Release</title>
+      <link>https://humanoidcomic.com/#reader</link>
+      <guid isPermaLink="false">humanoidcomic-issue-1</guid>
+      <pubDate>Tue, 29 Dec 2026 08:30:00 GMT</pubDate>
+      <description>Ada, Kenji, Priya, Leo, and Sam take humanoid prototype ORI off the gantry and out onto wet gravel—surviving ankle chatter, a 118°C hip stator alert, and a cable snag along the way. Includes Dev Mode engineering annotations.</description>
+    </item>
+    <item>
+      <title>Coming Soon — Issue #2: Hands Down</title>
+      <link>https://humanoidcomic.com/#series</link>
+      <guid isPermaLink="false">humanoidcomic-issue-2-teaser</guid>
+      <pubDate>Tue, 29 Dec 2026 08:30:00 GMT</pubDate>
+      <description>Twenty-two joints. One egg. Zero margin for error. Dexterous hands, tactile skin, and the tendon vs. direct-drive debate.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,398 @@
+{
+  "id": "issue-1",
+  "number": 1,
+  "title": "First Steps",
+  "subtitle": "Getting ORI out of the gantry and onto wet gravel without melting a hip.",
+  "status": "live",
+  "publishedAt": "2026-12-29",
+  "coverImage": "/art/p01-cover-issue1",
+  "coverAlt": "Six-person diverse robotics engineering team gathered around half-assembled humanoid prototype ORI suspended on an overhead steel gantry, with sparks and holographic cyan schematics.",
+  "teaser": "Six engineers, one untested bipedal prototype, and a puddle of rain waiting outside the bay door.",
+  "readingTime": "6 min",
+  "panels": [
+    {
+      "id": "panel-1",
+      "number": 1,
+      "image": "/art/i1-panel-01-gantry-wake",
+      "alt": "Dawn in the robotics garage as humanoid ORI hangs on a steel gantry and its cyan visor flickers awake while Ada tightens a hip bolt.",
+      "sfx": "WHIRRR-CLICK!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "Hip yaw bolts torqued to 18 N·m. If this gearbox shears on step one, Kenji is buying dinner for a month.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "ORI",
+          "text": "IMU calibrated. Joint encoders nominal. Morning, crew.",
+          "position": "bottom-right",
+          "style": "robot"
+        }
+      ],
+      "devNote": {
+        "title": "Quasi-Direct-Drive (QDD) Hip Actuators",
+        "summary": "Low gear ratios (6:1 to 10:1) keep reflected inertia low so ORI can absorb foot-strike impacts without shredding teeth, trading peak static holding torque for backdrivability.",
+        "tradeoff": "High transparency & impact resilience vs. higher copper I²R heating when holding bent-knee poses.",
+        "reading": {
+          "label": "MIT Cheetah QDD Actuator Design (Wensing et al.)",
+          "url": "https://ieeexplore.ieee.org/document/7989376"
+        }
+      },
+      "transcript": "Panel 1 (Dawn in the robotics garage): ORI hangs from the overhead steel gantry as its cyan visor boots up. Ada Okafor tightens a titanium hip bolt with her torque wrench and warns Kenji about gearbox shear. ORI reports nominal IMU and encoder calibration."
+    },
+    {
+      "id": "panel-2",
+      "number": 2,
+      "image": "/art/i1-panel-02-sim-confidence",
+      "alt": "Kenji Mori leaning back with coffee cups while pointing at a monitor showing a digital-twin humanoid effortlessly clearing obstacles in simulation.",
+      "sfx": "TAP-TAP!",
+      "sfxTone": "lime",
+      "balloons": [
+        {
+          "speaker": "Kenji Mori",
+          "text": "Four million episodes in parallel sim! Zero falls across random friction, slopes, and push disturbances. We are basically done.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Priya Raman",
+          "text": "Your simulator still assumes zero cable drag and infinitely stiff floor bolts, Kenji.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Domain Randomization vs. Unmodeled Dynamics",
+        "summary": "Massively parallel GPU RL policies learn robust locomotion in minutes, but unmodeled latency, actuator backlash, and tethered umbilical torque can still break policies on hardware.",
+        "tradeoff": "Wider randomization improves transfer safety vs. overly conservative, stiff walking gaits.",
+        "reading": {
+          "label": "Sim-to-Real Transfer in Deep RL for Robotics",
+          "url": "https://arxiv.org/abs/2009.13303"
+        }
+      },
+      "transcript": "Panel 2 (Control bay): Kenji Mori holds two coffee cups and points proudly at a digital-twin humanoid clearing obstacles in simulation. Priya calmly reminds him the sim ignores cable drag and real structural compliance."
+    },
+    {
+      "id": "panel-3",
+      "number": 3,
+      "image": "/art/p08-design-studio",
+      "alt": "Industrial designer Leo Vargas sketching soft-shell humanoid concepts beside sculpted clay models and sticky notes comparing friendly and uncanny silhouettes.",
+      "sfx": "SKETCH!",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Leo Vargas",
+          "text": "Before you bolt bare aluminum everywhere: people trust a machine whose posture they can read in half a second. Rounded shoulders, clear gaze bar, zero uncanny eyes.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "Make the chest shell pop off with two quarter-turn latches and you have a deal.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Serviceable Soft-Shell Industrial Design",
+        "summary": "Compliant outer panels reduce pinch hazards and human anxiety, but they must never trap heat or require 24 fasteners to reach a blown fuse.",
+        "tradeoff": "Friendly sculpted exterior vs. rapid field maintainability and airflow.",
+        "reading": {
+          "label": "ISO 10218 & Human-Robot Safety Principles",
+          "url": "https://www.iso.org/standard/73933.html"
+        }
+      },
+      "transcript": "Panel 3 (Design studio): Leo Vargas sketches soft-shell curves next to clay models and sticky notes comparing friendly vs. uncanny forms. Ada insists any outer shell must open with two quick-release latches."
+    },
+    {
+      "id": "panel-4",
+      "number": 4,
+      "image": "/art/i1-panel-04-first-stand",
+      "alt": "ORI lowered onto the concrete lab floor on a slack safety tether with wobbling knees while Priya monitors live lidar depth overlays on her tablet.",
+      "sfx": "THUD...",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Priya Raman",
+          "text": "Gantry slack. Full 58 kg on its own feet. Ankle pitch oscillating at 14 Hz — dialing damping up now.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "ORI",
+          "text": "Gravity confirmed. Concrete is less forgiving than MuJoCo.",
+          "position": "bottom-right",
+          "style": "robot"
+        }
+      ],
+      "devNote": {
+        "title": "Ankle Stiffness & Contact Impedance",
+        "summary": "Standing quietly is surprisingly hard for low-gearing humanoids: small encoder quantization and control loop delay can excite ankle limit cycles on stiff concrete.",
+        "tradeoff": "High PD gains for crisp posture vs. low impedance to avoid high-frequency chatter.",
+        "reading": {
+          "label": "Whole-Body Control for Humanoid Robots",
+          "url": "https://arxiv.org/abs/2306.03810"
+        }
+      },
+      "transcript": "Panel 4 (Lab floor): ORI stands under its own weight on concrete with a slack safety tether, knees wobbling slightly as Priya tunes damping from her live lidar tablet."
+    },
+    {
+      "id": "panel-5",
+      "number": 5,
+      "image": "/art/p07-failure-thermal",
+      "alt": "Comic-relief thermal-overload failure panel showing glowing magenta heat and smoke rising from an overheated hip actuator while a mortified Sam holds a fire extinguisher.",
+      "sfx": "FZZZ-POP!",
+      "sfxTone": "magenta",
+      "balloons": [
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "HIP STATOR AT 118°C! WHO LEFT THE CURRENT LIMIT AT 45 AMPS?!",
+          "position": "top-left",
+          "style": "shout"
+        },
+        {
+          "speaker": "Kenji Mori",
+          "text": "In my defense, the simulator does not model smell!",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Actuator Thermal Envelopes (Continuous vs. Peak)",
+        "summary": "Peak torque ratings only last a few seconds before stator windings overheat. Continuous torque is dictated by heat rejection through the housing and airflow path.",
+        "tradeoff": "Aggressive peak current for recovery steps vs. thermal derating and coil longevity.",
+        "reading": {
+          "label": "Thermal Modeling of Electric Motor Actuators",
+          "url": "https://ieeexplore.ieee.org/document/8794132"
+        }
+      },
+      "transcript": "Panel 5 (Thermal failure): Magenta heat and smoke wisps curl off an overheated hip actuator as a mortified Sam grabs a fire extinguisher and yells about the 45-amp current limit."
+    },
+    {
+      "id": "panel-6",
+      "number": 6,
+      "image": "/art/i1-panel-06-cable-snag",
+      "alt": "Low-angle action panel of ORI pitching forward after a loose power cable snags its ankle while Ada lunges for the gantry safety winch amid sparks.",
+      "sfx": "KLANG!!",
+      "sfxTone": "magenta",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "CABLE SNAG ON LEFT ANKLE! CATCH THE WINCH!",
+          "position": "top-left",
+          "style": "shout"
+        },
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "E-stop triggered! Zero broken castings — just my pride and one bruised shin guard.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Hardware Safety Interlocks & Tether Hazards",
+        "summary": "An independent hardware safety MCU must cut gate-drive power in under 5 ms regardless of what the main AI compute module is doing. Ironically, lab power tethers cause a huge fraction of early falls.",
+        "tradeoff": "Unlimited bench power via tether vs. snag risk and unrealistic torso mass distribution.",
+        "reading": {
+          "label": "Functional Safety IEC 61508 Overview",
+          "url": "https://www.iec.ch/functional-safety"
+        }
+      },
+      "transcript": "Panel 6 (Action panel): A thick power cable snags ORI's left ankle mid-stride, pitching the robot forward in a shower of sparks as Ada dives for the gantry winch and Sam hits the E-stop."
+    },
+    {
+      "id": "panel-7",
+      "number": 7,
+      "image": "/art/i1-panel-07-postmortem",
+      "alt": "Late-night engineering postmortem huddle with all five team members gathered around a disassembled titanium hip actuator, calipers, and copper stator coils.",
+      "sfx": "CLINK...",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "Good news: the planetary carrier survived. Bad news: we need straighter knee posture in stance so the hips stop cooking at 200 watts.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Priya Raman",
+          "text": "And we ditch the tether. Put Sam's quick-swap pack in the torso and let my depth head map the doorway.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Knee Singularity vs. Energy Efficiency",
+        "summary": "Humans walk with nearly straight knees to let bone carry vertical load instead of muscle. Early RL policies love deep-crouch gaits because they are easy to stabilize—until battery life drops in half.",
+        "tradeoff": "Bent-knee stability margin vs. straight-knee metabolic efficiency and thermal headroom.",
+        "reading": {
+          "label": "Energy-Efficient Bipedal Locomotion Survey",
+          "url": "https://arxiv.org/abs/2204.02311"
+        }
+      },
+      "transcript": "Panel 7 (Late-night postmortem): Under warm desk lamps, all five engineers inspect the disassembled hip actuator. Ada prescribes a straighter stance posture while Priya proposes going untethered."
+    },
+    {
+      "id": "panel-8",
+      "number": 8,
+      "image": "/art/i1-panel-08-battery-swap",
+      "alt": "Close-up of Sam Fuse Delacroix locking a glowing cyan-trimmed swappable battery cartridge into ORI's dorsal torso bay.",
+      "sfx": "KA-CHUNK!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "48V swappable pack locked. Hot-swap capacitor bridge keeps the compute board alive during a 15-second battery change.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Leo Vargas",
+          "text": "And the dorsal shell still closes flush. Look at that seam line.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Swappable Torso Battery & Thermal Path",
+        "summary": "Placing the battery near the torso center of mass minimizes limb inertia. A small onboard buffer rail prevents full Linux/AI reboots during pack swaps.",
+        "tradeoff": "Fast uptime via swappable packs vs. connector weight, latching complexity, and cell balancing.",
+        "reading": {
+          "label": "High-Discharge Battery Pack Design for Mobile Robotics",
+          "url": "https://batteryuniversity.com/articles"
+        }
+      },
+      "transcript": "Panel 8 (Battery swap): Close-up of Sam locking a glowing cyan 48V swappable battery cartridge into ORI's back torso bay with a crisp mechanical latch."
+    },
+    {
+      "id": "panel-9",
+      "number": 9,
+      "image": "/art/p05-sim2real-split",
+      "alt": "Vertical split-panel illustration: on the left, a glowing cyan digital twin sprints across a perfect simulation grid; on the right, the real humanoid ORI slips on a spilled coffee puddle.",
+      "sfx": "WHOA-SLIP!",
+      "sfxTone": "magenta",
+      "balloons": [
+        {
+          "speaker": "Kenji Mori",
+          "text": "Okay, I added wet-surface friction randomization AND latency jitter. Look how clean the digital twin is—",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "Kenji, someone spilled espresso by bay two. And ORI actually caught itself on the second step!",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Closing the Sim-to-Real Friction Gap",
+        "summary": "Adding 15–25 ms randomized action latency and low-friction patch impulses in training teaches reactive ankle-roll and hip-abduction recovery reflexes.",
+        "tradeoff": "Training for extreme slip recovery vs. smooth nominal foot placement.",
+        "reading": {
+          "label": "Learning Agile and Dynamic Motor Skills for Legged Robots",
+          "url": "https://arxiv.org/abs/1901.08652"
+        }
+      },
+      "transcript": "Panel 9 (Sim2Real split): On the left, ORI's digital twin glides across a pristine neon grid. On the right, real ORI slips on a coffee puddle in the lab—yet recovers balance."
+    },
+    {
+      "id": "panel-10",
+      "number": 10,
+      "image": "/art/i1-panel-10-doorway-threshold",
+      "alt": "Silhouette of untethered humanoid ORI standing at the open roll-up garage door facing sunlit wet gravel as the five engineers watch from inside.",
+      "sfx": "BEEP-READY.",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Priya Raman",
+          "text": "Tether unclipped. Multi-camera depth maps wet gravel at 60 Hz. Safety MCU armed.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "No gantry. No excuses. Walk it out, ORI.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Multi-Camera Perception & Elevation Mapping",
+        "summary": "Stereo RGB-D plus IMU fusion builds a local 2.5D height map around the feet so the policy anticipates gravel shifts and curb drops before contact.",
+        "tradeoff": "Rich onboard visual perception vs. compute power draw and motion blur outdoors.",
+        "reading": {
+          "label": "Perceptive Locomotion in Rough Terrain",
+          "url": "https://www.science.org/doi/10.1126/scirobotics.abk2822"
+        }
+      },
+      "transcript": "Panel 10 (Doorway threshold): Untethered ORI stands silhouetted at the open roll-up garage door facing sunlit wet gravel as the five engineers watch intently from inside."
+    },
+    {
+      "id": "panel-11",
+      "number": 11,
+      "image": "/art/p02-walking-breakthrough",
+      "alt": "Bipedal humanoid robot ORI taking its first outdoor steps on wet gravel outside a glass-walled lab while the engineering team cheers behind the glass.",
+      "sfx": "CRUNCH-CRUNCH!",
+      "sfxTone": "lime",
+      "balloons": [
+        {
+          "speaker": "Kenji Mori",
+          "text": "TWELVE STEPS ON WET GRAVEL! ZERO THERMAL ALERTS! WE DID IT!",
+          "position": "top-left",
+          "style": "shout"
+        },
+        {
+          "speaker": "ORI",
+          "text": "Outdoor traction nominal. Gravel sounds satisfying.",
+          "position": "bottom-right",
+          "style": "robot"
+        }
+      ],
+      "devNote": {
+        "title": "Compliant Foot-Strike on Granular Terrain",
+        "summary": "Wet gravel shifts unpredictably under heel strike. Combining compliant rubber soles with proprioceptive torque estimation lets the controller adapt within a single 2 ms control tick.",
+        "tradeoff": "Soft compliant sole pads for grip vs. wear rate and sole thickness error.",
+        "reading": {
+          "label": "Proprioceptive State Estimation for Bipeds",
+          "url": "https://arxiv.org/abs/2304.06044"
+        }
+      },
+      "transcript": "Panel 11 (Breakthrough): ORI strides confidently across rain-wet gravel outside the glass lab wall while the entire five-person team cheers behind the window."
+    },
+    {
+      "id": "panel-12",
+      "number": 12,
+      "image": "/art/p03-hand-closeup",
+      "alt": "Macro close-up of a 22-DoF tendon-driven humanoid hand delicately holding a raw egg with glowing cyan and orange tactile pressure heat-map overlays on the fingertips.",
+      "sfx": "NEXT: ISSUE #2",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "Walking was the warm-up. Tomorrow we wire the 22-DoF tendon hands.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Leo Vargas",
+          "text": "Twenty-two joints. One egg. Zero margin for error.",
+          "position": "bottom-right",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Teaser: Dexterous Hands & Tactile Skin (Concept)",
+        "summary": "Moving from locomotion to dexterous manipulation multiplies packaging constraints: fitting actuators, tendons, and fingertip force sensors into human-hand volume is the next frontier.",
+        "tradeoff": "Forearm-mounted tendon drive for slim fingers vs. friction, stretch, and calibration drift.",
+        "reading": {
+          "label": "Dexterous Robotic Hands Review",
+          "url": "https://arxiv.org/abs/2303.00547"
+        }
+      },
+      "transcript": "Panel 12 (Epilogue teaser): Macro close-up of a 22-DoF tendon-driven hand delicately cradling a raw egg with glowing fingertip pressure heat maps, teasing Issue #2: Hands Down."
+    }
+  ]
+}
