@@ -22,7 +22,7 @@ export function Navbar({ onOpenReader }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-40 border-b-2 border-[#00E5FF]/30 bg-[#0B0E14]/92 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div className="site-nav-row mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <a
           href="#top"
           className="group flex items-center gap-2.5 focus-visible:outline-[#00E5FF]"
@@ -32,10 +32,10 @@ export function Navbar({ onOpenReader }: NavbarProps) {
             <span className="h-2.5 w-5 rounded-full bg-[#00E5FF]" />
           </span>
           <span className="flex flex-col leading-none">
-            <span className="font-display text-xl tracking-wider text-[#F5F1E8] sm:text-2xl">
+            <span className="site-nav-title font-display text-xl tracking-wider text-[#F5F1E8] sm:text-2xl">
               HUMANOID <span className="text-[#00E5FF]">COMIC</span>
             </span>
-            <span className="font-mono-spec text-[10px] uppercase tracking-widest text-[#94A3B8]">
+            <span className="site-nav-subtitle font-mono-spec text-[10px] uppercase tracking-widest text-[#94A3B8]">
               ISSUE #01 // LIVE
             </span>
           </span>
@@ -60,7 +60,7 @@ export function Navbar({ onOpenReader }: NavbarProps) {
             className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1.5 font-display text-base tracking-wide text-[#07090E] shadow-[3px_3px_0_#00E5FF] transition-transform hover:-translate-y-0.5 active:translate-y-0 sm:px-4"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
-            <span>READ #1</span>
+            <span className="site-nav-read-label">READ #1</span>
           </button>
 
           <button

@@ -17,7 +17,7 @@ import {
   Columns,
 } from "lucide-react";
 import issue1Data from "../../content/issues/issue-1.json";
-import { Picture } from "./Picture";
+import { Picture, imageDimensions } from "./Picture";
 
 interface ComicReaderProps {
   activePanel: number;
@@ -49,6 +49,26 @@ export function ComicReader({
   const [viewMode, setViewMode] = useState<"guided" | "grid">("guided");
   const [bookmarks, setBookmarks] = useState<number[]>([]);
   const touchStartX = useRef<number | null>(null);
+  const readerRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const header = document.querySelector("header");
+    const row = header?.firstElementChild as HTMLElement | null;
+    const reader = readerRef.current;
+    if (!header || !row || !reader) return;
+    const update = () => {
+      const border = parseFloat(getComputedStyle(header).borderBottomWidth) || 0;
+      reader.style.setProperty("--reader-header", row.getBoundingClientRect().height + border + "px");
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(row);
+    window.addEventListener("resize", update);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", update);
+    };
+  }, []);
 
   useEffect(() => {
     try {
@@ -118,27 +138,33 @@ export function ComicReader({
 
   return (
     <section
+      ref={readerRef}
       id="reader"
+      data-view={viewMode}
+      data-fullscreen={isFullscreen ? "true" : "false"}
       aria-label="Issue 1 Comic Reader"
       className={wrapperClass}
     >
-      <div className="mx-auto max-w-6xl px-1 sm:px-6">
+      <div className="reader-inner mx-auto max-w-6xl px-1 sm:px-6">
         {/* Header + Controls */}
-        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div>
-            <span className="font-mono-spec text-xs font-bold uppercase tracking-widest text-[#C6FF3D]">
+        <div className="reader-toolbar flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="reader-heading">
+            <span className="reader-kicker font-mono-spec text-xs font-bold uppercase tracking-widest text-[#C6FF3D]">
               04 // COMIC READER — ISSUE #1: {issue1Data.title.toUpperCase()}
             </span>
             <h2 className="mt-1 font-display text-3xl tracking-wider text-[#F5F1E8] sm:text-5xl">
-              PANEL {panel.number} OF {total}
+              <span className="reader-title-full">PANEL {panel.number} OF {total}</span>
+              <span className="reader-title-short" aria-hidden="true">{panel.number}/{total}</span>
             </h2>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="reader-tools flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => setDevMode((v) => !v)}
               aria-pressed={devMode}
+              aria-label="Dev Mode"
+              title="Dev Mode"
               className={`inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 px-3 py-1.5 font-mono-spec text-xs font-bold uppercase transition-colors ${
                 devMode
                   ? "border-[#07090E] bg-[#00E5FF] text-[#07090E]"
@@ -163,6 +189,8 @@ export function ComicReader({
             <button
               type="button"
               onClick={() => setViewMode((v) => (v === "guided" ? "grid" : "guided"))}
+              aria-label={viewMode === "guided" ? "All 12 panels" : "Guided view"}
+              title={viewMode === "guided" ? "All 12 panels" : "Guided view"}
               className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border border-[#242D42] bg-[#171D2B] px-3 py-1.5 font-mono-spec text-xs uppercase text-[#F5F1E8] hover:border-[#00E5FF]"
             >
               {viewMode === "guided" ? (
@@ -210,10 +238,10 @@ export function ComicReader({
         </div>
 
         {/* Progress Bar */}
-        <div className="mt-4">
-          <div className="flex items-center justify-between font-mono-spec text-[11px] text-[#94A3B8]">
+        <div className="reader-progress mt-4">
+          <div className="reader-progress-label flex items-center justify-between font-mono-spec text-[11px] text-[#94A3B8]">
             <span>PROGRESS // {progressPct}%</span>
-            <span>
+            <span className={bookmarks.length > 0 ? "" : "reader-keys-hint"}>
               {bookmarks.length > 0
                 ? `BOOKMARKS: ${bookmarks.map((b) => "#" + (b + 1)).join(", ")}`
                 : "USE ← / → KEYS OR SWIPE"}
@@ -238,20 +266,29 @@ export function ComicReader({
           <div
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
-            className={`comic-border mt-5 rounded-sm p-3 transition-colors sm:p-5 ${pageBg}`}
+            className={`reader-page comic-border mt-5 rounded-sm p-3 transition-colors sm:p-5 ${pageBg}`}
           >
             {/* Panel Canvas with Real HTML Speech Balloons & SFX */}
-            <div className="relative overflow-hidden rounded-xs border-3 border-[#07090E] bg-[#07090E]">
+            <div
+              className="reader-canvas relative overflow-hidden rounded-xs border-3 border-[#07090E] bg-[#07090E]"
+              style={{ "--reader-ratio": imageDimensions(panel.image)?.join(" / ") ?? "16 / 9" } as React.CSSProperties}
+              onLoadCapture={(e) => {
+                const img = e.target;
+                if (img instanceof HTMLImageElement && img.naturalWidth && img.naturalHeight) {
+                  e.currentTarget.style.setProperty("--reader-ratio", img.naturalWidth + " / " + img.naturalHeight);
+                }
+              }}
+            >
               <Picture
                 base={panel.image}
                 alt={panel.alt}
                 sizes="(max-width: 768px) 100vw, 1100px"
-                className="block max-h-[60vh] w-full object-cover"
+                className="reader-image block max-h-[60vh] w-full object-cover"
               />
 
               {/* SFX Badge */}
               <div
-                className={`pointer-events-none absolute top-3 right-3 rotate-2 rounded-xs border-2 border-[#07090E] px-2.5 py-0.5 font-display text-xl tracking-wider shadow-[3px_3px_0_#07090E] sm:text-2xl ${
+                className={`reader-sfx pointer-events-none absolute top-3 right-3 rotate-2 rounded-xs border-2 border-[#07090E] px-2.5 py-0.5 font-display text-xl tracking-wider shadow-[3px_3px_0_#07090E] sm:text-2xl ${
                   SFX_COLORS[panel.sfxTone] ?? SFX_COLORS.cyan
                 }`}
               >
@@ -259,13 +296,13 @@ export function ComicReader({
               </div>
 
               {/* Panel Number Stamp */}
-              <div className="pointer-events-none absolute top-3 left-3 rounded-xs border-2 border-[#07090E] bg-[#F5F1E8] px-2 py-0.5 font-mono-spec text-xs font-bold text-[#07090E]">
+              <div className="reader-stamp pointer-events-none absolute top-3 left-3 rounded-xs border-2 border-[#07090E] bg-[#F5F1E8] px-2 py-0.5 font-mono-spec text-xs font-bold text-[#07090E]">
                 P{String(panel.number).padStart(2, "0")}
               </div>
 
               {/* Dev Mode Blueprint Overlay Banner */}
               {devMode && (
-                <div className="absolute inset-x-0 bottom-0 border-t-2 border-[#00E5FF] bg-[#0B0E14]/94 p-3.5 text-[#F5F1E8] backdrop-blur-sm sm:p-4">
+                <div tabIndex={0} className="reader-dev absolute inset-x-0 bottom-0 border-t-2 border-[#00E5FF] bg-[#0B0E14]/94 p-3.5 text-[#F5F1E8] backdrop-blur-sm sm:p-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-mono-spec text-xs font-bold uppercase tracking-wider text-[#00E5FF]">
                       DEV MODE // {panel.devNote.title}
@@ -291,7 +328,7 @@ export function ComicReader({
             </div>
 
             {/* Dialogue Speech Balloons Row (crisp, never obscured on 320px phones!) */}
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <div className="reader-dialogue mt-4 grid gap-3 sm:grid-cols-2">
               {panel.balloons.map((b, idx) => {
                 const isRobot = b.style === "robot";
                 const isShout = b.style === "shout";
@@ -332,7 +369,7 @@ export function ComicReader({
             </div>
 
             {/* Navigation + Transcript Footer */}
-            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-current/15 pt-4">
+            <div className="reader-nav mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-current/15 pt-4">
               <button
                 type="button"
                 onClick={goPrev}
@@ -347,10 +384,12 @@ export function ComicReader({
                 type="button"
                 onClick={() => setShowTranscript((v) => !v)}
                 aria-expanded={showTranscript}
+                aria-label={showTranscript ? "Hide Transcript" : "Panel Transcript"}
+                title={showTranscript ? "Hide Transcript" : "Panel Transcript"}
                 className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border border-current/30 px-3 py-1.5 font-mono-spec text-xs uppercase hover:border-[#00E5FF]"
               >
                 <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-                {showTranscript ? "Hide Transcript" : "Panel Transcript"}
+                <span className="reader-transcript-label">{showTranscript ? "Hide Transcript" : "Panel Transcript"}</span>
               </button>
 
               <button
@@ -365,7 +404,7 @@ export function ComicReader({
             </div>
 
             {showTranscript && (
-              <div className="mt-3 rounded-sm border border-current/20 bg-black/20 p-3 text-xs leading-relaxed">
+              <div tabIndex={0} className="reader-transcript mt-3 rounded-sm border border-current/20 bg-black/20 p-3 text-xs leading-relaxed">
                 <strong className="font-mono-spec uppercase text-[#00E5FF]">
                   Accessible Transcript (Panel {panel.number}):{" "}
                 </strong>
@@ -375,7 +414,7 @@ export function ComicReader({
 
             {/* Panel Scrubber */}
             <div
-              className="mt-4 flex flex-wrap gap-1.5"
+              className="reader-scrubber mt-4 flex flex-wrap gap-1.5"
               role="tablist"
               aria-label="Jump to panel"
             >

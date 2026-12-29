@@ -51,7 +51,9 @@ export function HomeClient() {
     setActivePanel(panelIndex);
     setIsFullscreen(fullscreen);
     if (!fullscreen) {
-      document.getElementById("reader")?.scrollIntoView({ behavior: "smooth" });
+      document.getElementById("reader")?.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+      });
     }
   };
 
