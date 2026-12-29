@@ -33,6 +33,8 @@ interface ComicReaderProps {
   onPanelChange: (index: number) => void;
   isFullscreen: boolean;
   onToggleFullscreen: (val: boolean) => void;
+  /** Eager-load the first panel image when the reader is the page's main content. */
+  priorityFirstPanel?: boolean;
 }
 
 const SFX_COLORS: Record<string, string> = {
@@ -49,6 +51,7 @@ export function ComicReader({
   onPanelChange,
   isFullscreen,
   onToggleFullscreen,
+  priorityFirstPanel = false,
 }: ComicReaderProps) {
   const issueData = issueNumber === 3 ? issue3Data : issueNumber === 2 ? issue2Data : issue1Data;
   const panels = issueData.panels as (typeof issue1Data.panels[number] & {
@@ -319,7 +322,7 @@ export function ComicReader({
                 base={panel.image}
                 alt={panel.alt}
                 sizes="(max-width: 768px) 100vw, 1100px"
-                priority={activePanel === 0}
+                priority={priorityFirstPanel && activePanel === 0}
                 className="reader-image block max-h-[60vh] w-full object-cover"
               />
 

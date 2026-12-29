@@ -37,6 +37,7 @@ export function IssueReaderClient({ issueNumber = 2 }: { issueNumber?: 1 | 2 | 3
       <main id="main-content">
         <ComicReader
           issueNumber={issueNumber}
+          priorityFirstPanel
           issueLinks={ISSUE_LINKS}
           activePanel={activePanel}
           onPanelChange={setActivePanel}
