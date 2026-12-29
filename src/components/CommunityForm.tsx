@@ -55,7 +55,7 @@ export function CommunityForm() {
     if (!crewEmail.trim()) return;
     setCrewJoined(true);
     const title = `[Build Crew] Issue Release Alerts`;
-    const body = `Role: ${crewRole}\nContact: ${crewEmail.trim()}\n\nPlease notify me when Issue #2: Hands Down drops.`;
+    const body = `Role: ${crewRole}\nContact: ${crewEmail.trim()}\n\nPlease notify me when Issue #4 drops.`;
     const url = `${REPO_ISSUES_URL}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   };
@@ -250,7 +250,7 @@ export function CommunityForm() {
                 BUILD CREW DISPATCH
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[#94A3B8]">
-                Get pinged when Issue #2: Hands Down drops. Zero spam—or subscribe straight via{" "}
+                Get pinged when Issue #4 drops. Zero spam—or subscribe straight via{" "}
                 <a href="/feed.xml" className="text-[#00E5FF] underline">
                   RSS
                 </a>
