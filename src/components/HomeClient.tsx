@@ -66,7 +66,7 @@ export function HomeClient() {
         Skip to main content
       </a>
 
-      <Navbar onOpenReader={(idx) => jumpToReader(idx ?? 0, false)} readHref="/issue-2/" />
+      <Navbar onOpenReader={(idx) => jumpToReader(idx ?? 0, false)} readHref="/issue-3/" />
 
       <main id="main-content">
         <Hero onReadIssue1={() => jumpToReader(0, false)} />
@@ -74,7 +74,7 @@ export function HomeClient() {
         <CharacterCard />
         <BlueprintLab onJumpToPanel={(idx) => jumpToReader(idx, false)} />
         <ComicReader
-          issueLinks={[{ number: 1, href: "/#reader" }, { number: 2, href: "/issue-2/" }]}
+          issueLinks={[{ number: 1, href: "/#reader" }, { number: 2, href: "/issue-2/" }, { number: 3, href: "/issue-3/" }]}
           activePanel={activePanel}
           onPanelChange={setActivePanel}
           isFullscreen={isFullscreen}

@@ -404,7 +404,11 @@
         }
       },
       "transcript": "Panel 12 (Finale): ORI lifts the egg cleanly off the bench, held between its tendon-driven fingers with glowing fingertips, as the crew cheers. ORI reports a peak fingertip force of 1.6 N with the shell intact, and Ada Okafor declares the margin for error earned.",
-      "lesson": "The lift succeeds because each earlier lesson holds. The 22 DoF let the fingers wrap the egg instead of pinching at one point. Forearm motors keep the fingers slim, and careful routing keeps capstan losses small. Pretension removes slack, and antagonistic tendons control both closing and opening. Joint encoders and tension sensors report the true state, and the tactile arrays catch incipient slip so grip force can stay low. The force target comes from F ≥ mg/(2μ): about 0.7 N per fingertip at minimum, about 1.4 N with a safety factor of 2, and the logged peak of 1.6 N is far below the roughly 49 N average breaking load of an eggshell. Domain randomization made the controller tolerant of friction, mass and latency it had not seen exactly."
+      "lesson": "The lift succeeds because each earlier lesson holds. The 22 DoF let the fingers wrap the egg instead of pinching at one point. Forearm motors keep the fingers slim, and careful routing keeps capstan losses small. Pretension removes slack, and antagonistic tendons control both closing and opening. Joint encoders and tension sensors report the true state, and the tactile arrays catch incipient slip so grip force can stay low. The force target comes from F ≥ mg/(2μ): about 0.7 N per fingertip at minimum, about 1.4 N with a safety factor of 2, and the logged peak of 1.6 N is far below the roughly 49 N average breaking load of an eggshell. Domain randomization made the controller tolerant of friction, mass and latency it had not seen exactly.",
+      "nextIssue": {
+        "label": "READ ISSUE #3 →",
+        "href": "/issue-3/"
+      }
     }
   ],
   "recap": {

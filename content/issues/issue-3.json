@@ -1,0 +1,426 @@
+{
+  "id": "issue-3",
+  "number": 3,
+  "title": "Two Speeds",
+  "subtitle": "Vision-language-action models, slow and fast systems, action chunks and the whole-body controller that carries one egg across the lab.",
+  "status": "live",
+  "publishedAt": "2026-12-29",
+  "coverImage": "/art/i3-panel-12-bowl-delivered",
+  "coverAlt": "ORI walks across the robotics lab carrying a bowl with the egg inside while the engineering crew cheers.",
+  "teaser": "The egg is safe. Now ORI must understand \"put it in the bowl and bring it to Sam\" and keep its balance doing it.",
+  "readingTime": "10 min",
+  "panels": [
+    {
+      "id": "panel-1",
+      "number": 1,
+      "image": "/art/i3-panel-01-new-brief",
+      "alt": "Morning in the robotics lab: ORI holds the intact egg beside a cluttered test counter while Ada gives it a spoken instruction and Kenji studies a tangled flowchart of hand-written task modules on the wall monitor.",
+      "sfx": "BRIEF!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "Egg intact. New brief: \"Put the egg in the bowl and bring it to Sam.\"",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Kenji Mori",
+          "text": "Our hand-written pipeline needs a new branch for every sentence.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "From Hand-Written Pipelines to End-to-End Policies",
+        "summary": "A classical stack splits a task into modules: perception detects objects, a planner sequences steps, and controllers execute them. Each module is testable, but every new instruction, object or layout needs new code and hand-tuned interfaces between modules. An end-to-end policy learns the mapping from observations and instructions straight to actions from data, so new behaviours come from demonstrations rather than new branches.",
+        "tradeoff": "Modular pipelines are easier to inspect and debug vs. end-to-end policies that generalise across instructions but are harder to verify.",
+        "reading": {
+          "label": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (arXiv:2307.15818)",
+          "url": "https://arxiv.org/abs/2307.15818"
+        }
+      },
+      "transcript": "Panel 1 (New brief): The morning after the egg lift, ORI holds the intact egg next to a test counter with a bowl, cup and tray. Ada Okafor gives ORI a spoken instruction: put the egg in the bowl and bring it to Sam. Kenji Mori points out that the hand-written task pipeline on the wall monitor needs a new branch for every sentence.",
+      "lesson": "A classical robot stack is a pipeline of hand-written modules: perception finds and labels objects, state estimation tracks them, a task planner turns the goal into steps, a motion planner finds collision-free paths, and low-level controllers track them. Each interface passes a hand-designed representation, so a new instruction such as \"bring it to Sam\" or a new object often means new code, new thresholds and new edge cases. End-to-end learned policies instead map raw observations (camera images, joint state) and a language instruction directly to actions, and they improve by adding demonstrations. The cost is interpretability: there is no explicit plan to inspect, so behaviour must be checked by testing."
+    },
+    {
+      "id": "panel-2",
+      "number": 2,
+      "image": "/art/i3-panel-02-vla-model",
+      "alt": "A glowing neural network hologram above ORI takes in camera images and a speech ribbon on the left and sends streams of orange motion arrows out to ORI's arms, hands and legs, while Priya and Leo watch.",
+      "sfx": "END-TO-END!",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Priya Raman",
+          "text": "One model: camera frames and words in, robot actions out.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Leo Vargas",
+          "text": "A vision-language-action model. It borrows what the web taught it.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Vision-Language-Action (VLA) Models",
+        "summary": "A VLA starts from a vision-language model pre-trained on internet-scale image and text data, then co-fine-tunes it on robot trajectories with actions written as tokens, so the same network that answers questions about an image can output motor commands. RT-2 showed this transfers web knowledge: better generalisation to novel objects and instructions never seen in robot data, and simple semantic reasoning.",
+        "tradeoff": "Internet-scale semantic knowledge and broad generalisation vs. large models that are slow to run and hard to verify.",
+        "reading": {
+          "label": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (arXiv:2307.15818)",
+          "url": "https://arxiv.org/abs/2307.15818"
+        }
+      },
+      "transcript": "Panel 2 (VLA): A glowing neural network hologram floats above ORI. Camera images and a speech ribbon flow into it, and orange motion arrows flow out into ORI's arms, hands and legs. Priya Raman explains that one model takes camera frames and words in and outputs robot actions; Leo Vargas names it a vision-language-action model that borrows what the web taught it.",
+      "lesson": "A vision-language-action (VLA) model is a vision-language model (VLM) adapted to output robot actions. RT-2 co-fine-tuned large VLMs on robot trajectory data together with internet vision-language tasks such as visual question answering. To put actions in the same format as text, it expressed each action dimension as a text token: continuous values were discretised into 256 bins per dimension, and the resulting tokens were added to the model's vocabulary. Because the backbone keeps its internet pre-training, RT-2 generalised to novel objects, followed instructions absent from the robot data, and did simple reasoning, such as picking a rock to use as an improvised hammer. The same idea now drives humanoid foundation models, but a large VLM is slow, which leads to the next panel."
+    },
+    {
+      "id": "panel-3",
+      "number": 3,
+      "image": "/art/i3-panel-03-dual-system",
+      "alt": "Dual-system robot brain: a calm glowing cyan brain hologram above ORI's head takes in the scene and a speech ribbon, and a single beam of light streams down into a fast orange control module in ORI's chest that pulses out to the limbs, while Kenji and Priya point.",
+      "sfx": "TWO SPEEDS!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Kenji Mori",
+          "text": "System 2: a slow vision-language model, 7–9 Hz in Helix, 10 Hz in GR00T N1.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Priya Raman",
+          "text": "It passes a latent to System 1, which drives the body at 200 Hz or 120 Hz.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Dual-System VLAs: Slow System 2, Fast System 1",
+        "summary": "Figure's Helix and NVIDIA's GR00T N1 split the policy in two. System 2, an internet-pretrained VLM, interprets images and the instruction and runs slowly (Helix: 7–9 Hz; GR00T N1: 10 Hz on an L40 GPU). It passes a latent representation to System 1, a visuomotor policy that outputs continuous actions at high rate (Helix: 200 Hz over a 35-DoF upper-body action space; GR00T N1: a flow-matching diffusion transformer at 120 Hz). Both systems are trained together.",
+        "tradeoff": "Slow semantic reasoning plus fast reactive control vs. a latent interface between the two systems that must be trained jointly.",
+        "reading": {
+          "label": "Figure, Helix: A Vision-Language-Action Model for Generalist Humanoid Control",
+          "url": "https://www.figure.ai/news/helix"
+        }
+      },
+      "transcript": "Panel 3 (Two speeds): A calm cyan brain hologram above ORI's head reads the scene and the instruction, and a single beam of light carries its latent down to a fast orange control module in ORI's chest, which pulses out to the limbs. Kenji Mori gives the System 2 rates, and Priya Raman explains that System 1 drives the body at 200 Hz or 120 Hz.",
+      "lesson": "Large VLMs are general but slow; visuomotor policies are fast but narrow. Dual-system VLAs combine them. In Figure's Helix, System 2 is an onboard 7B-parameter open-weight VLM running at 7–9 Hz that processes monocular images, wrist pose, finger positions and the language command, and distils the task into a single continuous latent vector. System 1 is an 80M-parameter cross-attention transformer that turns that latent into continuous actions at 200 Hz, controlling a 35-DoF upper-body action space. NVIDIA's GR00T N1 uses a pre-trained VLM (System 2) at 10 Hz on an NVIDIA L40 GPU, and a diffusion transformer trained with action flow matching (System 1) that cross-attends to the VLM tokens and generates closed-loop motor actions at 120 Hz; the released GR00T-N1-2B has 2.2B parameters, 1.34B of them in the VLM. Decoupling lets each system run at its own rate, and the fast loop keeps acting on the latest latent while the slow loop thinks."
+    },
+    {
+      "id": "panel-4",
+      "number": 4,
+      "image": "/art/i3-panel-04-action-chunking",
+      "alt": "ORI reaches toward a bowl on the counter, with a fan of translucent ghost copies of its arm and hand in successive future positions along one smooth arc, while Leo traces the arc and Sam watches.",
+      "sfx": "CHUNK!",
+      "sfxTone": "lime",
+      "balloons": [
+        {
+          "speaker": "Leo Vargas",
+          "text": "Don't predict one step. Predict the next k actions as one chunk.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "Fewer decisions per episode, so small errors compound less.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Action Chunking (ACT)",
+        "summary": "Behaviour cloning predicts one action at a time, so a small error moves the robot to a state unlike the demonstrations, causing the next error: compounding error. Action Chunking with Transformers (ACT) predicts k future actions at once and executes them as a unit, cutting the effective horizon by k. In the ACT ablation, success rose from 1% at k = 1 (no chunking) to 44% at k = 100; very large k approaches open-loop control and can hurt.",
+        "tradeoff": "Fewer compounding errors and smoother motion vs. slower reactions to changes while a chunk plays out.",
+        "reading": {
+          "label": "Zhao et al., Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ACT), arXiv:2304.13705",
+          "url": "https://arxiv.org/abs/2304.13705"
+        }
+      },
+      "transcript": "Panel 4 (Action chunking): ORI reaches toward a bowl, trailing a fan of translucent ghost copies of its arm in successive future positions along one smooth arc. Leo Vargas says to predict the next k actions as one chunk, and Sam \"Fuse\" Delacroix explains that fewer decisions per episode means small errors compound less.",
+      "lesson": "In imitation learning, a policy trained to copy demonstrations is only accurate on states the demonstrations visited. A small prediction error leads to a slightly different state, where the policy is less accurate, and errors compound over the episode. ACT (Action Chunking with Transformers) makes the policy output the next k actions at once and executes them together, so an episode of T steps needs only about T/k policy decisions and the effective horizon shrinks by a factor of k. ACT models the chunk with a conditional variational autoencoder built on a transformer, and can blend overlapping predictions with a temporal ensemble. With 50 Hz recording and control, its ablation found success rising from 1% at k = 1 to 44% at k = 100, then tapering for larger k as control becomes nearly open-loop. Chunking is now standard in VLA action heads: π0 uses a horizon of H = 50, and GR00T N1 samples chunks of 16 actions."
+    },
+    {
+      "id": "panel-5",
+      "number": 5,
+      "image": "/art/i3-panel-05-flow-matching",
+      "alt": "Flow matching: a swirling cloud of scattered noise particles and chaotic arrows on the left straightens into smooth parallel orange streamlines that converge on ORI's hand placing the egg into a bowl, while Priya and Kenji watch.",
+      "sfx": "FLOW!",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Priya Raman",
+          "text": "Start from noise. Follow the learned velocity field to a real action chunk.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Kenji Mori",
+          "text": "Ten Euler steps, and the chunk can bend around several good solutions.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Diffusion and Flow-Matching Action Heads",
+        "summary": "Regression to the mean of several valid actions can produce an invalid average. Diffusion Policy models the action distribution with a conditional denoising diffusion process, which handles multimodal actions. π0 adds a flow-matching action expert to a pre-trained VLM: noisy actions A^τ = τA + (1−τ)ε are trained so the network's velocity vθ matches A − ε, and inference integrates from noise with 10 Euler steps.",
+        "tradeoff": "Multimodal, high-dimensional continuous actions vs. several network passes per chunk at inference.",
+        "reading": {
+          "label": "Black et al., π0: A Vision-Language-Action Flow Model for General Robot Control, arXiv:2410.24164",
+          "url": "https://arxiv.org/abs/2410.24164"
+        }
+      },
+      "transcript": "Panel 5 (Flow matching): A cloud of scattered noise particles and chaotic arrows on the left straightens into smooth orange streamlines that converge on ORI's hand placing the egg in the bowl. Priya Raman describes starting from noise and following the learned velocity field, and Kenji Mori notes ten Euler steps and that the chunk can bend around several good solutions.",
+      "lesson": "If a task can be solved by going left or right around an obstacle, a policy trained with mean squared error may output the average, straight into the obstacle. Diffusion Policy instead represents the visuomotor policy as a conditional denoising diffusion process over action sequences, which handles multimodal action distributions and high-dimensional action spaces. Flow matching learns a time-dependent velocity field that transports noise to data. π0 trains its action expert with the conditional flow matching loss L^τ(θ) = E ‖vθ(A^τ_t, o_t) − u(A^τ_t | A_t)‖², using the linear path A^τ_t = τA_t + (1 − τ)ε with ε ~ N(0, I), so the target velocity is u = A_t − ε. At inference it starts from noise A⁰_t ~ N(0, I) and integrates A^(τ+δ)_t = A^τ_t + δ·vθ(A^τ_t, o_t) with 10 steps (δ = 0.1), producing a chunk of H = 50 actions at up to 50 Hz. GR00T N1's System 1 is also a flow-matching diffusion transformer."
+    },
+    {
+      "id": "panel-6",
+      "number": 6,
+      "image": "/art/i3-panel-06-fast-tokens",
+      "alt": "A holographic screen shows a dense jagged high-frequency joint signal on the left and the same motion as a few smooth waves on the right with a short row of glowing orange token blocks beneath, while Leo points at the tokens and Priya compares the waveforms; ORI stands beside the screen.",
+      "sfx": "COMPRESS!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Leo Vargas",
+          "text": "Binning each joint at each timestep floods the model with near-copies.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Priya Raman",
+          "text": "FAST turns the chunk into frequencies, then into a few tokens.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Action Tokenization and FAST",
+        "summary": "Autoregressive VLAs must turn continuous actions into discrete tokens. The common scheme bins each action dimension at each timestep into 256 bins, which works for slow, coarse control but performs poorly on dexterous, high-frequency data, where consecutive actions are nearly identical. FAST (Frequency-space Action Sequence Tokenization) applies the discrete cosine transform to action chunks and compresses the coefficients into tokens. FAST+ is a universal tokenizer trained on 1M real robot action trajectories.",
+        "tradeoff": "Autoregressive token models reuse language-model training vs. tokenization that must preserve fast, precise motion.",
+        "reading": {
+          "label": "Pertsch et al., FAST: Efficient Action Tokenization for Vision-Language-Action Models, arXiv:2501.09747",
+          "url": "https://arxiv.org/abs/2501.09747"
+        }
+      },
+      "transcript": "Panel 6 (FAST tokens): A holographic screen shows a dense jagged high-frequency joint signal and, beside it, the same motion as a few smooth waves with a short row of glowing token blocks. Leo Vargas says binning each joint at each timestep floods the model with near-copies, and Priya Raman explains that FAST turns the chunk into frequencies and then into a few tokens.",
+      "lesson": "Autoregressive VLAs such as RT-2 predict actions as tokens, so continuous actions must be discretised. The standard approach bins each action dimension at each timestep, typically into 256 bins. At high control rates consecutive actions differ very little, so a chunk becomes a long string of near-identical tokens, and the FAST authors found binning performs poorly on dexterous high-frequency skills; a model can even get away with copying the previous action. FAST treats an action chunk as a time series: it normalises and applies the discrete cosine transform (DCT) per action dimension, quantises the coefficients, and compresses them with byte-pair encoding into a short token sequence, which is decoded back to actions at run time. FAST+ is a universal action tokenizer trained on 1M real robot action trajectories. Combined with π0, FAST matched the performance of diffusion VLAs while reducing training time by up to 5x. Helix instead outputs continuous actions directly, avoiding action tokenization."
+    },
+    {
+      "id": "panel-7",
+      "number": 7,
+      "image": "/art/i3-panel-07-data-pyramid",
+      "alt": "A glowing holographic data pyramid in the lab: the wide base shows many first-person scenes of humans doing everyday tasks, the middle tier shows simulated robots in grid worlds, and the narrow top shows operators in VR headsets teleoperating a robot, while Ada points at the tiers and Kenji and ORI look on.",
+      "sfx": "PYRAMID!",
+      "sfxTone": "lime",
+      "balloons": [
+        {
+          "speaker": "Ada Okafor",
+          "text": "Top: real teleoperation. Middle: simulation. Base: web data and human video.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Kenji Mori",
+          "text": "Cross-embodiment: Open X-Embodiment pooled 22 robots from 21 institutions.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "The Data Pyramid and Cross-Embodiment Training",
+        "summary": "Robot data is scarce, so GR00T N1 organises training data as a pyramid: web data and human videos form the large base, synthetic data (simulation trajectories and video-model \"neural trajectories\") the middle, and real-robot teleoperation the small, embodiment-specific top. Open X-Embodiment pooled data from 22 robots collected by 21 institutions, and its RT-X models showed positive transfer between platforms.",
+        "tradeoff": "Abundant, cheap and diverse data vs. missing action labels in human video and embodiment gaps between robots.",
+        "reading": {
+          "label": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, arXiv:2503.14734",
+          "url": "https://arxiv.org/abs/2503.14734"
+        }
+      },
+      "transcript": "Panel 7 (Data pyramid): A glowing holographic pyramid floats in the lab. Its wide base shows first-person scenes of humans doing everyday tasks, its middle tier shows simulated robots, and its narrow top shows operators in VR headsets teleoperating a robot. Ada Okafor names the tiers, and Kenji Mori notes that Open X-Embodiment pooled 22 robots from 21 institutions.",
+      "lesson": "Language and vision models learn from internet-scale data, but robot action data must be collected on real hardware. GR00T N1 describes its training corpus as a data pyramid: moving from the bottom to the top, data quantity decreases and embodiment-specificity increases. The base is web data and human video, which has no explicit action labels; the middle is synthetic data, including simulation trajectories multiplied from a few human demonstrations and neural trajectories from fine-tuned video generation models; the top is real-robot data, such as teleoperation, which GR00T collected at 20 Hz. Helix trained on about 500 hours of multi-robot, multi-operator teleoperation, with instructions auto-labelled afterwards by a VLM. Cross-embodiment training shares experience across robot bodies: Open X-Embodiment assembled data from 22 robots and 21 institutions covering 527 skills, and its RT-X models improved the capabilities of multiple robots by leveraging experience from other platforms. GR00T N1 handles differing state and action dimensions with embodiment-specific encoders and decoders."
+    },
+    {
+      "id": "panel-8",
+      "number": 8,
+      "image": "/art/i3-panel-08-parallel-sim",
+      "alt": "A vast glowing cyan simulation grid filled with hundreds of identical copies of the white humanoid robot ORI practising walking and balancing on different terrain tiles, with the real ORI in the foreground and Kenji and Priya watching.",
+      "sfx": "PARALLEL!",
+      "sfxTone": "cyan",
+      "balloons": [
+        {
+          "speaker": "Kenji Mori",
+          "text": "Thousands of simulated ORIs learn to balance with reinforcement learning.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Priya Raman",
+          "text": "A teacher sees hidden physics. The student learns from onboard senses only.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Whole-Body Control with RL in Massively Parallel Simulation",
+        "summary": "The low-level whole-body controller is usually trained with reinforcement learning across thousands of simulated robots on one GPU; Rudin et al. trained a quadruped to walk on flat terrain in under four minutes. Domain randomization varies masses, friction, motor strength, noise and delays. Teacher-student training first trains a teacher with privileged information unavailable on the real robot, then distils it into a student that uses only onboard sensors.",
+        "tradeoff": "Cheap, safe, massively parallel experience vs. the simulation-to-reality dynamics gap.",
+        "reading": {
+          "label": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning, arXiv:2406.08858",
+          "url": "https://arxiv.org/abs/2406.08858"
+        }
+      },
+      "transcript": "Panel 8 (Parallel simulation): A vast cyan simulation grid is filled with hundreds of copies of ORI practising walking and balancing on different terrain tiles. The real ORI stands in the foreground while Kenji Mori and Priya Raman watch. Kenji describes thousands of simulated ORIs learning to balance with reinforcement learning, and Priya explains the privileged teacher and the onboard-only student.",
+      "lesson": "The high-level policy decides what the body should do; a low-level whole-body controller turns those targets into joint commands while keeping balance. Modern controllers are trained with reinforcement learning in massively parallel GPU simulation such as Isaac Gym, Isaac Lab or MuJoCo-based simulators. Rudin et al. simulated thousands of robots in parallel on a single workstation GPU and trained a quadruped to walk on flat terrain in under four minutes and on uneven terrain in twenty minutes. Domain randomization varies physical parameters and adds sensor noise and delays so the real robot looks like one more variation. Because simulation knows everything, a teacher policy can be trained with privileged information such as terrain properties, contact states or exact velocities; Learning by Cheating introduced this two-stage idea. The teacher is then distilled into a student that sees only deployable observations, often a history of proprioception from which it infers the hidden dynamics, as in RMA and in OmniH2O, which learns a deployable humanoid policy with sparse sensor input by imitating a privileged teacher. ASAP tackles the remaining dynamics mismatch by learning a residual action model from real-world data."
+    },
+    {
+      "id": "panel-9",
+      "number": 9,
+      "image": "/art/i3-panel-09-mocap-retarget",
+      "alt": "Sam in a black motion-capture suit with reflective markers holds a dynamic pose with one leg lifted, while ORI mirrors the same pose beside Sam, with glowing cyan skeleton lines mapping Sam's joints onto ORI's joints; Leo watches with a tablet.",
+      "sfx": "RETARGET!",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "My mocap suit is the reference. Retargeting maps my joints onto ORI's.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Leo Vargas",
+          "text": "Different limbs and limits: some human poses get filtered as infeasible.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Human Motion Imitation and Retargeting",
+        "summary": "Human motion capture gives rich, natural whole-body motion, but a human and a humanoid differ in limb lengths, joint axes, degrees of freedom and torque limits. Retargeting maps human keypoints or joint rotations onto the robot's morphology, and infeasible motions are filtered. The controller is then trained to track the retargeted references; ExBody2 uses a teacher to produce references that fit the robot and to filter infeasible motions, and HOVER uses full-body motion imitation as a common abstraction for many control modes.",
+        "tradeoff": "Natural, abundant human motion vs. the embodiment gap between human and robot bodies.",
+        "reading": {
+          "label": "ExBody2: Advanced Expressive Humanoid Whole-Body Control, arXiv:2412.13196",
+          "url": "https://arxiv.org/abs/2412.13196"
+        }
+      },
+      "transcript": "Panel 9 (Retargeting): Sam, in a motion-capture suit with reflective markers, holds a dynamic pose with one leg lifted, and ORI mirrors the pose beside Sam, with glowing skeleton lines mapping Sam's joints onto ORI's joints. Sam \"Fuse\" Delacroix says the mocap suit is the reference, and Leo Vargas notes that some human poses are filtered as infeasible.",
+      "lesson": "Human motion capture records natural walking, crouching, reaching and dancing, which makes it a scalable source of whole-body references. A humanoid, however, has different segment lengths, joint layouts, degrees of freedom, mass distribution and actuator limits, so a human pose cannot simply be copied joint by joint. Retargeting solves for robot joint angles and root motion that match the human motion, for example by fitting corresponding keypoints while respecting joint limits. Even then some motions are dynamically infeasible for the robot. ExBody2 trains whole-body tracking controllers on human motion capture and simulated data, and uses a teacher policy to produce intermediate data that better conforms to the robot's kinematics and to filter away infeasible motions, before training a deployable student that can walk, crouch and dance. OmniH2O uses kinematic pose as a universal control interface and retargets and augments human motion datasets at large scale. HOVER argues that full-body kinematic motion imitation can serve as a common abstraction for navigation, loco-manipulation and tabletop manipulation, and distils these modes into one policy. BeyondMimic tracks diverse agile motions such as cartwheels and spin-kicks with a single setup."
+    },
+    {
+      "id": "panel-10",
+      "number": 10,
+      "image": "/art/i3-panel-10-latency-compute",
+      "alt": "ORI's torso panel is open, revealing a glowing on-board computer module, surrounded by a holographic timing ring with arrows looping from ORI's camera eyes to the computer and out to the joints, while Priya holds a stopwatch and Ada inspects the computer.",
+      "sfx": "TICK!",
+      "sfxTone": "lime",
+      "balloons": [
+        {
+          "speaker": "Priya Raman",
+          "text": "At 50 Hz each control tick is 20 ms. π0 takes 73 ms on board.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "So it predicts a chunk of 50 and runs inference every 25 actions.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Latency Budgets and On-Board Compute",
+        "summary": "A control loop at frequency f has a period of 1/f: 20 ms at 50 Hz, 5 ms at 200 Hz. A large VLA takes longer than one tick, so it predicts a chunk and runs asynchronously while the robot executes earlier actions. π0 reports 73 ms total on-board inference on an RTX 4090 (86 ms off-board, including 13 ms of network latency) and runs inference every 0.5 s on 50 Hz robots, after executing 25 actions of its 50-action chunk.",
+        "tradeoff": "Large, capable models vs. latency, and open-loop chunk execution vs. reacting quickly to new observations.",
+        "reading": {
+          "label": "Black et al., π0: A Vision-Language-Action Flow Model for General Robot Control, arXiv:2410.24164 (Appendix D)",
+          "url": "https://arxiv.org/abs/2410.24164"
+        }
+      },
+      "transcript": "Panel 10 (Latency): ORI's torso panel is open to show a glowing on-board computer, with a holographic timing ring looping from its camera eyes to the computer and out to the joints. Priya Raman holds a stopwatch and gives the timing numbers, and Ada Okafor explains chunked, asynchronous inference.",
+      "lesson": "Every control loop has a time budget: at frequency f the period is 1/f, so 50 Hz allows 20 ms per tick and 200 Hz allows 5 ms. Foundation-model inference is slower than that. π0 measured on an NVIDIA GeForce RTX 4090: image encoders 14 ms, observation forward pass 32 ms, and ten flow-matching action passes 27 ms, for 73 ms total on-board inference; off-board inference over Wi-Fi added 13 ms of network latency, for 86 ms. Because the model outputs a whole chunk of H = 50 actions, the robot can keep executing while the next chunk is computed: on 50 Hz robots π0 runs inference every 0.5 seconds, after executing 25 actions. GR00T N1 reports 63.9 ms to sample a chunk of 16 actions on an L40 GPU in bf16, with System 2 at 10 Hz and System 1 at 120 Hz. Dual-system designs and asynchronous chunk execution keep the fast loop on schedule while the slow model thinks, but the longer the robot acts open-loop on an old chunk, the later it reacts to surprises."
+    },
+    {
+      "id": "panel-11",
+      "number": 11,
+      "image": "/art/i3-panel-11-safety-eval",
+      "alt": "ORI walks across the lab carrying a bowl with the egg inside a glowing cyan safety circle projected on the floor, while Sam holds a red emergency-stop button, a padded mat lies nearby, a holographic checklist of test scenarios floats beside them, and Ada and Leo watch from behind a safety line.",
+      "sfx": "E-STOP!",
+      "sfxTone": "magenta",
+      "balloons": [
+        {
+          "speaker": "Sam \"Fuse\" Delacroix",
+          "text": "Chunks, stale latents and sim gaps: test falls, slips and odd instructions.",
+          "position": "top-left",
+          "style": "speech"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "Score many trials per task, and count every human intervention.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Safety, Failure Modes and Evaluation",
+        "summary": "Learned policies can fail from compounding errors, executing a chunk open-loop after the scene changes, acting on a stale System 2 latent, out-of-distribution objects or instructions, and the sim-to-real gap in the whole-body controller. Safety therefore relies on independent layers: hardware emergency stops, limits on joint speed and torque, fall handling and exclusion zones. Evaluation uses repeated trials with a fixed protocol and reports success rates or progress scores, plus interventions.",
+        "tradeoff": "Autonomy and speed vs. reaction time, predictability and the cost of thorough testing.",
+        "reading": {
+          "label": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills, arXiv:2502.01143",
+          "url": "https://arxiv.org/abs/2502.01143"
+        }
+      },
+      "transcript": "Panel 11 (Safety and evaluation): ORI walks across the lab carrying the bowl with the egg inside a glowing safety circle on the floor. Sam \"Fuse\" Delacroix holds a red emergency-stop button, a padded mat lies nearby and a holographic checklist of test scenarios floats beside them, while Ada Okafor and Leo Vargas watch from behind a safety line. Sam lists failure sources, and Ada calls for many scored trials and counting interventions.",
+      "lesson": "Each layer of the stack has characteristic failures. A chunk executed open-loop cannot react until the next inference, so a moved object or a person stepping in can be missed for a fraction of a second. A slow System 2 may hand System 1 a latent computed from an older view. Behaviour cloning errors compound when the robot drifts from demonstrated states. Objects, lighting or instructions outside the training distribution can cause confident but wrong actions. The whole-body controller faces the simulation-to-reality dynamics gap, which ASAP addresses with a residual action model learned from real-world data. Because learned policies are hard to verify formally, safety is layered outside the model: a hardware emergency stop, joint velocity and torque limits, fall detection and safe falling, and keeping people outside a working zone during tests. Evaluation should fix the task set, objects and starting conditions, run many trials, and report success rate or a progress score; π0, for example, scored tasks with a rubric that measures progress, and RT-2 reported 6,000 evaluation trials. Counting human interventions and recording failure types shows whether the robot is reliable, not just occasionally successful."
+    },
+    {
+      "id": "panel-12",
+      "number": 12,
+      "image": "/art/i3-panel-12-bowl-delivered",
+      "alt": "Finale: ORI walks confidently across the robotics lab carrying a bowl with the brown egg safely inside, while Ada, Kenji, Priya, Leo and Sam cheer, and a large screen behind shows a glowing two-level robot brain connected to a walking body.",
+      "sfx": "DELIVERED!",
+      "sfxTone": "orange",
+      "balloons": [
+        {
+          "speaker": "ORI",
+          "text": "Bowl delivered to Sam. Egg intact. Slow plan, fast body.",
+          "position": "top-left",
+          "style": "robot"
+        },
+        {
+          "speaker": "Ada Okafor",
+          "text": "The brain proposes. The whole body keeps the promise.",
+          "position": "top-left",
+          "style": "speech"
+        }
+      ],
+      "devNote": {
+        "title": "Putting It Together: A Foundation Model on a Whole Body",
+        "summary": "The delivery combines every lesson: a VLA interprets the instruction and scene, a slow System 2 passes a latent to a fast System 1, action chunks from a flow-matching head reduce compounding error, training draws on the data pyramid, and an RL whole-body controller trained in parallel simulation and from retargeted human motion keeps ORI balanced while safety layers and repeated trials check the result.",
+        "tradeoff": "General instruction following vs. the latency, data and safety work needed to make it reliable.",
+        "reading": {
+          "label": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, arXiv:2503.14734",
+          "url": "https://arxiv.org/abs/2503.14734"
+        }
+      },
+      "transcript": "Panel 12 (Finale): ORI walks across the lab carrying the bowl with the egg safely inside as the crew cheers, with a glowing two-level robot brain on the screen behind. ORI reports the bowl delivered to Sam with the egg intact, and Ada Okafor says the brain proposes and the whole body keeps the promise.",
+      "lesson": "The delivery works because the layers cooperate. The VLA reads the cameras and the sentence \"put the egg in the bowl and bring it to Sam\", using semantic knowledge inherited from vision-language pre-training. System 2 updates its latent a few times per second, and System 1 turns that latent into smooth action chunks at high rate, generated by a flow-matching or diffusion head or by compressed action tokens. Chunking reduces compounding error, and asynchronous inference keeps the loop within its latency budget. The policy's competence comes from the data pyramid and cross-embodiment data. Underneath, the whole-body controller, trained with RL across thousands of simulated robots, with domain randomization and teacher-student distillation, tracks the targets while balancing, drawing on retargeted human motion for natural movement. Independent safety layers and repeated, scored trials decide whether the system is ready for people nearby."
+    }
+  ],
+  "recap": {
+    "title": "What you learned",
+    "items": [
+      "End-to-end policies: learned policies map images and instructions directly to actions, replacing pipelines of hand-written perception, planning and control modules.",
+      "VLA models: a vision-language model co-fine-tuned on robot data, with actions expressed as tokens, transfers web knowledge to control (RT-2).",
+      "Dual systems: a slow VLM System 2 (Helix 7–9 Hz, GR00T N1 10 Hz) passes a latent to a fast System 1 (Helix 200 Hz, GR00T N1 120 Hz).",
+      "Action chunking: predicting k future actions cuts the effective horizon by k; ACT success rose from 1% at k = 1 to 44% at k = 100.",
+      "Flow matching: A^τ = τA + (1−τ)ε, the network learns velocity A − ε, and inference integrates from noise in 10 Euler steps (π0, H = 50).",
+      "Action tokens: per-dimension, per-timestep binning struggles at high frequency; FAST compresses chunks with the discrete cosine transform.",
+      "Data: the pyramid runs from web and human video at the base through synthetic data to real teleoperation at the top; Open X-Embodiment pooled 22 robots from 21 institutions.",
+      "Whole-body control: RL across thousands of parallel simulated robots, domain randomization, and distilling a privileged teacher into a student with onboard senses only.",
+      "Retargeting: human mocap is mapped onto the robot's morphology and infeasible motions are filtered before tracking.",
+      "Latency: a tick is 1/f (20 ms at 50 Hz); π0 takes 73 ms on board, so it predicts 50 actions and runs inference every 25 on 50 Hz robots.",
+      "Safety and evaluation: watch for open-loop chunks, stale latents and sim-to-real gaps, keep independent safety layers, and score many trials while counting interventions."
+    ]
+  }
+}

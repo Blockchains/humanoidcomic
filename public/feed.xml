@@ -5,7 +5,7 @@
     <link>https://humanoidcomic.com/</link>
     <description>The world's first comic made for the people who design and build humanoid robots. Serialized graphic-novel stories teaching real robotics engineering trade-offs.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:30:00 GMT</lastBuildDate>
     <atom:link href="https://humanoidcomic.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Issue #1: First Steps — Full 12-Panel Release</title>
@@ -20,6 +20,13 @@
       <guid isPermaLink="false">humanoidcomic-issue-2</guid>
       <pubDate>Tue, 29 Dec 2026 11:30:00 GMT</pubDate>
       <description>Twenty-two joints. One egg. Zero margin for error. Ada, Kenji, Priya, Leo and Sam wire ORI's 22-DoF tendon hands and teach a full lesson in dexterous hand design: degrees of freedom, tendon routing and the capstan equation, pretension, antagonistic 2n and n+1 tendons, underactuation and synergies, joint, tension and tactile sensing, slip detection, grip force from the friction cone, and sim-to-real domain randomization.</description>
+    </item>
+    <item>
+      <title>Issue #3: Two Speeds — Full 12-Panel Release</title>
+      <link>https://humanoidcomic.com/issue-3/</link>
+      <guid isPermaLink="false">humanoidcomic-issue-3</guid>
+      <pubDate>Tue, 29 Dec 2026 12:30:00 GMT</pubDate>
+      <description>Slow plan, fast body. After lifting the egg, ORI must understand "put the egg in the bowl and bring it to Sam" and stay balanced doing it. A 12-panel lesson in humanoid foundation models and whole-body control: end-to-end policies, vision-language-action models, dual-system System 2 and System 1 designs, action chunking, diffusion and flow-matching action heads, FAST action tokens, the data pyramid and cross-embodiment training, whole-body RL in massively parallel simulation, human motion retargeting, latency budgets, and safety and evaluation.</description>
     </item>
   </channel>
 </rss>

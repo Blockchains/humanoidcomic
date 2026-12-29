@@ -20,7 +20,7 @@ export default function AccessibilityPage() {
             HUMANOID COMIC is built to meet <strong>WCAG 2.2 AA</strong> standards for every reader:
           </p>
           <ul className="list-disc space-y-2 pl-5">
-            <li>Every illustration includes descriptive <code>alt</code> text, and every Issue #1 and Issue #2 panel provides a full toggleable text transcript inside the Comic Reader.</li>
+            <li>Every illustration includes descriptive <code>alt</code> text, and every Issue #1, Issue #2 and Issue #3 panel provides a full toggleable text transcript inside the Comic Reader.</li>
             <li>All interactive controls—card flips, Blueprint Lab hotspots, reader navigation (<code>ArrowLeft</code>, <code>ArrowRight</code>, <code>Escape</code>), and Dev Mode—work cleanly via keyboard with visible 3px cyan focus rings.</li>
             <li>Animations, ticker motion, and GSAP scroll effects automatically disable when <code>prefers-reduced-motion: reduce</code> is enabled.</li>
             <li>The reader offers both Dark Graphite and Paper White page modes for comfortable reading contrast.</li>

@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import issue1Data from "../../content/issues/issue-1.json";
 import issue2Data from "../../content/issues/issue-2.json";
+import issue3Data from "../../content/issues/issue-3.json";
 import { Picture, imageDimensions } from "./Picture";
 
 export interface ReaderIssueLink {
@@ -26,7 +27,7 @@ export interface ReaderIssueLink {
 }
 
 interface ComicReaderProps {
-  issueNumber?: 1 | 2;
+  issueNumber?: 1 | 2 | 3;
   issueLinks?: ReaderIssueLink[];
   activePanel: number;
   onPanelChange: (index: number) => void;
@@ -49,7 +50,7 @@ export function ComicReader({
   isFullscreen,
   onToggleFullscreen,
 }: ComicReaderProps) {
-  const issueData = issueNumber === 2 ? issue2Data : issue1Data;
+  const issueData = issueNumber === 3 ? issue3Data : issueNumber === 2 ? issue2Data : issue1Data;
   const panels = issueData.panels as (typeof issue1Data.panels[number] & {
     lesson?: string;
     nextIssue?: { label: string; href: string };
@@ -61,7 +62,7 @@ export function ComicReader({
   const [lightPage, setLightPage] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
   const [viewMode, setViewMode] = useState<"guided" | "grid">("guided");
-  const bookmarkKey = issueNumber === 2 ? "hc_bookmarks_issue2" : "hc_bookmarks";
+  const bookmarkKey = issueNumber === 1 ? "hc_bookmarks" : `hc_bookmarks_issue${issueNumber}`;
   const [bookmarks, setBookmarks] = useState<number[]>([]);
   const touchStartX = useRef<number | null>(null);
   const readerRef = useRef<HTMLElement>(null);

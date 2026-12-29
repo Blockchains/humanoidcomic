@@ -6,16 +6,20 @@ import { Navbar } from "./Navbar";
 import { ComicReader } from "./ComicReader";
 import { Footer } from "./Footer";
 import issue2Data from "../../content/issues/issue-2.json";
+import issue3Data from "../../content/issues/issue-3.json";
 
 export const ISSUE_LINKS = [
   { number: 1, href: "/#reader" },
   { number: 2, href: "/issue-2/" },
+  { number: 3, href: "/issue-3/" },
 ];
 
-export function IssueReaderClient() {
+export function IssueReaderClient({ issueNumber = 2 }: { issueNumber?: 2 | 3 }) {
+  const issueData = issueNumber === 3 ? issue3Data : issue2Data;
+  const pad = String(issueNumber).padStart(2, "0");
   const [activePanel, setActivePanel] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const recap = issue2Data.recap;
+  const recap = issueData.recap;
 
   return (
     <div className="min-h-screen bg-[#0B0E14] text-[#F5F1E8]">
@@ -26,11 +30,11 @@ export function IssueReaderClient() {
         Skip to main content
       </a>
 
-      <Navbar basePath="/" onOpenReader={() => setActivePanel(0)} readHref="#reader" readLabel="READ #2" issueLabel="ISSUE #02 // LIVE" />
+      <Navbar basePath="/" onOpenReader={() => setActivePanel(0)} readHref="#reader" readLabel={`READ #${issueNumber}`} issueLabel={`ISSUE #${pad} // LIVE`} />
 
       <main id="main-content">
         <ComicReader
-          issueNumber={2}
+          issueNumber={issueNumber}
           issueLinks={ISSUE_LINKS}
           activePanel={activePanel}
           onPanelChange={setActivePanel}
@@ -41,7 +45,7 @@ export function IssueReaderClient() {
         <section id="recap" className="border-b-4 border-[#07090E] bg-[#0B0E14] py-12 sm:py-16" aria-labelledby="recap-title">
           <div className="mx-auto max-w-4xl px-4 sm:px-6">
             <span className="font-mono-spec text-xs font-bold uppercase tracking-widest text-[#C6FF3D]">
-              ISSUE #2 // {issue2Data.title.toUpperCase()}
+              ISSUE #{issueNumber} // {issueData.title.toUpperCase()}
             </span>
             <h2 id="recap-title" className="mt-1 font-display text-4xl tracking-wider text-[#F5F1E8] sm:text-5xl">
               {recap.title.toUpperCase()}
@@ -55,18 +59,36 @@ export function IssueReaderClient() {
               ))}
             </ol>
             <div className="mt-8 flex flex-wrap gap-3">
+              {issueNumber === 3 ? (
+              <Link
+                href="/issue-2/"
+                className="inline-flex items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#00E5FF] px-4 py-2 font-display text-xl tracking-wider text-[#07090E] shadow-[3px_3px_0_#07090E]"
+              >
+                ← Issue #2: Hands Down
+              </Link>
+              ) : (
               <Link
                 href="/#reader"
                 className="inline-flex items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#00E5FF] px-4 py-2 font-display text-xl tracking-wider text-[#07090E] shadow-[3px_3px_0_#07090E]"
               >
                 ← Issue #1: First Steps
               </Link>
+              )}
+              {issueNumber === 3 ? (
               <Link
                 href="/#series"
                 className="inline-flex items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-4 py-2 font-display text-xl tracking-wider text-[#07090E] shadow-[3px_3px_0_#07090E]"
               >
-                Next: Issue #3 — Sim2Real →
+                Next: Issue #4 — The Fleet →
               </Link>
+              ) : (
+              <Link
+                href="/issue-3/"
+                className="inline-flex items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-4 py-2 font-display text-xl tracking-wider text-[#07090E] shadow-[3px_3px_0_#07090E]"
+              >
+                Next: Issue #3 — Two Speeds →
+              </Link>
+              )}
             </div>
           </div>
         </section>

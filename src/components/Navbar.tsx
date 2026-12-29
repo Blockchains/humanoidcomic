@@ -22,7 +22,7 @@ const NAV_LINKS = [
   { href: "#community", label: "Community" },
 ];
 
-export function Navbar({ onOpenReader, basePath = "", readHref, readLabel = "READ #2", issueLabel = "ISSUE #02 // LIVE" }: NavbarProps) {
+export function Navbar({ onOpenReader, basePath = "", readHref, readLabel = "READ #3", issueLabel = "ISSUE #03 // LIVE" }: NavbarProps) {
   const [open, setOpen] = useState(false);
 
   return (

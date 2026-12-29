@@ -77,7 +77,7 @@ function IssueCard({
                 </button>
                 ) : (
                 <Link
-                  href="/issue-2/"
+                  href={`/issue-${issue.number}/`}
                   className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#00E5FF] px-3 py-1.5 font-mono-spec text-xs font-bold uppercase text-[#07090E] hover:bg-[#C6FF3D]"
                 >
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
@@ -153,7 +153,7 @@ function IssueCard({
               </button>
               ) : (
               <Link
-                href="/issue-2/"
+                href={`/issue-${issue.number}/`}
                 className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1.5 font-display text-lg tracking-wide text-[#07090E]"
               >
                 Read Now →
@@ -203,7 +203,7 @@ export function SeriesShelf({ onOpenIssue1 }: SeriesShelfProps) {
             data-sfx="WHOOSH!"
             className="sfx-pop inline-block self-start rounded-sm border-2 border-[#07090E] bg-[#FF6B1A] px-3 py-1 font-display text-xl tracking-wider text-[#07090E] shadow-[4px_4px_0_#07090E] sm:self-auto"
           >
-            ISSUE #2 LIVE NOW!
+            ISSUE #3 LIVE NOW!
           </span>
         </div>
 
