@@ -17,6 +17,7 @@ export function ContentShell({ children }: { children: React.ReactNode }) {
             HUMANOID <span className="text-[#00E5FF]">COMIC</span>
           </Link>
           <nav aria-label="Learning navigation" className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono-spec text-xs font-bold uppercase">
+            <Link href="/magazine/" className="inline-block py-1 text-[#00E5FF] hover:text-[#F5F1E8]">Magazine</Link>
             <Link href="/learn/" className="inline-block py-1 hover:text-[#00E5FF]">Learn</Link>
             <Link href="/glossary/" className="inline-block py-1 hover:text-[#00E5FF]">Glossary</Link>
             <Link href="/references/" className="inline-block py-1 hover:text-[#00E5FF]">References</Link>

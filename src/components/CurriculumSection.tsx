@@ -46,6 +46,7 @@ export function CurriculumSection() {
           ))}
         </ul>
         <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2 font-mono-spec text-xs font-bold uppercase">
+          <Link href="/magazine/" className="rounded-sm border-2 border-[#07090E] bg-[#C6FF3D] px-3.5 py-2 text-[#07090E] font-bold hover:brightness-110">Read the Magazine (13 Deep Articles)</Link>
           <Link href="/learn/" className="inline-block py-1 text-[#00E5FF] hover:underline">All topics →</Link>
           <Link href="/glossary/" className="inline-block py-1 text-[#00E5FF] hover:underline">Glossary of {GLOSSARY.length} humanoid terms →</Link>
           <Link href="/references/" className="inline-block py-1 text-[#00E5FF] hover:underline">References →</Link>

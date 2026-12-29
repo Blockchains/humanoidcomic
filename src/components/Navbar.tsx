@@ -18,6 +18,7 @@ const NAV_LINKS = [
   { href: "#blueprint", label: "Blueprint Lab" },
   { href: "#reader", label: "Reader" },
   { href: "#timeline", label: "2026–2035" },
+  { href: "/magazine/", label: "Magazine" },
   { href: "#notes", label: "Build Notes" },
   { href: "#community", label: "Community" },
 ];
@@ -50,7 +51,7 @@ export function Navbar({ onOpenReader, basePath = "", readHref, readLabel = "REA
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
-              href={basePath + link.href}
+              href={link.href.startsWith("/") ? link.href : basePath + link.href}
               className="font-mono-spec text-xs font-medium uppercase tracking-wider text-[#F5F1E8]/80 transition-colors hover:text-[#00E5FF]"
             >
               {link.label}
@@ -99,7 +100,7 @@ export function Navbar({ onOpenReader, basePath = "", readHref, readLabel = "REA
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
-                href={basePath + link.href}
+                href={link.href.startsWith("/") ? link.href : basePath + link.href}
                 onClick={() => setOpen(false)}
                 className="rounded-sm border border-[#242D42] bg-[#121722] px-3 py-2 font-mono-spec text-xs uppercase tracking-wider text-[#F5F1E8] hover:border-[#00E5FF] hover:text-[#00E5FF]"
               >

@@ -517,6 +517,132 @@
     </image:image>
   </url>
   <url>
+    <loc>https://humanoidcomic.com/magazine/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine.jpg</image:loc>
+      <image:title>HUMANOID COMIC MAGAZINE</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/dynamic-balance-and-locomotion/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-dynamic-balance-and-locomotion.jpg</image:loc>
+      <image:title>Dynamic Balance and Bipedal Locomotion: From ZMP and Capture Point to Centroidal MPC and RL</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/humanoid-actuator-design/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-humanoid-actuator-design.jpg</image:loc>
+      <image:title>Humanoid Actuator Design: Quasi-Direct-Drive vs. Harmonic Drives, Reflected Inertia, and Thermal Envelopes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/sim-to-real-and-domain-randomization/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-sim-to-real-and-domain-randomization.jpg</image:loc>
+      <image:title>Closing the Sim-to-Real Gap: Domain Randomization, System Identification, and Latency Modeling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/dexterous-hands-and-tendon-mechanics/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-dexterous-hands-and-tendon-mechanics.jpg</image:loc>
+      <image:title>Dexterous Humanoid Hands and Tendon Mechanics: Capstan Friction, Pretension, and 2n vs. n+1 Routing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/tactile-sensing-and-slip-detection/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-tactile-sensing-and-slip-detection.jpg</image:loc>
+      <image:title>Tactile Sensing, Joint Encoders, and Incipient Slip Detection for Dexterous Manipulation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/grasp-force-control-and-the-egg-problem/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-grasp-force-control-and-the-egg-problem.jpg</image:loc>
+      <image:title>Grasp Force Control: Coulomb Friction Cones, Impedance Control, and the Fragile-Object Problem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/vision-language-action-models/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-vision-language-action-models.jpg</image:loc>
+      <image:title>Vision-Language-Action (VLA) Models: From Modular Robotics Pipelines to End-to-End Foundation Policies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/dual-system-architectures-and-latency/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-dual-system-architectures-and-latency.jpg</image:loc>
+      <image:title>Dual-System Humanoid Architectures and Real-Time Latency Budgets: System 2 Planning Meets System 1 Control</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/action-representations-chunking-diffusion-fast/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-action-representations-chunking-diffusion-fast.jpg</image:loc>
+      <image:title>Action Representations for High-Frequency Control: Action Chunking, Diffusion, Flow Matching, and FAST Tokenization</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/humanoid-data-pyramid-and-cross-embodiment/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-humanoid-data-pyramid-and-cross-embodiment.jpg</image:loc>
+      <image:title>The Humanoid Data Pyramid: Teleoperation, Egocentric Human Video, Synthetic Data, and Cross-Embodiment Learning</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/whole-body-rl-and-teacher-student-distillation/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-whole-body-rl-and-teacher-student-distillation.jpg</image:loc>
+      <image:title>Whole-Body Humanoid Control with RL: Massively Parallel Simulation and Teacher-Student Distillation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/human-motion-retargeting-and-imitation/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-human-motion-retargeting-and-imitation.jpg</image:loc>
+      <image:title>Human Motion Retargeting and Imitation: Mapping Human Kinematics to Humanoid Hardware</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://humanoidcomic.com/magazine/safety-hardware-interlocks-and-evaluation/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://humanoidcomic.com/og/magazine-safety-hardware-interlocks-and-evaluation.jpg</image:loc>
+      <image:title>Humanoid Safety, Hardware Interlocks, Failure Modes, and Rigorous Evaluation</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://humanoidcomic.com/learn/</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>

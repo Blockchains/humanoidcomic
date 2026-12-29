@@ -51,6 +51,9 @@ export function Footer() {
         </div>
 
         <nav className="flex flex-wrap items-center gap-4 font-mono-spec text-xs uppercase" aria-label="Footer navigation">
+          <Link href="/magazine/" className="hover:text-[#00E5FF]">
+            Magazine
+          </Link>
           <Link href="/learn/" className="hover:text-[#00E5FF]">
             Learn
           </Link>

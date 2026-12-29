@@ -5,8 +5,125 @@
   <link href="https://humanoidcomic.com/atom.xml" rel="self"/>
   <link href="https://humanoidcomic.com/"/>
   <id>https://humanoidcomic.com/</id>
-  <updated>2026-12-29T11:30:00Z</updated>
+  <updated>2026-12-29T12:22:00Z</updated>
   <author><name>HUMANOID COMIC</name></author>
+  <entry>
+    <title>Magazine #13: Humanoid Safety, Hardware Interlocks, Failure Modes, and Rigorous Evaluation</title>
+    <link href="https://humanoidcomic.com/magazine/safety-hardware-interlocks-and-evaluation/"/>
+    <id>https://humanoidcomic.com/magazine/safety-hardware-interlocks-and-evaluation/</id>
+    <published>2026-12-29T12:22:00Z</published>
+    <updated>2026-12-29T12:22:00Z</updated>
+    <summary>IEC 61508, ISO 10218, ISO/TS 15066, ISO/CD 25785-1, &lt;5 ms hardware STO interlocks, SIMPLER, and Wilson 95% confidence intervals.</summary>
+    <content type="html">&lt;p&gt;IEC 61508, ISO 10218, ISO/TS 15066, ISO/CD 25785-1, &amp;lt;5 ms hardware STO interlocks, SIMPLER, and Wilson 95% confidence intervals.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/safety-hardware-interlocks-and-evaluation/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #12: Human Motion Retargeting and Imitation: Mapping Human Kinematics to Humanoid Hardware</title>
+    <link href="https://humanoidcomic.com/magazine/human-motion-retargeting-and-imitation/"/>
+    <id>https://humanoidcomic.com/magazine/human-motion-retargeting-and-imitation/</id>
+    <published>2026-12-29T12:21:00Z</published>
+    <updated>2026-12-29T12:21:00Z</updated>
+    <summary>SMPL kinematic IK, foot-skate removal, AMASS feasibility curation, ExBody2, OmniH2O, HOVER, and BeyondMimic.</summary>
+    <content type="html">&lt;p&gt;SMPL kinematic IK, foot-skate removal, AMASS feasibility curation, ExBody2, OmniH2O, HOVER, and BeyondMimic.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/human-motion-retargeting-and-imitation/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #11: Whole-Body Humanoid Control with RL: Massively Parallel Simulation and Teacher-Student Distillation</title>
+    <link href="https://humanoidcomic.com/magazine/whole-body-rl-and-teacher-student-distillation/"/>
+    <id>https://humanoidcomic.com/magazine/whole-body-rl-and-teacher-student-distillation/</id>
+    <published>2026-12-29T12:20:00Z</published>
+    <updated>2026-12-29T12:20:00Z</updated>
+    <summary>Isaac Lab/MJX 4,096+ GPU parallel envs, PPO reward shaping, terrain curricula, Asymmetric Actor-Critic, and DAgger distillation.</summary>
+    <content type="html">&lt;p&gt;Isaac Lab/MJX 4,096+ GPU parallel envs, PPO reward shaping, terrain curricula, Asymmetric Actor-Critic, and DAgger distillation.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/whole-body-rl-and-teacher-student-distillation/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #10: The Humanoid Data Pyramid: Teleoperation, Egocentric Human Video, Synthetic Data, and Cross-Embodiment Learning</title>
+    <link href="https://humanoidcomic.com/magazine/humanoid-data-pyramid-and-cross-embodiment/"/>
+    <id>https://humanoidcomic.com/magazine/humanoid-data-pyramid-and-cross-embodiment/</id>
+    <published>2026-12-29T12:19:00Z</published>
+    <updated>2026-12-29T12:19:00Z</updated>
+    <summary>3-tier data pyramid, Open X-Embodiment, DROID, Ego4D, UMI handheld collection, and inverse-dynamics latent action pretraining.</summary>
+    <content type="html">&lt;p&gt;3-tier data pyramid, Open X-Embodiment, DROID, Ego4D, UMI handheld collection, and inverse-dynamics latent action pretraining.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/humanoid-data-pyramid-and-cross-embodiment/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #09: Action Representations for High-Frequency Control: Action Chunking, Diffusion, Flow Matching, and FAST Tokenization</title>
+    <link href="https://humanoidcomic.com/magazine/action-representations-chunking-diffusion-fast/"/>
+    <id>https://humanoidcomic.com/magazine/action-representations-chunking-diffusion-fast/</id>
+    <published>2026-12-29T12:18:00Z</published>
+    <updated>2026-12-29T12:18:00Z</updated>
+    <summary>Covariate shift O(eT^2), ACT chunking, Diffusion Policy, pi0 Conditional Flow Matching, and FAST DCT+BPE tokenization.</summary>
+    <content type="html">&lt;p&gt;Covariate shift O(eT^2), ACT chunking, Diffusion Policy, pi0 Conditional Flow Matching, and FAST DCT+BPE tokenization.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/action-representations-chunking-diffusion-fast/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #08: Dual-System Humanoid Architectures and Real-Time Latency Budgets: System 2 Planning Meets System 1 Control</title>
+    <link href="https://humanoidcomic.com/magazine/dual-system-architectures-and-latency/"/>
+    <id>https://humanoidcomic.com/magazine/dual-system-architectures-and-latency/</id>
+    <published>2026-12-29T12:17:00Z</published>
+    <updated>2026-12-29T12:17:00Z</updated>
+    <summary>Figure Helix (7-9 Hz / 200 Hz), NVIDIA GR00T N1 (10 Hz / 120 Hz), pi0 (73 ms inference), end-to-end latency budgets, and stale-latent watchdogs.</summary>
+    <content type="html">&lt;p&gt;Figure Helix (7-9 Hz / 200 Hz), NVIDIA GR00T N1 (10 Hz / 120 Hz), pi0 (73 ms inference), end-to-end latency budgets, and stale-latent watchdogs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/dual-system-architectures-and-latency/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #07: Vision-Language-Action (VLA) Models: From Modular Robotics Pipelines to End-to-End Foundation Policies</title>
+    <link href="https://humanoidcomic.com/magazine/vision-language-action-models/"/>
+    <id>https://humanoidcomic.com/magazine/vision-language-action-models/</id>
+    <published>2026-12-29T12:16:00Z</published>
+    <updated>2026-12-29T12:16:00Z</updated>
+    <summary>Modular Sense-Plan-Act limits, RT-2 co-fine-tuning, OpenVLA, Octo, pi0, and semantic grounding failure modes.</summary>
+    <content type="html">&lt;p&gt;Modular Sense-Plan-Act limits, RT-2 co-fine-tuning, OpenVLA, Octo, pi0, and semantic grounding failure modes.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/vision-language-action-models/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #06: Grasp Force Control: Coulomb Friction Cones, Impedance Control, and the Fragile-Object Problem</title>
+    <link href="https://humanoidcomic.com/magazine/grasp-force-control-and-the-egg-problem/"/>
+    <id>https://humanoidcomic.com/magazine/grasp-force-control-and-the-egg-problem/</id>
+    <published>2026-12-29T12:15:00Z</published>
+    <updated>2026-12-29T12:15:00Z</updated>
+    <summary>Grasp matrix nullspace, Coulomb friction cones, Hogan impedance control, and avian eggshell fracture mechanics.</summary>
+    <content type="html">&lt;p&gt;Grasp matrix nullspace, Coulomb friction cones, Hogan impedance control, and avian eggshell fracture mechanics.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/grasp-force-control-and-the-egg-problem/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #05: Tactile Sensing, Joint Encoders, and Incipient Slip Detection for Dexterous Manipulation</title>
+    <link href="https://humanoidcomic.com/magazine/tactile-sensing-and-slip-detection/"/>
+    <id>https://humanoidcomic.com/magazine/tactile-sensing-and-slip-detection/</id>
+    <published>2026-12-29T12:14:00Z</published>
+    <updated>2026-12-29T12:14:00Z</updated>
+    <summary>GelSight, DIGIT, Hall-effect and piezoresistive tactile arrays, joint encoders, Cattaneo-Mindlin incipient slip, and 500 Hz grip reflexes.</summary>
+    <content type="html">&lt;p&gt;GelSight, DIGIT, Hall-effect and piezoresistive tactile arrays, joint encoders, Cattaneo-Mindlin incipient slip, and 500 Hz grip reflexes.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/tactile-sensing-and-slip-detection/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #04: Dexterous Humanoid Hands and Tendon Mechanics: Capstan Friction, Pretension, and 2n vs. n+1 Routing</title>
+    <link href="https://humanoidcomic.com/magazine/dexterous-hands-and-tendon-mechanics/"/>
+    <id>https://humanoidcomic.com/magazine/dexterous-hands-and-tendon-mechanics/</id>
+    <published>2026-12-29T12:13:00Z</published>
+    <updated>2026-12-29T12:13:00Z</updated>
+    <summary>22-DoF hand kinematics, remote tendon vs. direct drive, Euler-Eytelwein capstan friction, pretension, 2n vs. n+1 routing, and postural synergies.</summary>
+    <content type="html">&lt;p&gt;22-DoF hand kinematics, remote tendon vs. direct drive, Euler-Eytelwein capstan friction, pretension, 2n vs. n+1 routing, and postural synergies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/dexterous-hands-and-tendon-mechanics/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #03: Closing the Sim-to-Real Gap: Domain Randomization, System Identification, and Latency Modeling</title>
+    <link href="https://humanoidcomic.com/magazine/sim-to-real-and-domain-randomization/"/>
+    <id>https://humanoidcomic.com/magazine/sim-to-real-and-domain-randomization/</id>
+    <published>2026-12-29T12:12:00Z</published>
+    <updated>2026-12-29T12:12:00Z</updated>
+    <summary>Reality gap taxonomy, 15-25 ms latency randomization, RMA online adaptation, system ID, and real-to-sim delta models.</summary>
+    <content type="html">&lt;p&gt;Reality gap taxonomy, 15-25 ms latency randomization, RMA online adaptation, system ID, and real-to-sim delta models.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/sim-to-real-and-domain-randomization/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #02: Humanoid Actuator Design: Quasi-Direct-Drive vs. Harmonic Drives, Reflected Inertia, and Thermal Envelopes</title>
+    <link href="https://humanoidcomic.com/magazine/humanoid-actuator-design/"/>
+    <id>https://humanoidcomic.com/magazine/humanoid-actuator-design/</id>
+    <published>2026-12-29T12:11:00Z</published>
+    <updated>2026-12-29T12:11:00Z</updated>
+    <summary>QDD vs. strain-wave/harmonic vs. linear roller-screw drives, reflected inertia N^2 I_m, motor constant K_m, copper losses, and stator thermal RC limits.</summary>
+    <content type="html">&lt;p&gt;QDD vs. strain-wave/harmonic vs. linear roller-screw drives, reflected inertia N^2 I_m, motor constant K_m, copper losses, and stator thermal RC limits.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/humanoid-actuator-design/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Magazine #01: Dynamic Balance and Bipedal Locomotion: From ZMP and Capture Point to Centroidal MPC and RL</title>
+    <link href="https://humanoidcomic.com/magazine/dynamic-balance-and-locomotion/"/>
+    <id>https://humanoidcomic.com/magazine/dynamic-balance-and-locomotion/</id>
+    <published>2026-12-29T12:10:00Z</published>
+    <updated>2026-12-29T12:10:00Z</updated>
+    <summary>LIPM, ZMP, Capture Point (DCM), Centroidal MPC vs. RL, ankle impedance, knee singularity, and granular terrain locomotion.</summary>
+    <content type="html">&lt;p&gt;LIPM, ZMP, Capture Point (DCM), Centroidal MPC vs. RL, ankle impedance, knee singularity, and granular terrain locomotion.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://humanoidcomic.com/magazine/dynamic-balance-and-locomotion/&quot;&gt;Read full research article in HUMANOID COMIC MAGAZINE&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Issue #3: Two Speeds — Humanoid Foundation Models and Whole-Body Control</title>
     <link href="https://humanoidcomic.com/issue-3/"/>
